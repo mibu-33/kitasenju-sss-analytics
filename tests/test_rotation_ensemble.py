@@ -53,6 +53,13 @@ for k in ("machine","column"):
     assert test["test_dates"]>0
 assert report["forecast"]["x_announcement"]["active"] is True
 assert len(report["forecast"]["x_announcement"]["groups"])==6
+assert report["forecast"]["x_rotation_pool_seats_total"] >= 100
+assert report["forecast"]["x_rotation_pool_ranked_seats"] <= report["forecast"]["x_rotation_pool_seats_total"]
+advertised=set(n for group in report["forecast"]["x_announcement"]["groups"] for n in group["numbers"])
+assert report["forecast"]["x_rotation_pool_seats_total"]==len(advertised)
+assert all(row["number"] in advertised for row in report["forecast"]["x_rotation_pool_top20_seats"])
+assert all(row["x_announced_rotation_group_ids"] for row in report["forecast"]["x_rotation_pool_top20_machines"])
+
 assert any(x["x_roster_bonus"]>0 for x in report["forecast"]["machine_top20"])
 assert report["forecast"]["machine_top20"]
 assert report["forecast"]["column_top20"]
