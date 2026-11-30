@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at_jst": "2026-11-30T17:22:01+09:00",
+  "generated_at_jst": "2026-11-30T17:22:50+09:00",
   "definition": {
     "min_games": 6000,
     "min_diff": 1500,
@@ -6931,6 +6931,332 @@
         "seat_count": 6,
         "cluster_proxy_probability": 0.01948,
         "index": 1.95
+      }
+    ],
+    "ranked_all": [
+      {
+        "machine": "ソードアート・オンラインⅡ",
+        "seat_count": 7,
+        "cluster_proxy_probability": 0.25974,
+        "index": 25.97
+      },
+      {
+        "machine": "Vivy ‐Fluorite Eye's Song‐",
+        "seat_count": 4,
+        "cluster_proxy_probability": 0.21053,
+        "index": 21.05
+      },
+      {
+        "machine": "東京リベンジャーズ",
+        "seat_count": 3,
+        "cluster_proxy_probability": 0.16234,
+        "index": 16.23
+      },
+      {
+        "machine": "ワールドダイスター",
+        "seat_count": 4,
+        "cluster_proxy_probability": 0.13953,
+        "index": 13.95
+      },
+      {
+        "machine": "獣王",
+        "seat_count": 7,
+        "cluster_proxy_probability": 0.10606,
+        "index": 10.61
+      },
+      {
+        "machine": "喰霊‐零‐Re",
+        "seat_count": 3,
+        "cluster_proxy_probability": 0.10435,
+        "index": 10.43
+      },
+      {
+        "machine": "少女☆歌劇 レヴュースタァライト ‐The SLOT‐",
+        "seat_count": 4,
+        "cluster_proxy_probability": 0.0974,
+        "index": 9.74
+      },
+      {
+        "machine": "リコリス・リコイル",
+        "seat_count": 10,
+        "cluster_proxy_probability": 0.08511,
+        "index": 8.51
+      },
+      {
+        "machine": "痛いのは嫌なので防御力に極振りしたいと思います。",
+        "seat_count": 3,
+        "cluster_proxy_probability": 0.05844,
+        "index": 5.84
+      },
+      {
+        "machine": "ゴジラ対エヴァンゲリオン",
+        "seat_count": 4,
+        "cluster_proxy_probability": 0.05263,
+        "index": 5.26
+      },
+      {
+        "machine": "ソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
+        "seat_count": 5,
+        "cluster_proxy_probability": 0.05263,
+        "index": 5.26
+      },
+      {
+        "machine": "スーパーリオエース2",
+        "seat_count": 4,
+        "cluster_proxy_probability": 0.05195,
+        "index": 5.19
+      },
+      {
+        "machine": "かぐや様は告らせたい",
+        "seat_count": 3,
+        "cluster_proxy_probability": 0.03896,
+        "index": 3.9
+      },
+      {
+        "machine": "ゾンビランドサガ",
+        "seat_count": 4,
+        "cluster_proxy_probability": 0.03896,
+        "index": 3.9
+      },
+      {
+        "machine": "炎炎ノ消防隊2",
+        "seat_count": 8,
+        "cluster_proxy_probability": 0.03896,
+        "index": 3.9
+      },
+      {
+        "machine": "青春ブタ野郎はバニーガール先輩の夢を見ない",
+        "seat_count": 4,
+        "cluster_proxy_probability": 0.03191,
+        "index": 3.19
+      },
+      {
+        "machine": "ラグナドール",
+        "seat_count": 4,
+        "cluster_proxy_probability": 0.02632,
+        "index": 2.63
+      },
+      {
+        "machine": "聖闘士星矢 黄金十二宮",
+        "seat_count": 3,
+        "cluster_proxy_probability": 0.02632,
+        "index": 2.63
+      },
+      {
+        "machine": "彼女、お借りします",
+        "seat_count": 4,
+        "cluster_proxy_probability": 0.02128,
+        "index": 2.13
+      },
+      {
+        "machine": "北斗の拳",
+        "seat_count": 6,
+        "cluster_proxy_probability": 0.01948,
+        "index": 1.95
+      },
+      {
+        "machine": "魔法少女にあこがれて",
+        "seat_count": 6,
+        "cluster_proxy_probability": 0.01923,
+        "index": 1.92
+      },
+      {
+        "machine": "パリピ孔明",
+        "seat_count": 3,
+        "cluster_proxy_probability": 0.01515,
+        "index": 1.52
+      },
+      {
+        "machine": "モンスターハンターライズ:サンブレイク",
+        "seat_count": 9,
+        "cluster_proxy_probability": 0.01515,
+        "index": 1.52
+      },
+      {
+        "machine": "Lからくりサーカス",
+        "seat_count": 5,
+        "cluster_proxy_probability": 0.01299,
+        "index": 1.3
+      },
+      {
+        "machine": "とある魔術の禁書目録2",
+        "seat_count": 6,
+        "cluster_proxy_probability": 0.00775,
+        "index": 0.78
+      },
+      {
+        "machine": "とんでもスキルで異世界放浪メシ",
+        "seat_count": 3,
+        "cluster_proxy_probability": 0.00775,
+        "index": 0.78
+      },
+      {
+        "machine": "やじきた道中記参る！",
+        "seat_count": 4,
+        "cluster_proxy_probability": 0.00775,
+        "index": 0.78
+      },
+      {
+        "machine": "ストリートファイター6",
+        "seat_count": 3,
+        "cluster_proxy_probability": 0.00775,
+        "index": 0.78
+      },
+      {
+        "machine": "いざ！番長",
+        "seat_count": 3,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "からくりサーカス2",
+        "seat_count": 9,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "アズールレーン THE ANIMATION",
+        "seat_count": 3,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "ゴッドイーター リザレクション",
+        "seat_count": 9,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "シャーマンキング",
+        "seat_count": 4,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "スーパーブラックジャック",
+        "seat_count": 5,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "デビル メイ クライ5 スタイリッシュトライブ",
+        "seat_count": 3,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "バイオハザードRE:3",
+        "seat_count": 3,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "マギアレコード 魔法少女まどか☆マギカ外伝",
+        "seat_count": 9,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "ミリオンゴッド‐神々の軌跡‐",
+        "seat_count": 11,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "モンキーターンV",
+        "seat_count": 10,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "モンスターハンターライズ",
+        "seat_count": 4,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "七つの魔剣が支配する",
+        "seat_count": 3,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "化物語",
+        "seat_count": 4,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "北斗の拳 転生の章2",
+        "seat_count": 6,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "戦国コレクション6",
+        "seat_count": 3,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+        "seat_count": 11,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "攻殻機動隊",
+        "seat_count": 4,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "新鬼武者3",
+        "seat_count": 5,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "東京喰種",
+        "seat_count": 22,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "沖ドキ！DUO アンコール",
+        "seat_count": 3,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "沖ドキ！ゴージャス 25Φ",
+        "seat_count": 3,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "甲鉄城のカバネリ 海門決戦",
+        "seat_count": 15,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "真打 吉宗",
+        "seat_count": 4,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "革命機ヴァルヴレイヴ",
+        "seat_count": 30,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
+      },
+      {
+        "machine": "革命機ヴァルヴレイヴ2",
+        "seat_count": 13,
+        "cluster_proxy_probability": 0.00649,
+        "index": 0.65
       }
     ],
     "all_machine_count": 54
