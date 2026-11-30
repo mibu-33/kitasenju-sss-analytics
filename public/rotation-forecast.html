@@ -21,6 +21,12 @@ button.active{background:#5b4fa0;border-color:#9e91f1}
 table{border-collapse:collapse;width:100%;font-size:12px;min-width:520px}th,td{text-align:left;border-bottom:1px solid #2c4260;padding:8px 6px}
 th{color:#a3c1e4}td:last-child,th:last-child{text-align:right}.scroll{overflow:auto}.sub{font-size:13px;color:#b3c9e0}
 .err{color:#ffd2a3;font-size:12px}a{color:#cbbfff}
+.photo{border:1px solid #344866;border-radius:11px;overflow:hidden;background:#17263a;display:flex;flex-direction:column}
+.photo img{display:block;max-width:100%;height:auto;max-height:460px;object-fit:contain;margin:auto}
+.photo a{display:block;text-align:center;padding:8px 8px;font-size:11px}
+.roster{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}
+.roster span{display:block;background:#342858;color:#f0e9ff;border:1px solid #7068a7;padding:8px 10px;border-radius:9px;font-size:12px}
+
 </style>
 </head><body>
 <header><div class="inner"><h1>トリエス｜3段階ローテ予測</h1>
@@ -29,6 +35,11 @@ th{color:#a3c1e4}td:last-child,th:last-child{text-align:right}.scroll{overflow:a
 <p class="intro">機種のローテ → 列の再登場 → 物理的な並び候補を別々に評価し、最後に強Aスコアと統合。推測順位の数値は相対指数であり、設定6の確率ではありません。</p>
 <section><div class="lead"><h2 id="target">結果を読み込み中…</h2><span class="pill">探索モデル</span></div>
 <div id="overview" class="grid"></div><p id="status" class="note">GitHubで生成した集計JSONを取得中…</p></section>
+<section><h2>Xの告知画像から確認したローテ候補</h2>
+<p class="note">公式・取材関連の画像と投稿文を、営業後の答え合わせとは別保存。ここに表示する6グループは週の候補枠であり、全グループが毎日対象という確証はありません。</p>
+<div id="x-roster"><p class="note">事前の告知対象を確認中…</p></div>
+<div id="x-photos" class="grid"></div>
+</section>
 <section><h2>日別データで学習した「機種の強Aまとまり」</h2>
 <p class="note">同一機種で2台以上かつ設置台数40%以上が「6,000G・+1,500枚」を満たすかを学習。全🌈の結果報告や設定6とは異なる指標です。7〜8月学習・9月選択・10〜11月評価。</p>
 <div id="proxy-results" class="grid"></div></section>
@@ -64,6 +75,13 @@ function renderRuns(){
 function render(d){
  report=d;
  $('target').textContent=d.target_date+' のローテ予測';
+ const a=d.forecast.x_announcement;
+ if(a?.active){
+   $('x-roster').innerHTML='<p class="note">'+esc(a.campaign)+'：'+esc(a.campaign_from)+'〜'+esc(a.campaign_through)+' ／ 対象候補の掲載リスト（当日設定の確約ではない）</p><div class="roster">'+
+     a.groups.map(g=>'<span>'+esc(g.name)+' <small>('+g.seat_count+'台)</small></span>').join('')+
+     '</div><p class="note">予測では機種名の明示を強めに、色別エリアの広い対象範囲を弱めに補正。補正値そのものはまだ未検証です。</p>';
+   $('x-photos').innerHTML=a.photos.map(p=>'<div class="photo"><a href="'+esc(p.image_url)+'" target="_blank" rel="noopener"><img src="'+esc(p.image_url)+'" alt="X告知の参考画像" loading="lazy"></a><a href="'+esc(p.source_post||p.image_url)+'" target="_blank" rel="noopener">'+esc(p.kind==='rotation_advertisement'?'ローテ関連告知画像':'毎日オススメの画像')+'／投稿元を開く</a></div>').join('');
+ }else{$('x-roster').innerHTML='<p class="note">この日付に対する事前掲載リストはまだ記録されていません。未掲載を非対象とは判定しません。</p>';}
  const counts=d.forecast.counts;
  const main=[['候補機種',counts.current_multi_seat_AT_machines,'AT系・現在2台以上'],['列候補',counts.known_column_groups,'事後に報告された台番号群'],['物理並び候補',counts.verified_run_windows,'銀4列のみ・2/3/5台窓'],['統合候補',counts.integrated_seats,'現在の複数設置AT台']];
  $('overview').innerHTML=main.map(x=>'<div class="metr"><small>'+esc(x[0])+'</small><strong>'+esc(x[1])+'</strong><small>'+esc(x[2])+'</small></div>').join('');
@@ -75,7 +93,7 @@ function render(d){
  const tests=[['掲載機種',d.holdout.chosen_machine],['列・横列',d.holdout.chosen_column]];
  $('test-results').innerHTML=tests.map(([name,t])=>'<div class="metr"><small>'+esc(name)+'のTop5掲載捕捉率</small><strong>'+pct(t.top_k_target_recall_pct['5'])+'</strong><small>既知候補カバー率 '+pct(t.candidate_coverage_pct)+' ／ 対象 '+t.reported_targets+'件</small></div>').join('');
  $('test-table').innerHTML=tests.map(([name,t])=>'<tr><td>'+esc(name)+'</td><td>'+t.test_dates+'</td><td>'+t.seen_targets+'</td><td>'+t.unseen_targets+'</td><td>'+t.top1_correct_days+'</td><td>'+pct(t.top_k_target_recall_pct['5'])+'</td></tr>').join('');
- $('machines').innerHTML=d.forecast.machine_top20.map((x,i)=>card(i,x.machine_label+'（'+x.seat_count+'台）','機種まとまり推定：'+(x.machine_cluster_proxy_probability===null?'対象外':pct(100*x.machine_cluster_proxy_probability))+' / 前回掲載：'+(x.latest_report||'記録なし')+' / 登場'+x.prior_report_count+'回 / 台番号 '+x.numbers.slice(0,6).join('・')+(x.numbers.length>6?'…':''),x.score_index+'pt')).join('');
+ $('machines').innerHTML=d.forecast.machine_top20.map((x,i)=>card(i,x.machine_label+'（'+x.seat_count+'台）','X事前告知：'+(x.x_announced_rotation_group_ids?.length?x.x_announced_rotation_group_ids.join('・'):'未指定')+' / 機種まとまり推定：'+(x.machine_cluster_proxy_probability===null?'対象外':pct(100*x.machine_cluster_proxy_probability))+' / 前回掲載：'+(x.latest_report||'記録なし')+' / 登場'+x.prior_report_count+'回 / 台番号 '+x.numbers.slice(0,6).join('・')+(x.numbers.length>6?'…':''),x.score_index+'pt')).join('');
  $('columns').innerHTML=d.forecast.column_top20.map((x,i)=>card(i,x.label||x.kind,x.numbers.join('・')+'番 / 過去'+x.prior_report_count+'回 / 直近 '+x.latest_report,x.score_index+'pt')).join('');
  $('seats').innerHTML=d.forecast.integrated_seat_top20.map((x,i)=>card(i,x.number+'番 '+x.machine,
    '強A：'+(x.strict_A_probability===null?'上位20圏外':pct(100*x.strict_A_probability))+' / 機種指数 '+x.machine_index+' / 列 '+(x.column_index??'未確認')+' / 並び '+(x.run_index??'未確認'),
