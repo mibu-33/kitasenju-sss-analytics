@@ -1,0 +1,5890 @@
+{
+  "schema": 1,
+  "generated_at_jst": "2026-11-30T17:00:12.747089+09:00",
+  "source": "data/records.json; 450-451 daily records; layout: verified seat-mapping where available",
+  "original_days": 145,
+  "data_latest": "2026-11-29",
+  "split": {
+    "early_train_end": "2026-08-31",
+    "validation": "2026-09-01..2026-09-30",
+    "holdout": "2026-10-01..2026-11-25",
+    "locked": true
+  },
+  "primary": "6000G_+1500",
+  "labels": {
+    "2000G_+1000": {
+      "label": {
+        "min_games": 2000,
+        "min_diff": 1000,
+        "description": "G >= 2000 and diff >= +1000 (observed proxy, not confirmed high setting)"
+      },
+      "sampling": {
+        "development_train_dates": 54,
+        "validation_dates": 30,
+        "holdout_dates": 56,
+        "development_positive_rate_pct": 23.21,
+        "holdout_positive_rate_pct": 22.73,
+        "candidate_filter": "AT-like only; excludes A-type/Juggler/technical play"
+      },
+      "selection": {
+        "metric": "Sep: 0.2*Top1 + 0.3*Top3 + 0.5*Top5 precision; 1pt complexity guard",
+        "chosen": "mizumoto_trees",
+        "validation": {
+          "prior": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 23.05,
+            "log_loss": 0.53329,
+            "brier": 0.17513,
+            "top1": {
+              "hits": 9,
+              "picks": 30,
+              "precision_pct": 30.0,
+              "random_pct": 23.05,
+              "lift": 1.302,
+              "mean_diff": 253.7,
+              "deep_loss_pct": 3.33
+            },
+            "top3": {
+              "hits": 24,
+              "picks": 90,
+              "precision_pct": 26.67,
+              "random_pct": 23.05,
+              "lift": 1.157,
+              "mean_diff": 24.4,
+              "deep_loss_pct": 20.0
+            },
+            "top5": {
+              "hits": 38,
+              "picks": 150,
+              "precision_pct": 25.33,
+              "random_pct": 23.05,
+              "lift": 1.099,
+              "mean_diff": -129.4,
+              "deep_loss_pct": 22.67
+            },
+            "top10": {
+              "hits": 86,
+              "picks": 300,
+              "precision_pct": 28.67,
+              "random_pct": 23.05,
+              "lift": 1.244,
+              "mean_diff": -261.3,
+              "deep_loss_pct": 27.33
+            },
+            "objective": 26.666
+          },
+          "v1_l2": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 23.05,
+            "log_loss": 0.52983,
+            "brier": 0.17388,
+            "top1": {
+              "hits": 9,
+              "picks": 30,
+              "precision_pct": 30.0,
+              "random_pct": 23.05,
+              "lift": 1.302,
+              "mean_diff": 210.3,
+              "deep_loss_pct": 6.67
+            },
+            "top3": {
+              "hits": 26,
+              "picks": 90,
+              "precision_pct": 28.89,
+              "random_pct": 23.05,
+              "lift": 1.254,
+              "mean_diff": -282.1,
+              "deep_loss_pct": 28.89
+            },
+            "top5": {
+              "hits": 50,
+              "picks": 150,
+              "precision_pct": 33.33,
+              "random_pct": 23.05,
+              "lift": 1.446,
+              "mean_diff": -91.3,
+              "deep_loss_pct": 31.33
+            },
+            "top10": {
+              "hits": 92,
+              "picks": 300,
+              "precision_pct": 30.67,
+              "random_pct": 23.05,
+              "lift": 1.331,
+              "mean_diff": -239.8,
+              "deep_loss_pct": 35.33
+            },
+            "objective": 31.332
+          },
+          "v2_l2": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 23.05,
+            "log_loss": 0.52924,
+            "brier": 0.17366,
+            "top1": {
+              "hits": 11,
+              "picks": 30,
+              "precision_pct": 36.67,
+              "random_pct": 23.05,
+              "lift": 1.591,
+              "mean_diff": 903.1,
+              "deep_loss_pct": 10.0
+            },
+            "top3": {
+              "hits": 33,
+              "picks": 90,
+              "precision_pct": 36.67,
+              "random_pct": 23.05,
+              "lift": 1.591,
+              "mean_diff": -82.0,
+              "deep_loss_pct": 34.44
+            },
+            "top5": {
+              "hits": 50,
+              "picks": 150,
+              "precision_pct": 33.33,
+              "random_pct": 23.05,
+              "lift": 1.446,
+              "mean_diff": -362.6,
+              "deep_loss_pct": 41.33
+            },
+            "top10": {
+              "hits": 95,
+              "picks": 300,
+              "precision_pct": 31.67,
+              "random_pct": 23.05,
+              "lift": 1.374,
+              "mean_diff": -162.0,
+              "deep_loss_pct": 35.0
+            },
+            "objective": 35.0
+          },
+          "mizumoto_l2": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 23.05,
+            "log_loss": 0.52993,
+            "brier": 0.17389,
+            "top1": {
+              "hits": 11,
+              "picks": 30,
+              "precision_pct": 36.67,
+              "random_pct": 23.05,
+              "lift": 1.591,
+              "mean_diff": -51.6,
+              "deep_loss_pct": 53.33
+            },
+            "top3": {
+              "hits": 34,
+              "picks": 90,
+              "precision_pct": 37.78,
+              "random_pct": 23.05,
+              "lift": 1.639,
+              "mean_diff": 46.6,
+              "deep_loss_pct": 51.11
+            },
+            "top5": {
+              "hits": 53,
+              "picks": 150,
+              "precision_pct": 35.33,
+              "random_pct": 23.05,
+              "lift": 1.533,
+              "mean_diff": -219.4,
+              "deep_loss_pct": 46.67
+            },
+            "top10": {
+              "hits": 93,
+              "picks": 300,
+              "precision_pct": 31.0,
+              "random_pct": 23.05,
+              "lift": 1.345,
+              "mean_diff": -256.8,
+              "deep_loss_pct": 38.33
+            },
+            "objective": 36.333
+          },
+          "mizumoto_l2_loose": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 23.05,
+            "log_loss": 0.53,
+            "brier": 0.17391,
+            "top1": {
+              "hits": 11,
+              "picks": 30,
+              "precision_pct": 36.67,
+              "random_pct": 23.05,
+              "lift": 1.591,
+              "mean_diff": -51.6,
+              "deep_loss_pct": 53.33
+            },
+            "top3": {
+              "hits": 34,
+              "picks": 90,
+              "precision_pct": 37.78,
+              "random_pct": 23.05,
+              "lift": 1.639,
+              "mean_diff": -26.4,
+              "deep_loss_pct": 51.11
+            },
+            "top5": {
+              "hits": 52,
+              "picks": 150,
+              "precision_pct": 34.67,
+              "random_pct": 23.05,
+              "lift": 1.504,
+              "mean_diff": -229.0,
+              "deep_loss_pct": 47.33
+            },
+            "top10": {
+              "hits": 92,
+              "picks": 300,
+              "precision_pct": 30.67,
+              "random_pct": 23.05,
+              "lift": 1.331,
+              "mean_diff": -275.7,
+              "deep_loss_pct": 39.0
+            },
+            "objective": 36.003
+          },
+          "mizumoto_trees": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 23.05,
+            "log_loss": 0.52891,
+            "brier": 0.17361,
+            "top1": {
+              "hits": 13,
+              "picks": 30,
+              "precision_pct": 43.33,
+              "random_pct": 23.05,
+              "lift": 1.88,
+              "mean_diff": 776.6,
+              "deep_loss_pct": 23.33
+            },
+            "top3": {
+              "hits": 34,
+              "picks": 90,
+              "precision_pct": 37.78,
+              "random_pct": 23.05,
+              "lift": 1.639,
+              "mean_diff": 255.0,
+              "deep_loss_pct": 31.11
+            },
+            "top5": {
+              "hits": 54,
+              "picks": 150,
+              "precision_pct": 36.0,
+              "random_pct": 23.05,
+              "lift": 1.562,
+              "mean_diff": 30.6,
+              "deep_loss_pct": 33.33
+            },
+            "top10": {
+              "hits": 85,
+              "picks": 300,
+              "precision_pct": 28.33,
+              "random_pct": 23.05,
+              "lift": 1.229,
+              "mean_diff": -334.5,
+              "deep_loss_pct": 34.67
+            },
+            "objective": 38.0
+          },
+          "v2_trees": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 23.05,
+            "log_loss": 0.52915,
+            "brier": 0.17367,
+            "top1": {
+              "hits": 14,
+              "picks": 30,
+              "precision_pct": 46.67,
+              "random_pct": 23.05,
+              "lift": 2.025,
+              "mean_diff": 1448.7,
+              "deep_loss_pct": 23.33
+            },
+            "top3": {
+              "hits": 34,
+              "picks": 90,
+              "precision_pct": 37.78,
+              "random_pct": 23.05,
+              "lift": 1.639,
+              "mean_diff": 670.8,
+              "deep_loss_pct": 23.33
+            },
+            "top5": {
+              "hits": 43,
+              "picks": 150,
+              "precision_pct": 28.67,
+              "random_pct": 23.05,
+              "lift": 1.244,
+              "mean_diff": 97.9,
+              "deep_loss_pct": 25.33
+            },
+            "top10": {
+              "hits": 90,
+              "picks": 300,
+              "precision_pct": 30.0,
+              "random_pct": 23.05,
+              "lift": 1.302,
+              "mean_diff": -50.5,
+              "deep_loss_pct": 29.67
+            },
+            "objective": 35.003
+          }
+        }
+      },
+      "holdout": {
+        "dates": [
+          "2026-10-01",
+          "2026-11-25"
+        ],
+        "models": {
+          "prior": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 22.73,
+            "log_loss": 0.52831,
+            "brier": 0.17291,
+            "top1": {
+              "hits": 26,
+              "picks": 56,
+              "precision_pct": 46.43,
+              "random_pct": 22.73,
+              "lift": 2.042,
+              "mean_diff": 855.6,
+              "deep_loss_pct": 1.79
+            },
+            "top3": {
+              "hits": 58,
+              "picks": 168,
+              "precision_pct": 34.52,
+              "random_pct": 22.73,
+              "lift": 1.519,
+              "mean_diff": -164.2,
+              "deep_loss_pct": 29.17
+            },
+            "top5": {
+              "hits": 92,
+              "picks": 280,
+              "precision_pct": 32.86,
+              "random_pct": 22.73,
+              "lift": 1.445,
+              "mean_diff": -263.4,
+              "deep_loss_pct": 32.86
+            },
+            "top10": {
+              "hits": 189,
+              "picks": 560,
+              "precision_pct": 33.75,
+              "random_pct": 22.73,
+              "lift": 1.485,
+              "mean_diff": -71.3,
+              "deep_loss_pct": 33.93
+            },
+            "objective": 36.072
+          },
+          "v1_l2": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 22.73,
+            "log_loss": 0.52646,
+            "brier": 0.1723,
+            "top1": {
+              "hits": 26,
+              "picks": 56,
+              "precision_pct": 46.43,
+              "random_pct": 22.73,
+              "lift": 2.042,
+              "mean_diff": 983.8,
+              "deep_loss_pct": 3.57
+            },
+            "top3": {
+              "hits": 61,
+              "picks": 168,
+              "precision_pct": 36.31,
+              "random_pct": 22.73,
+              "lift": 1.597,
+              "mean_diff": -234.6,
+              "deep_loss_pct": 32.14
+            },
+            "top5": {
+              "hits": 108,
+              "picks": 280,
+              "precision_pct": 38.57,
+              "random_pct": 22.73,
+              "lift": 1.697,
+              "mean_diff": 111.8,
+              "deep_loss_pct": 34.29
+            },
+            "top10": {
+              "hits": 193,
+              "picks": 560,
+              "precision_pct": 34.46,
+              "random_pct": 22.73,
+              "lift": 1.516,
+              "mean_diff": -68.5,
+              "deep_loss_pct": 37.5
+            },
+            "objective": 39.464
+          },
+          "v2_l2": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 22.73,
+            "log_loss": 0.52549,
+            "brier": 0.17203,
+            "top1": {
+              "hits": 21,
+              "picks": 56,
+              "precision_pct": 37.5,
+              "random_pct": 22.73,
+              "lift": 1.65,
+              "mean_diff": 327.8,
+              "deep_loss_pct": 21.43
+            },
+            "top3": {
+              "hits": 55,
+              "picks": 168,
+              "precision_pct": 32.74,
+              "random_pct": 22.73,
+              "lift": 1.44,
+              "mean_diff": -220.8,
+              "deep_loss_pct": 36.9
+            },
+            "top5": {
+              "hits": 88,
+              "picks": 280,
+              "precision_pct": 31.43,
+              "random_pct": 22.73,
+              "lift": 1.383,
+              "mean_diff": -393.4,
+              "deep_loss_pct": 42.5
+            },
+            "top10": {
+              "hits": 184,
+              "picks": 560,
+              "precision_pct": 32.86,
+              "random_pct": 22.73,
+              "lift": 1.445,
+              "mean_diff": -227.1,
+              "deep_loss_pct": 38.75
+            },
+            "objective": 33.037
+          },
+          "mizumoto_l2": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 22.73,
+            "log_loss": 0.52509,
+            "brier": 0.17193,
+            "top1": {
+              "hits": 15,
+              "picks": 56,
+              "precision_pct": 26.79,
+              "random_pct": 22.73,
+              "lift": 1.178,
+              "mean_diff": -791.1,
+              "deep_loss_pct": 44.64
+            },
+            "top3": {
+              "hits": 52,
+              "picks": 168,
+              "precision_pct": 30.95,
+              "random_pct": 22.73,
+              "lift": 1.362,
+              "mean_diff": -568.7,
+              "deep_loss_pct": 44.05
+            },
+            "top5": {
+              "hits": 103,
+              "picks": 280,
+              "precision_pct": 36.79,
+              "random_pct": 22.73,
+              "lift": 1.618,
+              "mean_diff": -104.2,
+              "deep_loss_pct": 42.14
+            },
+            "top10": {
+              "hits": 192,
+              "picks": 560,
+              "precision_pct": 34.29,
+              "random_pct": 22.73,
+              "lift": 1.508,
+              "mean_diff": -166.4,
+              "deep_loss_pct": 40.0
+            },
+            "objective": 33.038
+          },
+          "mizumoto_l2_loose": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 22.73,
+            "log_loss": 0.52509,
+            "brier": 0.17193,
+            "top1": {
+              "hits": 15,
+              "picks": 56,
+              "precision_pct": 26.79,
+              "random_pct": 22.73,
+              "lift": 1.178,
+              "mean_diff": -791.1,
+              "deep_loss_pct": 44.64
+            },
+            "top3": {
+              "hits": 52,
+              "picks": 168,
+              "precision_pct": 30.95,
+              "random_pct": 22.73,
+              "lift": 1.362,
+              "mean_diff": -586.9,
+              "deep_loss_pct": 44.64
+            },
+            "top5": {
+              "hits": 103,
+              "picks": 280,
+              "precision_pct": 36.79,
+              "random_pct": 22.73,
+              "lift": 1.618,
+              "mean_diff": -104.2,
+              "deep_loss_pct": 42.14
+            },
+            "top10": {
+              "hits": 194,
+              "picks": 560,
+              "precision_pct": 34.64,
+              "random_pct": 22.73,
+              "lift": 1.524,
+              "mean_diff": -137.7,
+              "deep_loss_pct": 39.64
+            },
+            "objective": 33.038
+          },
+          "mizumoto_trees": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 22.73,
+            "log_loss": 0.52545,
+            "brier": 0.17199,
+            "top1": {
+              "hits": 16,
+              "picks": 56,
+              "precision_pct": 28.57,
+              "random_pct": 22.73,
+              "lift": 1.257,
+              "mean_diff": -760.9,
+              "deep_loss_pct": 46.43
+            },
+            "top3": {
+              "hits": 51,
+              "picks": 168,
+              "precision_pct": 30.36,
+              "random_pct": 22.73,
+              "lift": 1.335,
+              "mean_diff": -262.6,
+              "deep_loss_pct": 39.88
+            },
+            "top5": {
+              "hits": 95,
+              "picks": 280,
+              "precision_pct": 33.93,
+              "random_pct": 22.73,
+              "lift": 1.493,
+              "mean_diff": -17.6,
+              "deep_loss_pct": 34.64
+            },
+            "top10": {
+              "hits": 182,
+              "picks": 560,
+              "precision_pct": 32.5,
+              "random_pct": 22.73,
+              "lift": 1.43,
+              "mean_diff": -2.5,
+              "deep_loss_pct": 34.64
+            },
+            "objective": 31.787
+          },
+          "v2_trees": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 22.73,
+            "log_loss": 0.5259,
+            "brier": 0.17214,
+            "top1": {
+              "hits": 15,
+              "picks": 56,
+              "precision_pct": 26.79,
+              "random_pct": 22.73,
+              "lift": 1.178,
+              "mean_diff": -201.9,
+              "deep_loss_pct": 44.64
+            },
+            "top3": {
+              "hits": 48,
+              "picks": 168,
+              "precision_pct": 28.57,
+              "random_pct": 22.73,
+              "lift": 1.257,
+              "mean_diff": -80.1,
+              "deep_loss_pct": 37.5
+            },
+            "top5": {
+              "hits": 87,
+              "picks": 280,
+              "precision_pct": 31.07,
+              "random_pct": 22.73,
+              "lift": 1.367,
+              "mean_diff": 58.8,
+              "deep_loss_pct": 33.21
+            },
+            "top10": {
+              "hits": 188,
+              "picks": 560,
+              "precision_pct": 33.57,
+              "random_pct": 22.73,
+              "lift": 1.477,
+              "mean_diff": 151.6,
+              "deep_loss_pct": 31.25
+            },
+            "objective": 29.464
+          }
+        },
+        "selected_model": "mizumoto_trees",
+        "selected_metrics": {
+          "days": 56,
+          "seat_predictions": 20552,
+          "base_rate_pct": 22.73,
+          "log_loss": 0.52545,
+          "brier": 0.17199,
+          "top1": {
+            "hits": 16,
+            "picks": 56,
+            "precision_pct": 28.57,
+            "random_pct": 22.73,
+            "lift": 1.257,
+            "mean_diff": -760.9,
+            "deep_loss_pct": 46.43
+          },
+          "top3": {
+            "hits": 51,
+            "picks": 168,
+            "precision_pct": 30.36,
+            "random_pct": 22.73,
+            "lift": 1.335,
+            "mean_diff": -262.6,
+            "deep_loss_pct": 39.88
+          },
+          "top5": {
+            "hits": 95,
+            "picks": 280,
+            "precision_pct": 33.93,
+            "random_pct": 22.73,
+            "lift": 1.493,
+            "mean_diff": -17.6,
+            "deep_loss_pct": 34.64
+          },
+          "top10": {
+            "hits": 182,
+            "picks": 560,
+            "precision_pct": 32.5,
+            "random_pct": 22.73,
+            "lift": 1.43,
+            "mean_diff": -2.5,
+            "deep_loss_pct": 34.64
+          },
+          "objective": 31.787
+        }
+      },
+      "forecast": {
+        "date": "2026-12-01",
+        "history_latest": "2026-11-29",
+        "top20": [
+          {
+            "number": 122,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.33956,
+            "prior_day_diff": -2037,
+            "prior_day_games": 8613
+          },
+          {
+            "number": 120,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.33838,
+            "prior_day_diff": 4366,
+            "prior_day_games": 10673
+          },
+          {
+            "number": 125,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.33328,
+            "prior_day_diff": 15945,
+            "prior_day_games": 9143
+          },
+          {
+            "number": 748,
+            "machine": "邪神ちゃんドロップキック",
+            "strict_A_probability": 0.32881,
+            "prior_day_diff": -6059,
+            "prior_day_games": 8855
+          },
+          {
+            "number": 121,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.32395,
+            "prior_day_diff": 9205,
+            "prior_day_games": 9637
+          },
+          {
+            "number": 683,
+            "machine": "ゴジラ対エヴァンゲリオン",
+            "strict_A_probability": 0.3222,
+            "prior_day_diff": -4422,
+            "prior_day_games": 6890
+          },
+          {
+            "number": 124,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.32051,
+            "prior_day_diff": 7254,
+            "prior_day_games": 9002
+          },
+          {
+            "number": 65,
+            "machine": "獣王",
+            "strict_A_probability": 0.31691,
+            "prior_day_diff": -712,
+            "prior_day_games": 7369
+          },
+          {
+            "number": 119,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.31584,
+            "prior_day_diff": -5197,
+            "prior_day_games": 9647
+          },
+          {
+            "number": 123,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.31584,
+            "prior_day_diff": -2877,
+            "prior_day_games": 9779
+          },
+          {
+            "number": 760,
+            "machine": "頭文字D 2nd",
+            "strict_A_probability": 0.31295,
+            "prior_day_diff": -3426,
+            "prior_day_games": 6166
+          },
+          {
+            "number": 255,
+            "machine": "アバサー",
+            "strict_A_probability": 0.3117,
+            "prior_day_diff": 3492,
+            "prior_day_games": 7763
+          },
+          {
+            "number": 1002,
+            "machine": "甲鉄城のカバネリ 海門決戦",
+            "strict_A_probability": 0.31017,
+            "prior_day_diff": 3111,
+            "prior_day_games": 4681
+          },
+          {
+            "number": 717,
+            "machine": "革命機ヴァルヴレイヴ",
+            "strict_A_probability": 0.30668,
+            "prior_day_diff": -6543,
+            "prior_day_games": 7818
+          },
+          {
+            "number": 1003,
+            "machine": "甲鉄城のカバネリ 海門決戦",
+            "strict_A_probability": 0.30543,
+            "prior_day_diff": -2597,
+            "prior_day_games": 6439
+          },
+          {
+            "number": 759,
+            "machine": "転生したらスライムだった件",
+            "strict_A_probability": 0.30195,
+            "prior_day_diff": -4203,
+            "prior_day_games": 4834
+          },
+          {
+            "number": 726,
+            "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+            "strict_A_probability": 0.30191,
+            "prior_day_diff": -2766,
+            "prior_day_games": 4771
+          },
+          {
+            "number": 685,
+            "machine": "ゴジラ対エヴァンゲリオン",
+            "strict_A_probability": 0.30093,
+            "prior_day_diff": -2486,
+            "prior_day_games": 5682
+          },
+          {
+            "number": 721,
+            "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+            "strict_A_probability": 0.29685,
+            "prior_day_diff": 1024,
+            "prior_day_games": 4623
+          },
+          {
+            "number": 631,
+            "machine": "革命機ヴァルヴレイヴ2",
+            "strict_A_probability": 0.2963,
+            "prior_day_diff": 489,
+            "prior_day_games": 5629
+          }
+        ],
+        "candidates": 367
+      }
+    },
+    "4000G_+1500": {
+      "label": {
+        "min_games": 4000,
+        "min_diff": 1500,
+        "description": "G >= 4000 and diff >= +1500 (observed proxy, not confirmed high setting)"
+      },
+      "sampling": {
+        "development_train_dates": 54,
+        "validation_dates": 30,
+        "holdout_dates": 56,
+        "development_positive_rate_pct": 13.51,
+        "holdout_positive_rate_pct": 12.56,
+        "candidate_filter": "AT-like only; excludes A-type/Juggler/technical play"
+      },
+      "selection": {
+        "metric": "Sep: 0.2*Top1 + 0.3*Top3 + 0.5*Top5 precision; 1pt complexity guard",
+        "chosen": "mizumoto_l2_loose",
+        "validation": {
+          "prior": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 13.16,
+            "log_loss": 0.3742,
+            "brier": 0.11086,
+            "top1": {
+              "hits": 5,
+              "picks": 30,
+              "precision_pct": 16.67,
+              "random_pct": 13.16,
+              "lift": 1.267,
+              "mean_diff": -111.1,
+              "deep_loss_pct": 13.33
+            },
+            "top3": {
+              "hits": 25,
+              "picks": 90,
+              "precision_pct": 27.78,
+              "random_pct": 13.16,
+              "lift": 2.111,
+              "mean_diff": -99.5,
+              "deep_loss_pct": 38.89
+            },
+            "top5": {
+              "hits": 44,
+              "picks": 150,
+              "precision_pct": 29.33,
+              "random_pct": 13.16,
+              "lift": 2.229,
+              "mean_diff": -108.1,
+              "deep_loss_pct": 39.33
+            },
+            "top10": {
+              "hits": 83,
+              "picks": 300,
+              "precision_pct": 27.67,
+              "random_pct": 13.16,
+              "lift": 2.103,
+              "mean_diff": -134.0,
+              "deep_loss_pct": 38.67
+            },
+            "objective": 26.333
+          },
+          "v1_l2": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 13.16,
+            "log_loss": 0.36941,
+            "brier": 0.10966,
+            "top1": {
+              "hits": 9,
+              "picks": 30,
+              "precision_pct": 30.0,
+              "random_pct": 13.16,
+              "lift": 2.28,
+              "mean_diff": 1002.3,
+              "deep_loss_pct": 26.67
+            },
+            "top3": {
+              "hits": 22,
+              "picks": 90,
+              "precision_pct": 24.44,
+              "random_pct": 13.16,
+              "lift": 1.858,
+              "mean_diff": -545.1,
+              "deep_loss_pct": 41.11
+            },
+            "top5": {
+              "hits": 42,
+              "picks": 150,
+              "precision_pct": 28.0,
+              "random_pct": 13.16,
+              "lift": 2.128,
+              "mean_diff": -128.4,
+              "deep_loss_pct": 44.67
+            },
+            "top10": {
+              "hits": 85,
+              "picks": 300,
+              "precision_pct": 28.33,
+              "random_pct": 13.16,
+              "lift": 2.153,
+              "mean_diff": -146.7,
+              "deep_loss_pct": 40.33
+            },
+            "objective": 27.332
+          },
+          "v2_l2": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 13.16,
+            "log_loss": 0.36939,
+            "brier": 0.10973,
+            "top1": {
+              "hits": 10,
+              "picks": 30,
+              "precision_pct": 33.33,
+              "random_pct": 13.16,
+              "lift": 2.533,
+              "mean_diff": 320.3,
+              "deep_loss_pct": 50.0
+            },
+            "top3": {
+              "hits": 25,
+              "picks": 90,
+              "precision_pct": 27.78,
+              "random_pct": 13.16,
+              "lift": 2.111,
+              "mean_diff": -693.7,
+              "deep_loss_pct": 48.89
+            },
+            "top5": {
+              "hits": 42,
+              "picks": 150,
+              "precision_pct": 28.0,
+              "random_pct": 13.16,
+              "lift": 2.128,
+              "mean_diff": -422.0,
+              "deep_loss_pct": 46.67
+            },
+            "top10": {
+              "hits": 77,
+              "picks": 300,
+              "precision_pct": 25.67,
+              "random_pct": 13.16,
+              "lift": 1.951,
+              "mean_diff": -349.0,
+              "deep_loss_pct": 40.33
+            },
+            "objective": 29.0
+          },
+          "mizumoto_l2": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 13.16,
+            "log_loss": 0.36931,
+            "brier": 0.10968,
+            "top1": {
+              "hits": 11,
+              "picks": 30,
+              "precision_pct": 36.67,
+              "random_pct": 13.16,
+              "lift": 2.787,
+              "mean_diff": 320.8,
+              "deep_loss_pct": 50.0
+            },
+            "top3": {
+              "hits": 30,
+              "picks": 90,
+              "precision_pct": 33.33,
+              "random_pct": 13.16,
+              "lift": 2.533,
+              "mean_diff": 75.5,
+              "deep_loss_pct": 48.89
+            },
+            "top5": {
+              "hits": 43,
+              "picks": 150,
+              "precision_pct": 28.67,
+              "random_pct": 13.16,
+              "lift": 2.179,
+              "mean_diff": -284.6,
+              "deep_loss_pct": 46.0
+            },
+            "top10": {
+              "hits": 80,
+              "picks": 300,
+              "precision_pct": 26.67,
+              "random_pct": 13.16,
+              "lift": 2.027,
+              "mean_diff": -155.3,
+              "deep_loss_pct": 39.67
+            },
+            "objective": 31.668
+          },
+          "mizumoto_l2_loose": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 13.16,
+            "log_loss": 0.36935,
+            "brier": 0.10969,
+            "top1": {
+              "hits": 11,
+              "picks": 30,
+              "precision_pct": 36.67,
+              "random_pct": 13.16,
+              "lift": 2.787,
+              "mean_diff": 320.8,
+              "deep_loss_pct": 50.0
+            },
+            "top3": {
+              "hits": 30,
+              "picks": 90,
+              "precision_pct": 33.33,
+              "random_pct": 13.16,
+              "lift": 2.533,
+              "mean_diff": 75.5,
+              "deep_loss_pct": 48.89
+            },
+            "top5": {
+              "hits": 44,
+              "picks": 150,
+              "precision_pct": 29.33,
+              "random_pct": 13.16,
+              "lift": 2.229,
+              "mean_diff": -243.7,
+              "deep_loss_pct": 46.0
+            },
+            "top10": {
+              "hits": 79,
+              "picks": 300,
+              "precision_pct": 26.33,
+              "random_pct": 13.16,
+              "lift": 2.001,
+              "mean_diff": -198.4,
+              "deep_loss_pct": 40.0
+            },
+            "objective": 31.998
+          },
+          "mizumoto_trees": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 13.16,
+            "log_loss": 0.36947,
+            "brier": 0.10963,
+            "top1": {
+              "hits": 10,
+              "picks": 30,
+              "precision_pct": 33.33,
+              "random_pct": 13.16,
+              "lift": 2.533,
+              "mean_diff": 646.4,
+              "deep_loss_pct": 30.0
+            },
+            "top3": {
+              "hits": 28,
+              "picks": 90,
+              "precision_pct": 31.11,
+              "random_pct": 13.16,
+              "lift": 2.365,
+              "mean_diff": 122.2,
+              "deep_loss_pct": 35.56
+            },
+            "top5": {
+              "hits": 45,
+              "picks": 150,
+              "precision_pct": 30.0,
+              "random_pct": 13.16,
+              "lift": 2.28,
+              "mean_diff": -187.2,
+              "deep_loss_pct": 42.0
+            },
+            "top10": {
+              "hits": 85,
+              "picks": 300,
+              "precision_pct": 28.33,
+              "random_pct": 13.16,
+              "lift": 2.153,
+              "mean_diff": -200.3,
+              "deep_loss_pct": 39.33
+            },
+            "objective": 30.999
+          },
+          "v2_trees": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 13.16,
+            "log_loss": 0.36883,
+            "brier": 0.10964,
+            "top1": {
+              "hits": 9,
+              "picks": 30,
+              "precision_pct": 30.0,
+              "random_pct": 13.16,
+              "lift": 2.28,
+              "mean_diff": 682.4,
+              "deep_loss_pct": 23.33
+            },
+            "top3": {
+              "hits": 30,
+              "picks": 90,
+              "precision_pct": 33.33,
+              "random_pct": 13.16,
+              "lift": 2.533,
+              "mean_diff": 383.0,
+              "deep_loss_pct": 36.67
+            },
+            "top5": {
+              "hits": 46,
+              "picks": 150,
+              "precision_pct": 30.67,
+              "random_pct": 13.16,
+              "lift": 2.331,
+              "mean_diff": 305.1,
+              "deep_loss_pct": 35.33
+            },
+            "top10": {
+              "hits": 82,
+              "picks": 300,
+              "precision_pct": 27.33,
+              "random_pct": 13.16,
+              "lift": 2.077,
+              "mean_diff": -110.6,
+              "deep_loss_pct": 37.33
+            },
+            "objective": 31.334
+          }
+        }
+      },
+      "holdout": {
+        "dates": [
+          "2026-10-01",
+          "2026-11-25"
+        ],
+        "models": {
+          "prior": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 12.56,
+            "log_loss": 0.3605,
+            "brier": 0.10593,
+            "top1": {
+              "hits": 19,
+              "picks": 56,
+              "precision_pct": 33.93,
+              "random_pct": 12.56,
+              "lift": 2.701,
+              "mean_diff": 605.1,
+              "deep_loss_pct": 5.36
+            },
+            "top3": {
+              "hits": 49,
+              "picks": 168,
+              "precision_pct": 29.17,
+              "random_pct": 12.56,
+              "lift": 2.322,
+              "mean_diff": -475.4,
+              "deep_loss_pct": 39.29
+            },
+            "top5": {
+              "hits": 85,
+              "picks": 280,
+              "precision_pct": 30.36,
+              "random_pct": 12.56,
+              "lift": 2.416,
+              "mean_diff": -393.5,
+              "deep_loss_pct": 42.14
+            },
+            "top10": {
+              "hits": 170,
+              "picks": 560,
+              "precision_pct": 30.36,
+              "random_pct": 12.56,
+              "lift": 2.416,
+              "mean_diff": -145.6,
+              "deep_loss_pct": 38.93
+            },
+            "objective": 30.717
+          },
+          "v1_l2": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 12.56,
+            "log_loss": 0.35747,
+            "brier": 0.10524,
+            "top1": {
+              "hits": 18,
+              "picks": 56,
+              "precision_pct": 32.14,
+              "random_pct": 12.56,
+              "lift": 2.558,
+              "mean_diff": 177.5,
+              "deep_loss_pct": 25.0
+            },
+            "top3": {
+              "hits": 49,
+              "picks": 168,
+              "precision_pct": 29.17,
+              "random_pct": 12.56,
+              "lift": 2.322,
+              "mean_diff": -458.4,
+              "deep_loss_pct": 38.69
+            },
+            "top5": {
+              "hits": 94,
+              "picks": 280,
+              "precision_pct": 33.57,
+              "random_pct": 12.56,
+              "lift": 2.672,
+              "mean_diff": -259.9,
+              "deep_loss_pct": 40.0
+            },
+            "top10": {
+              "hits": 176,
+              "picks": 560,
+              "precision_pct": 31.43,
+              "random_pct": 12.56,
+              "lift": 2.502,
+              "mean_diff": -112.2,
+              "deep_loss_pct": 37.86
+            },
+            "objective": 31.964
+          },
+          "v2_l2": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 12.56,
+            "log_loss": 0.35603,
+            "brier": 0.10503,
+            "top1": {
+              "hits": 14,
+              "picks": 56,
+              "precision_pct": 25.0,
+              "random_pct": 12.56,
+              "lift": 1.99,
+              "mean_diff": -231.5,
+              "deep_loss_pct": 35.71
+            },
+            "top3": {
+              "hits": 49,
+              "picks": 168,
+              "precision_pct": 29.17,
+              "random_pct": 12.56,
+              "lift": 2.322,
+              "mean_diff": -469.8,
+              "deep_loss_pct": 44.64
+            },
+            "top5": {
+              "hits": 90,
+              "picks": 280,
+              "precision_pct": 32.14,
+              "random_pct": 12.56,
+              "lift": 2.558,
+              "mean_diff": -304.3,
+              "deep_loss_pct": 41.79
+            },
+            "top10": {
+              "hits": 174,
+              "picks": 560,
+              "precision_pct": 31.07,
+              "random_pct": 12.56,
+              "lift": 2.473,
+              "mean_diff": -126.3,
+              "deep_loss_pct": 38.21
+            },
+            "objective": 29.821
+          },
+          "mizumoto_l2": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 12.56,
+            "log_loss": 0.35637,
+            "brier": 0.10518,
+            "top1": {
+              "hits": 15,
+              "picks": 56,
+              "precision_pct": 26.79,
+              "random_pct": 12.56,
+              "lift": 2.132,
+              "mean_diff": -684.4,
+              "deep_loss_pct": 46.43
+            },
+            "top3": {
+              "hits": 46,
+              "picks": 168,
+              "precision_pct": 27.38,
+              "random_pct": 12.56,
+              "lift": 2.179,
+              "mean_diff": -434.8,
+              "deep_loss_pct": 45.24
+            },
+            "top5": {
+              "hits": 88,
+              "picks": 280,
+              "precision_pct": 31.43,
+              "random_pct": 12.56,
+              "lift": 2.502,
+              "mean_diff": -179.5,
+              "deep_loss_pct": 43.93
+            },
+            "top10": {
+              "hits": 174,
+              "picks": 560,
+              "precision_pct": 31.07,
+              "random_pct": 12.56,
+              "lift": 2.473,
+              "mean_diff": -152.2,
+              "deep_loss_pct": 40.0
+            },
+            "objective": 29.287
+          },
+          "mizumoto_l2_loose": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 12.56,
+            "log_loss": 0.35639,
+            "brier": 0.10519,
+            "top1": {
+              "hits": 15,
+              "picks": 56,
+              "precision_pct": 26.79,
+              "random_pct": 12.56,
+              "lift": 2.132,
+              "mean_diff": -684.4,
+              "deep_loss_pct": 46.43
+            },
+            "top3": {
+              "hits": 47,
+              "picks": 168,
+              "precision_pct": 27.98,
+              "random_pct": 12.56,
+              "lift": 2.227,
+              "mean_diff": -424.0,
+              "deep_loss_pct": 45.24
+            },
+            "top5": {
+              "hits": 89,
+              "picks": 280,
+              "precision_pct": 31.79,
+              "random_pct": 12.56,
+              "lift": 2.53,
+              "mean_diff": -149.0,
+              "deep_loss_pct": 43.57
+            },
+            "top10": {
+              "hits": 174,
+              "picks": 560,
+              "precision_pct": 31.07,
+              "random_pct": 12.56,
+              "lift": 2.473,
+              "mean_diff": -146.0,
+              "deep_loss_pct": 40.0
+            },
+            "objective": 29.647
+          },
+          "mizumoto_trees": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 12.56,
+            "log_loss": 0.36033,
+            "brier": 0.10597,
+            "top1": {
+              "hits": 19,
+              "picks": 56,
+              "precision_pct": 33.93,
+              "random_pct": 12.56,
+              "lift": 2.701,
+              "mean_diff": 316.7,
+              "deep_loss_pct": 30.36
+            },
+            "top3": {
+              "hits": 52,
+              "picks": 168,
+              "precision_pct": 30.95,
+              "random_pct": 12.56,
+              "lift": 2.464,
+              "mean_diff": 31.9,
+              "deep_loss_pct": 38.69
+            },
+            "top5": {
+              "hits": 87,
+              "picks": 280,
+              "precision_pct": 31.07,
+              "random_pct": 12.56,
+              "lift": 2.473,
+              "mean_diff": -4.2,
+              "deep_loss_pct": 38.93
+            },
+            "top10": {
+              "hits": 165,
+              "picks": 560,
+              "precision_pct": 29.46,
+              "random_pct": 12.56,
+              "lift": 2.345,
+              "mean_diff": -56.2,
+              "deep_loss_pct": 36.07
+            },
+            "objective": 31.606
+          },
+          "v2_trees": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 12.56,
+            "log_loss": 0.35675,
+            "brier": 0.10515,
+            "top1": {
+              "hits": 19,
+              "picks": 56,
+              "precision_pct": 33.93,
+              "random_pct": 12.56,
+              "lift": 2.701,
+              "mean_diff": 278.7,
+              "deep_loss_pct": 25.0
+            },
+            "top3": {
+              "hits": 50,
+              "picks": 168,
+              "precision_pct": 29.76,
+              "random_pct": 12.56,
+              "lift": 2.369,
+              "mean_diff": -315.0,
+              "deep_loss_pct": 40.48
+            },
+            "top5": {
+              "hits": 88,
+              "picks": 280,
+              "precision_pct": 31.43,
+              "random_pct": 12.56,
+              "lift": 2.502,
+              "mean_diff": -87.3,
+              "deep_loss_pct": 40.36
+            },
+            "top10": {
+              "hits": 173,
+              "picks": 560,
+              "precision_pct": 30.89,
+              "random_pct": 12.56,
+              "lift": 2.459,
+              "mean_diff": 23.3,
+              "deep_loss_pct": 38.04
+            },
+            "objective": 31.429
+          }
+        },
+        "selected_model": "mizumoto_l2_loose",
+        "selected_metrics": {
+          "days": 56,
+          "seat_predictions": 20552,
+          "base_rate_pct": 12.56,
+          "log_loss": 0.35639,
+          "brier": 0.10519,
+          "top1": {
+            "hits": 15,
+            "picks": 56,
+            "precision_pct": 26.79,
+            "random_pct": 12.56,
+            "lift": 2.132,
+            "mean_diff": -684.4,
+            "deep_loss_pct": 46.43
+          },
+          "top3": {
+            "hits": 47,
+            "picks": 168,
+            "precision_pct": 27.98,
+            "random_pct": 12.56,
+            "lift": 2.227,
+            "mean_diff": -424.0,
+            "deep_loss_pct": 45.24
+          },
+          "top5": {
+            "hits": 89,
+            "picks": 280,
+            "precision_pct": 31.79,
+            "random_pct": 12.56,
+            "lift": 2.53,
+            "mean_diff": -149.0,
+            "deep_loss_pct": 43.57
+          },
+          "top10": {
+            "hits": 174,
+            "picks": 560,
+            "precision_pct": 31.07,
+            "random_pct": 12.56,
+            "lift": 2.473,
+            "mean_diff": -146.0,
+            "deep_loss_pct": 40.0
+          },
+          "objective": 29.647
+        }
+      },
+      "forecast": {
+        "date": "2026-12-01",
+        "history_latest": "2026-11-29",
+        "top20": [
+          {
+            "number": 122,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.33614,
+            "prior_day_diff": -2037,
+            "prior_day_games": 8613
+          },
+          {
+            "number": 125,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.336,
+            "prior_day_diff": 15945,
+            "prior_day_games": 9143
+          },
+          {
+            "number": 121,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.32344,
+            "prior_day_diff": 9205,
+            "prior_day_games": 9637
+          },
+          {
+            "number": 124,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.30287,
+            "prior_day_diff": 7254,
+            "prior_day_games": 9002
+          },
+          {
+            "number": 120,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.28194,
+            "prior_day_diff": 4366,
+            "prior_day_games": 10673
+          },
+          {
+            "number": 255,
+            "machine": "アバサー",
+            "strict_A_probability": 0.27825,
+            "prior_day_diff": 3492,
+            "prior_day_games": 7763
+          },
+          {
+            "number": 123,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.27597,
+            "prior_day_diff": -2877,
+            "prior_day_games": 9779
+          },
+          {
+            "number": 119,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.26354,
+            "prior_day_diff": -5197,
+            "prior_day_games": 9647
+          },
+          {
+            "number": 717,
+            "machine": "革命機ヴァルヴレイヴ",
+            "strict_A_probability": 0.23841,
+            "prior_day_diff": -6543,
+            "prior_day_games": 7818
+          },
+          {
+            "number": 1008,
+            "machine": "革命機ヴァルヴレイヴ",
+            "strict_A_probability": 0.233,
+            "prior_day_diff": -4252,
+            "prior_day_games": 5991
+          },
+          {
+            "number": 748,
+            "machine": "邪神ちゃんドロップキック",
+            "strict_A_probability": 0.23249,
+            "prior_day_diff": -6059,
+            "prior_day_games": 8855
+          },
+          {
+            "number": 1012,
+            "machine": "からくりサーカス2",
+            "strict_A_probability": 0.21675,
+            "prior_day_diff": -3768,
+            "prior_day_games": 4483
+          },
+          {
+            "number": 1007,
+            "machine": "革命機ヴァルヴレイヴ",
+            "strict_A_probability": 0.20716,
+            "prior_day_diff": -2989,
+            "prior_day_games": 8155
+          },
+          {
+            "number": 65,
+            "machine": "獣王",
+            "strict_A_probability": 0.20637,
+            "prior_day_diff": -712,
+            "prior_day_games": 7369
+          },
+          {
+            "number": 683,
+            "machine": "ゴジラ対エヴァンゲリオン",
+            "strict_A_probability": 0.19097,
+            "prior_day_diff": -4422,
+            "prior_day_games": 6890
+          },
+          {
+            "number": 666,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.19038,
+            "prior_day_diff": -1963,
+            "prior_day_games": 7643
+          },
+          {
+            "number": 685,
+            "machine": "ゴジラ対エヴァンゲリオン",
+            "strict_A_probability": 0.18787,
+            "prior_day_diff": -2486,
+            "prior_day_games": 5682
+          },
+          {
+            "number": 53,
+            "machine": "北斗の拳",
+            "strict_A_probability": 0.18462,
+            "prior_day_diff": -2717,
+            "prior_day_games": 4942
+          },
+          {
+            "number": 635,
+            "machine": "革命機ヴァルヴレイヴ2",
+            "strict_A_probability": 0.18374,
+            "prior_day_diff": -4712,
+            "prior_day_games": 5999
+          },
+          {
+            "number": 1003,
+            "machine": "甲鉄城のカバネリ 海門決戦",
+            "strict_A_probability": 0.18318,
+            "prior_day_diff": -2597,
+            "prior_day_games": 6439
+          }
+        ],
+        "candidates": 367
+      }
+    },
+    "5000G_+1500": {
+      "label": {
+        "min_games": 5000,
+        "min_diff": 1500,
+        "description": "G >= 5000 and diff >= +1500 (observed proxy, not confirmed high setting)"
+      },
+      "sampling": {
+        "development_train_dates": 54,
+        "validation_dates": 30,
+        "holdout_dates": 56,
+        "development_positive_rate_pct": 7.73,
+        "holdout_positive_rate_pct": 7.75,
+        "candidate_filter": "AT-like only; excludes A-type/Juggler/technical play"
+      },
+      "selection": {
+        "metric": "Sep: 0.2*Top1 + 0.3*Top3 + 0.5*Top5 precision; 1pt complexity guard",
+        "chosen": "mizumoto_trees",
+        "validation": {
+          "prior": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 8.04,
+            "log_loss": 0.24675,
+            "brier": 0.06875,
+            "top1": {
+              "hits": 5,
+              "picks": 30,
+              "precision_pct": 16.67,
+              "random_pct": 8.04,
+              "lift": 2.073,
+              "mean_diff": -111.1,
+              "deep_loss_pct": 13.33
+            },
+            "top3": {
+              "hits": 25,
+              "picks": 90,
+              "precision_pct": 27.78,
+              "random_pct": 8.04,
+              "lift": 3.455,
+              "mean_diff": -88.6,
+              "deep_loss_pct": 38.89
+            },
+            "top5": {
+              "hits": 44,
+              "picks": 150,
+              "precision_pct": 29.33,
+              "random_pct": 8.04,
+              "lift": 3.648,
+              "mean_diff": -70.0,
+              "deep_loss_pct": 41.33
+            },
+            "top10": {
+              "hits": 86,
+              "picks": 300,
+              "precision_pct": 28.67,
+              "random_pct": 8.04,
+              "lift": 3.565,
+              "mean_diff": -127.7,
+              "deep_loss_pct": 39.33
+            },
+            "objective": 26.333
+          },
+          "v1_l2": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 8.04,
+            "log_loss": 0.24602,
+            "brier": 0.06855,
+            "top1": {
+              "hits": 7,
+              "picks": 30,
+              "precision_pct": 23.33,
+              "random_pct": 8.04,
+              "lift": 2.902,
+              "mean_diff": 736.9,
+              "deep_loss_pct": 13.33
+            },
+            "top3": {
+              "hits": 22,
+              "picks": 90,
+              "precision_pct": 24.44,
+              "random_pct": 8.04,
+              "lift": 3.04,
+              "mean_diff": -401.3,
+              "deep_loss_pct": 42.22
+            },
+            "top5": {
+              "hits": 44,
+              "picks": 150,
+              "precision_pct": 29.33,
+              "random_pct": 8.04,
+              "lift": 3.648,
+              "mean_diff": -97.7,
+              "deep_loss_pct": 46.0
+            },
+            "top10": {
+              "hits": 84,
+              "picks": 300,
+              "precision_pct": 28.0,
+              "random_pct": 8.04,
+              "lift": 3.482,
+              "mean_diff": -183.7,
+              "deep_loss_pct": 40.67
+            },
+            "objective": 26.663
+          },
+          "v2_l2": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 8.04,
+            "log_loss": 0.2473,
+            "brier": 0.06889,
+            "top1": {
+              "hits": 7,
+              "picks": 30,
+              "precision_pct": 23.33,
+              "random_pct": 8.04,
+              "lift": 2.902,
+              "mean_diff": -401.7,
+              "deep_loss_pct": 43.33
+            },
+            "top3": {
+              "hits": 27,
+              "picks": 90,
+              "precision_pct": 30.0,
+              "random_pct": 8.04,
+              "lift": 3.731,
+              "mean_diff": 198.1,
+              "deep_loss_pct": 38.89
+            },
+            "top5": {
+              "hits": 38,
+              "picks": 150,
+              "precision_pct": 25.33,
+              "random_pct": 8.04,
+              "lift": 3.151,
+              "mean_diff": -613.1,
+              "deep_loss_pct": 48.0
+            },
+            "top10": {
+              "hits": 76,
+              "picks": 300,
+              "precision_pct": 25.33,
+              "random_pct": 8.04,
+              "lift": 3.151,
+              "mean_diff": -367.0,
+              "deep_loss_pct": 41.0
+            },
+            "objective": 26.331
+          },
+          "mizumoto_l2": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 8.04,
+            "log_loss": 0.24762,
+            "brier": 0.06885,
+            "top1": {
+              "hits": 7,
+              "picks": 30,
+              "precision_pct": 23.33,
+              "random_pct": 8.04,
+              "lift": 2.902,
+              "mean_diff": 190.1,
+              "deep_loss_pct": 40.0
+            },
+            "top3": {
+              "hits": 24,
+              "picks": 90,
+              "precision_pct": 26.67,
+              "random_pct": 8.04,
+              "lift": 3.316,
+              "mean_diff": 43.9,
+              "deep_loss_pct": 40.0
+            },
+            "top5": {
+              "hits": 38,
+              "picks": 150,
+              "precision_pct": 25.33,
+              "random_pct": 8.04,
+              "lift": 3.151,
+              "mean_diff": -299.7,
+              "deep_loss_pct": 41.33
+            },
+            "top10": {
+              "hits": 79,
+              "picks": 300,
+              "precision_pct": 26.33,
+              "random_pct": 8.04,
+              "lift": 3.275,
+              "mean_diff": -327.9,
+              "deep_loss_pct": 40.0
+            },
+            "objective": 25.332
+          },
+          "mizumoto_l2_loose": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 8.04,
+            "log_loss": 0.24766,
+            "brier": 0.06885,
+            "top1": {
+              "hits": 7,
+              "picks": 30,
+              "precision_pct": 23.33,
+              "random_pct": 8.04,
+              "lift": 2.902,
+              "mean_diff": 190.1,
+              "deep_loss_pct": 40.0
+            },
+            "top3": {
+              "hits": 24,
+              "picks": 90,
+              "precision_pct": 26.67,
+              "random_pct": 8.04,
+              "lift": 3.316,
+              "mean_diff": 43.9,
+              "deep_loss_pct": 40.0
+            },
+            "top5": {
+              "hits": 39,
+              "picks": 150,
+              "precision_pct": 26.0,
+              "random_pct": 8.04,
+              "lift": 3.234,
+              "mean_diff": -212.1,
+              "deep_loss_pct": 40.67
+            },
+            "top10": {
+              "hits": 79,
+              "picks": 300,
+              "precision_pct": 26.33,
+              "random_pct": 8.04,
+              "lift": 3.275,
+              "mean_diff": -328.0,
+              "deep_loss_pct": 40.0
+            },
+            "objective": 25.667
+          },
+          "mizumoto_trees": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 8.04,
+            "log_loss": 0.24207,
+            "brier": 0.06782,
+            "top1": {
+              "hits": 9,
+              "picks": 30,
+              "precision_pct": 30.0,
+              "random_pct": 8.04,
+              "lift": 3.731,
+              "mean_diff": -236.7,
+              "deep_loss_pct": 40.0
+            },
+            "top3": {
+              "hits": 28,
+              "picks": 90,
+              "precision_pct": 31.11,
+              "random_pct": 8.04,
+              "lift": 3.869,
+              "mean_diff": -245.9,
+              "deep_loss_pct": 46.67
+            },
+            "top5": {
+              "hits": 46,
+              "picks": 150,
+              "precision_pct": 30.67,
+              "random_pct": 8.04,
+              "lift": 3.814,
+              "mean_diff": -26.9,
+              "deep_loss_pct": 40.0
+            },
+            "top10": {
+              "hits": 83,
+              "picks": 300,
+              "precision_pct": 27.67,
+              "random_pct": 8.04,
+              "lift": 3.441,
+              "mean_diff": -151.3,
+              "deep_loss_pct": 38.67
+            },
+            "objective": 30.668
+          },
+          "v2_trees": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 8.04,
+            "log_loss": 0.24264,
+            "brier": 0.06802,
+            "top1": {
+              "hits": 8,
+              "picks": 30,
+              "precision_pct": 26.67,
+              "random_pct": 8.04,
+              "lift": 3.316,
+              "mean_diff": 423.1,
+              "deep_loss_pct": 20.0
+            },
+            "top3": {
+              "hits": 26,
+              "picks": 90,
+              "precision_pct": 28.89,
+              "random_pct": 8.04,
+              "lift": 3.593,
+              "mean_diff": 9.7,
+              "deep_loss_pct": 41.11
+            },
+            "top5": {
+              "hits": 41,
+              "picks": 150,
+              "precision_pct": 27.33,
+              "random_pct": 8.04,
+              "lift": 3.399,
+              "mean_diff": -176.2,
+              "deep_loss_pct": 40.67
+            },
+            "top10": {
+              "hits": 75,
+              "picks": 300,
+              "precision_pct": 25.0,
+              "random_pct": 8.04,
+              "lift": 3.109,
+              "mean_diff": -264.2,
+              "deep_loss_pct": 39.0
+            },
+            "objective": 27.666
+          }
+        }
+      },
+      "holdout": {
+        "dates": [
+          "2026-10-01",
+          "2026-11-25"
+        ],
+        "models": {
+          "prior": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 7.75,
+            "log_loss": 0.23789,
+            "brier": 0.06617,
+            "top1": {
+              "hits": 19,
+              "picks": 56,
+              "precision_pct": 33.93,
+              "random_pct": 7.75,
+              "lift": 4.38,
+              "mean_diff": 605.1,
+              "deep_loss_pct": 5.36
+            },
+            "top3": {
+              "hits": 46,
+              "picks": 168,
+              "precision_pct": 27.38,
+              "random_pct": 7.75,
+              "lift": 3.535,
+              "mean_diff": -526.5,
+              "deep_loss_pct": 39.88
+            },
+            "top5": {
+              "hits": 84,
+              "picks": 280,
+              "precision_pct": 30.0,
+              "random_pct": 7.75,
+              "lift": 3.873,
+              "mean_diff": -390.5,
+              "deep_loss_pct": 41.79
+            },
+            "top10": {
+              "hits": 168,
+              "picks": 560,
+              "precision_pct": 30.0,
+              "random_pct": 7.75,
+              "lift": 3.873,
+              "mean_diff": -58.1,
+              "deep_loss_pct": 38.75
+            },
+            "objective": 30.0
+          },
+          "v1_l2": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 7.75,
+            "log_loss": 0.23861,
+            "brier": 0.06624,
+            "top1": {
+              "hits": 17,
+              "picks": 56,
+              "precision_pct": 30.36,
+              "random_pct": 7.75,
+              "lift": 3.919,
+              "mean_diff": 171.3,
+              "deep_loss_pct": 14.29
+            },
+            "top3": {
+              "hits": 49,
+              "picks": 168,
+              "precision_pct": 29.17,
+              "random_pct": 7.75,
+              "lift": 3.765,
+              "mean_diff": -409.9,
+              "deep_loss_pct": 37.5
+            },
+            "top5": {
+              "hits": 88,
+              "picks": 280,
+              "precision_pct": 31.43,
+              "random_pct": 7.75,
+              "lift": 4.057,
+              "mean_diff": -243.4,
+              "deep_loss_pct": 40.0
+            },
+            "top10": {
+              "hits": 167,
+              "picks": 560,
+              "precision_pct": 29.82,
+              "random_pct": 7.75,
+              "lift": 3.85,
+              "mean_diff": -145.7,
+              "deep_loss_pct": 37.86
+            },
+            "objective": 30.538
+          },
+          "v2_l2": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 7.75,
+            "log_loss": 0.23706,
+            "brier": 0.06603,
+            "top1": {
+              "hits": 16,
+              "picks": 56,
+              "precision_pct": 28.57,
+              "random_pct": 7.75,
+              "lift": 3.688,
+              "mean_diff": -72.4,
+              "deep_loss_pct": 26.79
+            },
+            "top3": {
+              "hits": 48,
+              "picks": 168,
+              "precision_pct": 28.57,
+              "random_pct": 7.75,
+              "lift": 3.688,
+              "mean_diff": -396.2,
+              "deep_loss_pct": 39.29
+            },
+            "top5": {
+              "hits": 85,
+              "picks": 280,
+              "precision_pct": 30.36,
+              "random_pct": 7.75,
+              "lift": 3.919,
+              "mean_diff": -233.4,
+              "deep_loss_pct": 41.07
+            },
+            "top10": {
+              "hits": 170,
+              "picks": 560,
+              "precision_pct": 30.36,
+              "random_pct": 7.75,
+              "lift": 3.919,
+              "mean_diff": -135.4,
+              "deep_loss_pct": 38.04
+            },
+            "objective": 29.465
+          },
+          "mizumoto_l2": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 7.75,
+            "log_loss": 0.23728,
+            "brier": 0.06599,
+            "top1": {
+              "hits": 19,
+              "picks": 56,
+              "precision_pct": 33.93,
+              "random_pct": 7.75,
+              "lift": 4.38,
+              "mean_diff": 199.2,
+              "deep_loss_pct": 23.21
+            },
+            "top3": {
+              "hits": 50,
+              "picks": 168,
+              "precision_pct": 29.76,
+              "random_pct": 7.75,
+              "lift": 3.842,
+              "mean_diff": -200.9,
+              "deep_loss_pct": 39.29
+            },
+            "top5": {
+              "hits": 85,
+              "picks": 280,
+              "precision_pct": 30.36,
+              "random_pct": 7.75,
+              "lift": 3.919,
+              "mean_diff": -182.5,
+              "deep_loss_pct": 41.07
+            },
+            "top10": {
+              "hits": 167,
+              "picks": 560,
+              "precision_pct": 29.82,
+              "random_pct": 7.75,
+              "lift": 3.85,
+              "mean_diff": -144.3,
+              "deep_loss_pct": 38.21
+            },
+            "objective": 30.894
+          },
+          "mizumoto_l2_loose": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 7.75,
+            "log_loss": 0.2373,
+            "brier": 0.06599,
+            "top1": {
+              "hits": 19,
+              "picks": 56,
+              "precision_pct": 33.93,
+              "random_pct": 7.75,
+              "lift": 4.38,
+              "mean_diff": 172.7,
+              "deep_loss_pct": 23.21
+            },
+            "top3": {
+              "hits": 50,
+              "picks": 168,
+              "precision_pct": 29.76,
+              "random_pct": 7.75,
+              "lift": 3.842,
+              "mean_diff": -195.6,
+              "deep_loss_pct": 39.29
+            },
+            "top5": {
+              "hits": 85,
+              "picks": 280,
+              "precision_pct": 30.36,
+              "random_pct": 7.75,
+              "lift": 3.919,
+              "mean_diff": -182.5,
+              "deep_loss_pct": 41.07
+            },
+            "top10": {
+              "hits": 167,
+              "picks": 560,
+              "precision_pct": 29.82,
+              "random_pct": 7.75,
+              "lift": 3.85,
+              "mean_diff": -144.8,
+              "deep_loss_pct": 38.21
+            },
+            "objective": 30.894
+          },
+          "mizumoto_trees": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 7.75,
+            "log_loss": 0.23816,
+            "brier": 0.06623,
+            "top1": {
+              "hits": 15,
+              "picks": 56,
+              "precision_pct": 26.79,
+              "random_pct": 7.75,
+              "lift": 3.458,
+              "mean_diff": -778.6,
+              "deep_loss_pct": 39.29
+            },
+            "top3": {
+              "hits": 50,
+              "picks": 168,
+              "precision_pct": 29.76,
+              "random_pct": 7.75,
+              "lift": 3.842,
+              "mean_diff": -450.2,
+              "deep_loss_pct": 41.67
+            },
+            "top5": {
+              "hits": 90,
+              "picks": 280,
+              "precision_pct": 32.14,
+              "random_pct": 7.75,
+              "lift": 4.149,
+              "mean_diff": -139.3,
+              "deep_loss_pct": 43.21
+            },
+            "top10": {
+              "hits": 160,
+              "picks": 560,
+              "precision_pct": 28.57,
+              "random_pct": 7.75,
+              "lift": 3.688,
+              "mean_diff": -93.7,
+              "deep_loss_pct": 38.21
+            },
+            "objective": 30.356
+          },
+          "v2_trees": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 7.75,
+            "log_loss": 0.23457,
+            "brier": 0.06551,
+            "top1": {
+              "hits": 22,
+              "picks": 56,
+              "precision_pct": 39.29,
+              "random_pct": 7.75,
+              "lift": 5.072,
+              "mean_diff": 663.2,
+              "deep_loss_pct": 23.21
+            },
+            "top3": {
+              "hits": 52,
+              "picks": 168,
+              "precision_pct": 30.95,
+              "random_pct": 7.75,
+              "lift": 3.996,
+              "mean_diff": -61.8,
+              "deep_loss_pct": 35.12
+            },
+            "top5": {
+              "hits": 86,
+              "picks": 280,
+              "precision_pct": 30.71,
+              "random_pct": 7.75,
+              "lift": 3.965,
+              "mean_diff": -151.4,
+              "deep_loss_pct": 40.0
+            },
+            "top10": {
+              "hits": 167,
+              "picks": 560,
+              "precision_pct": 29.82,
+              "random_pct": 7.75,
+              "lift": 3.85,
+              "mean_diff": -27.9,
+              "deep_loss_pct": 38.57
+            },
+            "objective": 32.498
+          }
+        },
+        "selected_model": "mizumoto_trees",
+        "selected_metrics": {
+          "days": 56,
+          "seat_predictions": 20552,
+          "base_rate_pct": 7.75,
+          "log_loss": 0.23816,
+          "brier": 0.06623,
+          "top1": {
+            "hits": 15,
+            "picks": 56,
+            "precision_pct": 26.79,
+            "random_pct": 7.75,
+            "lift": 3.458,
+            "mean_diff": -778.6,
+            "deep_loss_pct": 39.29
+          },
+          "top3": {
+            "hits": 50,
+            "picks": 168,
+            "precision_pct": 29.76,
+            "random_pct": 7.75,
+            "lift": 3.842,
+            "mean_diff": -450.2,
+            "deep_loss_pct": 41.67
+          },
+          "top5": {
+            "hits": 90,
+            "picks": 280,
+            "precision_pct": 32.14,
+            "random_pct": 7.75,
+            "lift": 4.149,
+            "mean_diff": -139.3,
+            "deep_loss_pct": 43.21
+          },
+          "top10": {
+            "hits": 160,
+            "picks": 560,
+            "precision_pct": 28.57,
+            "random_pct": 7.75,
+            "lift": 3.688,
+            "mean_diff": -93.7,
+            "deep_loss_pct": 38.21
+          },
+          "objective": 30.356
+        }
+      },
+      "forecast": {
+        "date": "2026-12-01",
+        "history_latest": "2026-11-29",
+        "top20": [
+          {
+            "number": 125,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.26924,
+            "prior_day_diff": 15945,
+            "prior_day_games": 9143
+          },
+          {
+            "number": 120,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.26276,
+            "prior_day_diff": 4366,
+            "prior_day_games": 10673
+          },
+          {
+            "number": 121,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.26086,
+            "prior_day_diff": 9205,
+            "prior_day_games": 9637
+          },
+          {
+            "number": 124,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.26086,
+            "prior_day_diff": 7254,
+            "prior_day_games": 9002
+          },
+          {
+            "number": 122,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.25942,
+            "prior_day_diff": -2037,
+            "prior_day_games": 8613
+          },
+          {
+            "number": 255,
+            "machine": "アバサー",
+            "strict_A_probability": 0.23994,
+            "prior_day_diff": 3492,
+            "prior_day_games": 7763
+          },
+          {
+            "number": 123,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.22462,
+            "prior_day_diff": -2877,
+            "prior_day_games": 9779
+          },
+          {
+            "number": 119,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.21617,
+            "prior_day_diff": -5197,
+            "prior_day_games": 9647
+          },
+          {
+            "number": 66,
+            "machine": "Vivy ‐Fluorite Eye's Song‐",
+            "strict_A_probability": 0.2063,
+            "prior_day_diff": 4906,
+            "prior_day_games": 7880
+          },
+          {
+            "number": 748,
+            "machine": "邪神ちゃんドロップキック",
+            "strict_A_probability": 0.1962,
+            "prior_day_diff": -6059,
+            "prior_day_games": 8855
+          },
+          {
+            "number": 671,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.18874,
+            "prior_day_diff": -1565,
+            "prior_day_games": 8448
+          },
+          {
+            "number": 717,
+            "machine": "革命機ヴァルヴレイヴ",
+            "strict_A_probability": 0.18637,
+            "prior_day_diff": -6543,
+            "prior_day_games": 7818
+          },
+          {
+            "number": 672,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.18615,
+            "prior_day_diff": -1482,
+            "prior_day_games": 6720
+          },
+          {
+            "number": 663,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.18388,
+            "prior_day_diff": 744,
+            "prior_day_games": 7494
+          },
+          {
+            "number": 666,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.17679,
+            "prior_day_diff": -1963,
+            "prior_day_games": 7643
+          },
+          {
+            "number": 670,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.17496,
+            "prior_day_diff": 3303,
+            "prior_day_games": 9625
+          },
+          {
+            "number": 81,
+            "machine": "少女☆歌劇 レヴュースタァライト ‐The SLOT‐",
+            "strict_A_probability": 0.17292,
+            "prior_day_diff": 4064,
+            "prior_day_games": 7712
+          },
+          {
+            "number": 1008,
+            "machine": "革命機ヴァルヴレイヴ",
+            "strict_A_probability": 0.16776,
+            "prior_day_diff": -4252,
+            "prior_day_games": 5991
+          },
+          {
+            "number": 73,
+            "machine": "ワールドダイスター",
+            "strict_A_probability": 0.16232,
+            "prior_day_diff": -1743,
+            "prior_day_games": 4976
+          },
+          {
+            "number": 683,
+            "machine": "ゴジラ対エヴァンゲリオン",
+            "strict_A_probability": 0.159,
+            "prior_day_diff": -4422,
+            "prior_day_games": 6890
+          }
+        ],
+        "candidates": 367
+      }
+    },
+    "6000G_+1500": {
+      "label": {
+        "min_games": 6000,
+        "min_diff": 1500,
+        "description": "G >= 6000 and diff >= +1500 (observed proxy, not confirmed high setting)"
+      },
+      "sampling": {
+        "development_train_dates": 54,
+        "validation_dates": 30,
+        "holdout_dates": 56,
+        "development_positive_rate_pct": 4.09,
+        "holdout_positive_rate_pct": 4.76,
+        "candidate_filter": "AT-like only; excludes A-type/Juggler/technical play"
+      },
+      "selection": {
+        "metric": "Sep: 0.2*Top1 + 0.3*Top3 + 0.5*Top5 precision; 1pt complexity guard",
+        "chosen": "v2_trees",
+        "validation": {
+          "prior": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 4.78,
+            "log_loss": 0.14731,
+            "brier": 0.04071,
+            "top1": {
+              "hits": 5,
+              "picks": 30,
+              "precision_pct": 16.67,
+              "random_pct": 4.78,
+              "lift": 3.486,
+              "mean_diff": -111.1,
+              "deep_loss_pct": 13.33
+            },
+            "top3": {
+              "hits": 25,
+              "picks": 90,
+              "precision_pct": 27.78,
+              "random_pct": 4.78,
+              "lift": 5.81,
+              "mean_diff": -99.5,
+              "deep_loss_pct": 38.89
+            },
+            "top5": {
+              "hits": 46,
+              "picks": 150,
+              "precision_pct": 30.67,
+              "random_pct": 4.78,
+              "lift": 6.414,
+              "mean_diff": 30.6,
+              "deep_loss_pct": 42.0
+            },
+            "top10": {
+              "hits": 77,
+              "picks": 300,
+              "precision_pct": 25.67,
+              "random_pct": 4.78,
+              "lift": 5.368,
+              "mean_diff": -212.5,
+              "deep_loss_pct": 40.67
+            },
+            "objective": 27.003
+          },
+          "v1_l2": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 4.78,
+            "log_loss": 0.15411,
+            "brier": 0.04155,
+            "top1": {
+              "hits": 3,
+              "picks": 30,
+              "precision_pct": 10.0,
+              "random_pct": 4.78,
+              "lift": 2.092,
+              "mean_diff": -1018.7,
+              "deep_loss_pct": 40.0
+            },
+            "top3": {
+              "hits": 25,
+              "picks": 90,
+              "precision_pct": 27.78,
+              "random_pct": 4.78,
+              "lift": 5.81,
+              "mean_diff": -39.4,
+              "deep_loss_pct": 40.0
+            },
+            "top5": {
+              "hits": 47,
+              "picks": 150,
+              "precision_pct": 31.33,
+              "random_pct": 4.78,
+              "lift": 6.553,
+              "mean_diff": 69.6,
+              "deep_loss_pct": 41.33
+            },
+            "top10": {
+              "hits": 84,
+              "picks": 300,
+              "precision_pct": 28.0,
+              "random_pct": 4.78,
+              "lift": 5.856,
+              "mean_diff": -173.0,
+              "deep_loss_pct": 39.67
+            },
+            "objective": 25.999
+          },
+          "v2_l2": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 4.78,
+            "log_loss": 0.15356,
+            "brier": 0.04156,
+            "top1": {
+              "hits": 7,
+              "picks": 30,
+              "precision_pct": 23.33,
+              "random_pct": 4.78,
+              "lift": 4.88,
+              "mean_diff": 347.6,
+              "deep_loss_pct": 33.33
+            },
+            "top3": {
+              "hits": 22,
+              "picks": 90,
+              "precision_pct": 24.44,
+              "random_pct": 4.78,
+              "lift": 5.113,
+              "mean_diff": -406.7,
+              "deep_loss_pct": 44.44
+            },
+            "top5": {
+              "hits": 34,
+              "picks": 150,
+              "precision_pct": 22.67,
+              "random_pct": 4.78,
+              "lift": 4.741,
+              "mean_diff": -873.5,
+              "deep_loss_pct": 47.33
+            },
+            "top10": {
+              "hits": 77,
+              "picks": 300,
+              "precision_pct": 25.67,
+              "random_pct": 4.78,
+              "lift": 5.368,
+              "mean_diff": -304.6,
+              "deep_loss_pct": 41.0
+            },
+            "objective": 23.333
+          },
+          "mizumoto_l2": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 4.78,
+            "log_loss": 0.15328,
+            "brier": 0.04135,
+            "top1": {
+              "hits": 10,
+              "picks": 30,
+              "precision_pct": 33.33,
+              "random_pct": 4.78,
+              "lift": 6.972,
+              "mean_diff": 1195.7,
+              "deep_loss_pct": 26.67
+            },
+            "top3": {
+              "hits": 23,
+              "picks": 90,
+              "precision_pct": 25.56,
+              "random_pct": 4.78,
+              "lift": 5.345,
+              "mean_diff": 37.3,
+              "deep_loss_pct": 38.89
+            },
+            "top5": {
+              "hits": 40,
+              "picks": 150,
+              "precision_pct": 26.67,
+              "random_pct": 4.78,
+              "lift": 5.577,
+              "mean_diff": -199.1,
+              "deep_loss_pct": 40.0
+            },
+            "top10": {
+              "hits": 83,
+              "picks": 300,
+              "precision_pct": 27.67,
+              "random_pct": 4.78,
+              "lift": 5.787,
+              "mean_diff": -176.3,
+              "deep_loss_pct": 38.0
+            },
+            "objective": 27.669
+          },
+          "mizumoto_l2_loose": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 4.78,
+            "log_loss": 0.15334,
+            "brier": 0.04135,
+            "top1": {
+              "hits": 10,
+              "picks": 30,
+              "precision_pct": 33.33,
+              "random_pct": 4.78,
+              "lift": 6.972,
+              "mean_diff": 1195.7,
+              "deep_loss_pct": 26.67
+            },
+            "top3": {
+              "hits": 23,
+              "picks": 90,
+              "precision_pct": 25.56,
+              "random_pct": 4.78,
+              "lift": 5.345,
+              "mean_diff": 75.5,
+              "deep_loss_pct": 40.0
+            },
+            "top5": {
+              "hits": 40,
+              "picks": 150,
+              "precision_pct": 26.67,
+              "random_pct": 4.78,
+              "lift": 5.577,
+              "mean_diff": -211.7,
+              "deep_loss_pct": 40.0
+            },
+            "top10": {
+              "hits": 82,
+              "picks": 300,
+              "precision_pct": 27.33,
+              "random_pct": 4.78,
+              "lift": 5.717,
+              "mean_diff": -196.3,
+              "deep_loss_pct": 38.0
+            },
+            "objective": 27.669
+          },
+          "mizumoto_trees": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 4.78,
+            "log_loss": 0.1445,
+            "brier": 0.04039,
+            "top1": {
+              "hits": 10,
+              "picks": 30,
+              "precision_pct": 33.33,
+              "random_pct": 4.78,
+              "lift": 6.972,
+              "mean_diff": 190.4,
+              "deep_loss_pct": 33.33
+            },
+            "top3": {
+              "hits": 28,
+              "picks": 90,
+              "precision_pct": 31.11,
+              "random_pct": 4.78,
+              "lift": 6.507,
+              "mean_diff": 136.7,
+              "deep_loss_pct": 37.78
+            },
+            "top5": {
+              "hits": 43,
+              "picks": 150,
+              "precision_pct": 28.67,
+              "random_pct": 4.78,
+              "lift": 5.996,
+              "mean_diff": 52.9,
+              "deep_loss_pct": 37.33
+            },
+            "top10": {
+              "hits": 76,
+              "picks": 300,
+              "precision_pct": 25.33,
+              "random_pct": 4.78,
+              "lift": 5.299,
+              "mean_diff": -59.4,
+              "deep_loss_pct": 37.67
+            },
+            "objective": 30.334
+          },
+          "v2_trees": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 4.78,
+            "log_loss": 0.14434,
+            "brier": 0.04034,
+            "top1": {
+              "hits": 11,
+              "picks": 30,
+              "precision_pct": 36.67,
+              "random_pct": 4.78,
+              "lift": 7.669,
+              "mean_diff": 1051.9,
+              "deep_loss_pct": 40.0
+            },
+            "top3": {
+              "hits": 24,
+              "picks": 90,
+              "precision_pct": 26.67,
+              "random_pct": 4.78,
+              "lift": 5.577,
+              "mean_diff": -217.8,
+              "deep_loss_pct": 43.33
+            },
+            "top5": {
+              "hits": 45,
+              "picks": 150,
+              "precision_pct": 30.0,
+              "random_pct": 4.78,
+              "lift": 6.275,
+              "mean_diff": 62.1,
+              "deep_loss_pct": 40.0
+            },
+            "top10": {
+              "hits": 71,
+              "picks": 300,
+              "precision_pct": 23.67,
+              "random_pct": 4.78,
+              "lift": 4.95,
+              "mean_diff": -255.0,
+              "deep_loss_pct": 39.0
+            },
+            "objective": 30.335
+          }
+        }
+      },
+      "holdout": {
+        "dates": [
+          "2026-10-01",
+          "2026-11-25"
+        ],
+        "models": {
+          "prior": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 4.76,
+            "log_loss": 0.14774,
+            "brier": 0.04075,
+            "top1": {
+              "hits": 19,
+              "picks": 56,
+              "precision_pct": 33.93,
+              "random_pct": 4.76,
+              "lift": 7.123,
+              "mean_diff": 605.1,
+              "deep_loss_pct": 5.36
+            },
+            "top3": {
+              "hits": 44,
+              "picks": 168,
+              "precision_pct": 26.19,
+              "random_pct": 4.76,
+              "lift": 5.498,
+              "mean_diff": -499.3,
+              "deep_loss_pct": 39.29
+            },
+            "top5": {
+              "hits": 83,
+              "picks": 280,
+              "precision_pct": 29.64,
+              "random_pct": 4.76,
+              "lift": 6.223,
+              "mean_diff": -345.2,
+              "deep_loss_pct": 40.71
+            },
+            "top10": {
+              "hits": 158,
+              "picks": 560,
+              "precision_pct": 28.21,
+              "random_pct": 4.76,
+              "lift": 5.923,
+              "mean_diff": -151.8,
+              "deep_loss_pct": 36.96
+            },
+            "objective": 29.463
+          },
+          "v1_l2": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 4.76,
+            "log_loss": 0.15503,
+            "brier": 0.04166,
+            "top1": {
+              "hits": 13,
+              "picks": 56,
+              "precision_pct": 23.21,
+              "random_pct": 4.76,
+              "lift": 4.873,
+              "mean_diff": -160.3,
+              "deep_loss_pct": 21.43
+            },
+            "top3": {
+              "hits": 53,
+              "picks": 168,
+              "precision_pct": 31.55,
+              "random_pct": 4.76,
+              "lift": 6.623,
+              "mean_diff": -104.1,
+              "deep_loss_pct": 35.71
+            },
+            "top5": {
+              "hits": 92,
+              "picks": 280,
+              "precision_pct": 32.86,
+              "random_pct": 4.76,
+              "lift": 6.898,
+              "mean_diff": 71.0,
+              "deep_loss_pct": 37.5
+            },
+            "top10": {
+              "hits": 162,
+              "picks": 560,
+              "precision_pct": 28.93,
+              "random_pct": 4.76,
+              "lift": 6.073,
+              "mean_diff": -131.8,
+              "deep_loss_pct": 36.96
+            },
+            "objective": 30.537
+          },
+          "v2_l2": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 4.76,
+            "log_loss": 0.15274,
+            "brier": 0.04136,
+            "top1": {
+              "hits": 16,
+              "picks": 56,
+              "precision_pct": 28.57,
+              "random_pct": 4.76,
+              "lift": 5.998,
+              "mean_diff": -60.1,
+              "deep_loss_pct": 28.57
+            },
+            "top3": {
+              "hits": 50,
+              "picks": 168,
+              "precision_pct": 29.76,
+              "random_pct": 4.76,
+              "lift": 6.248,
+              "mean_diff": -130.6,
+              "deep_loss_pct": 37.5
+            },
+            "top5": {
+              "hits": 87,
+              "picks": 280,
+              "precision_pct": 31.07,
+              "random_pct": 4.76,
+              "lift": 6.523,
+              "mean_diff": -118.9,
+              "deep_loss_pct": 40.71
+            },
+            "top10": {
+              "hits": 156,
+              "picks": 560,
+              "precision_pct": 27.86,
+              "random_pct": 4.76,
+              "lift": 5.848,
+              "mean_diff": -234.5,
+              "deep_loss_pct": 38.39
+            },
+            "objective": 30.177
+          },
+          "mizumoto_l2": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 4.76,
+            "log_loss": 0.15185,
+            "brier": 0.04109,
+            "top1": {
+              "hits": 18,
+              "picks": 56,
+              "precision_pct": 32.14,
+              "random_pct": 4.76,
+              "lift": 6.748,
+              "mean_diff": 215.8,
+              "deep_loss_pct": 17.86
+            },
+            "top3": {
+              "hits": 56,
+              "picks": 168,
+              "precision_pct": 33.33,
+              "random_pct": 4.76,
+              "lift": 6.998,
+              "mean_diff": 279.4,
+              "deep_loss_pct": 35.71
+            },
+            "top5": {
+              "hits": 84,
+              "picks": 280,
+              "precision_pct": 30.0,
+              "random_pct": 4.76,
+              "lift": 6.298,
+              "mean_diff": -202.1,
+              "deep_loss_pct": 41.43
+            },
+            "top10": {
+              "hits": 159,
+              "picks": 560,
+              "precision_pct": 28.39,
+              "random_pct": 4.76,
+              "lift": 5.96,
+              "mean_diff": -215.9,
+              "deep_loss_pct": 38.93
+            },
+            "objective": 31.427
+          },
+          "mizumoto_l2_loose": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 4.76,
+            "log_loss": 0.15189,
+            "brier": 0.04111,
+            "top1": {
+              "hits": 18,
+              "picks": 56,
+              "precision_pct": 32.14,
+              "random_pct": 4.76,
+              "lift": 6.748,
+              "mean_diff": 221.7,
+              "deep_loss_pct": 17.86
+            },
+            "top3": {
+              "hits": 56,
+              "picks": 168,
+              "precision_pct": 33.33,
+              "random_pct": 4.76,
+              "lift": 6.998,
+              "mean_diff": 291.1,
+              "deep_loss_pct": 35.71
+            },
+            "top5": {
+              "hits": 87,
+              "picks": 280,
+              "precision_pct": 31.07,
+              "random_pct": 4.76,
+              "lift": 6.523,
+              "mean_diff": -180.0,
+              "deep_loss_pct": 41.07
+            },
+            "top10": {
+              "hits": 162,
+              "picks": 560,
+              "precision_pct": 28.93,
+              "random_pct": 4.76,
+              "lift": 6.073,
+              "mean_diff": -193.6,
+              "deep_loss_pct": 39.11
+            },
+            "objective": 31.962
+          },
+          "mizumoto_trees": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 4.76,
+            "log_loss": 0.15026,
+            "brier": 0.04151,
+            "top1": {
+              "hits": 17,
+              "picks": 56,
+              "precision_pct": 30.36,
+              "random_pct": 4.76,
+              "lift": 6.373,
+              "mean_diff": 103.3,
+              "deep_loss_pct": 37.5
+            },
+            "top3": {
+              "hits": 49,
+              "picks": 168,
+              "precision_pct": 29.17,
+              "random_pct": 4.76,
+              "lift": 6.123,
+              "mean_diff": -248.4,
+              "deep_loss_pct": 45.24
+            },
+            "top5": {
+              "hits": 82,
+              "picks": 280,
+              "precision_pct": 29.29,
+              "random_pct": 4.76,
+              "lift": 6.148,
+              "mean_diff": -203.2,
+              "deep_loss_pct": 44.64
+            },
+            "top10": {
+              "hits": 150,
+              "picks": 560,
+              "precision_pct": 26.79,
+              "random_pct": 4.76,
+              "lift": 5.623,
+              "mean_diff": -114.8,
+              "deep_loss_pct": 39.46
+            },
+            "objective": 29.468
+          },
+          "v2_trees": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 4.76,
+            "log_loss": 0.14427,
+            "brier": 0.04034,
+            "top1": {
+              "hits": 15,
+              "picks": 56,
+              "precision_pct": 26.79,
+              "random_pct": 4.76,
+              "lift": 5.623,
+              "mean_diff": -462.7,
+              "deep_loss_pct": 35.71
+            },
+            "top3": {
+              "hits": 50,
+              "picks": 168,
+              "precision_pct": 29.76,
+              "random_pct": 4.76,
+              "lift": 6.248,
+              "mean_diff": -235.4,
+              "deep_loss_pct": 37.5
+            },
+            "top5": {
+              "hits": 85,
+              "picks": 280,
+              "precision_pct": 30.36,
+              "random_pct": 4.76,
+              "lift": 6.373,
+              "mean_diff": -246.1,
+              "deep_loss_pct": 41.43
+            },
+            "top10": {
+              "hits": 157,
+              "picks": 560,
+              "precision_pct": 28.04,
+              "random_pct": 4.76,
+              "lift": 5.885,
+              "mean_diff": -83.5,
+              "deep_loss_pct": 36.43
+            },
+            "objective": 29.466
+          }
+        },
+        "selected_model": "v2_trees",
+        "selected_metrics": {
+          "days": 56,
+          "seat_predictions": 20552,
+          "base_rate_pct": 4.76,
+          "log_loss": 0.14427,
+          "brier": 0.04034,
+          "top1": {
+            "hits": 15,
+            "picks": 56,
+            "precision_pct": 26.79,
+            "random_pct": 4.76,
+            "lift": 5.623,
+            "mean_diff": -462.7,
+            "deep_loss_pct": 35.71
+          },
+          "top3": {
+            "hits": 50,
+            "picks": 168,
+            "precision_pct": 29.76,
+            "random_pct": 4.76,
+            "lift": 6.248,
+            "mean_diff": -235.4,
+            "deep_loss_pct": 37.5
+          },
+          "top5": {
+            "hits": 85,
+            "picks": 280,
+            "precision_pct": 30.36,
+            "random_pct": 4.76,
+            "lift": 6.373,
+            "mean_diff": -246.1,
+            "deep_loss_pct": 41.43
+          },
+          "top10": {
+            "hits": 157,
+            "picks": 560,
+            "precision_pct": 28.04,
+            "random_pct": 4.76,
+            "lift": 5.885,
+            "mean_diff": -83.5,
+            "deep_loss_pct": 36.43
+          },
+          "objective": 29.466
+        }
+      },
+      "forecast": {
+        "date": "2026-12-01",
+        "history_latest": "2026-11-29",
+        "top20": [
+          {
+            "number": 122,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.29697,
+            "prior_day_diff": -2037,
+            "prior_day_games": 8613
+          },
+          {
+            "number": 120,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.29442,
+            "prior_day_diff": 4366,
+            "prior_day_games": 10673
+          },
+          {
+            "number": 124,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.29442,
+            "prior_day_diff": 7254,
+            "prior_day_games": 9002
+          },
+          {
+            "number": 125,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.29442,
+            "prior_day_diff": 15945,
+            "prior_day_games": 9143
+          },
+          {
+            "number": 121,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.28253,
+            "prior_day_diff": 9205,
+            "prior_day_games": 9637
+          },
+          {
+            "number": 255,
+            "machine": "アバサー",
+            "strict_A_probability": 0.27414,
+            "prior_day_diff": 3492,
+            "prior_day_games": 7763
+          },
+          {
+            "number": 748,
+            "machine": "邪神ちゃんドロップキック",
+            "strict_A_probability": 0.24289,
+            "prior_day_diff": -6059,
+            "prior_day_games": 8855
+          },
+          {
+            "number": 717,
+            "machine": "革命機ヴァルヴレイヴ",
+            "strict_A_probability": 0.24015,
+            "prior_day_diff": -6543,
+            "prior_day_games": 7818
+          },
+          {
+            "number": 670,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.23962,
+            "prior_day_diff": 3303,
+            "prior_day_games": 9625
+          },
+          {
+            "number": 123,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.23592,
+            "prior_day_diff": -2877,
+            "prior_day_games": 9779
+          },
+          {
+            "number": 666,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.23322,
+            "prior_day_diff": -1963,
+            "prior_day_games": 7643
+          },
+          {
+            "number": 65,
+            "machine": "獣王",
+            "strict_A_probability": 0.19488,
+            "prior_day_diff": -712,
+            "prior_day_games": 7369
+          },
+          {
+            "number": 668,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.19253,
+            "prior_day_diff": -3341,
+            "prior_day_games": 4431
+          },
+          {
+            "number": 672,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.19192,
+            "prior_day_diff": -1482,
+            "prior_day_games": 6720
+          },
+          {
+            "number": 671,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.19144,
+            "prior_day_diff": -1565,
+            "prior_day_games": 8448
+          },
+          {
+            "number": 119,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.1877,
+            "prior_day_diff": -5197,
+            "prior_day_games": 9647
+          },
+          {
+            "number": 66,
+            "machine": "Vivy ‐Fluorite Eye's Song‐",
+            "strict_A_probability": 0.17922,
+            "prior_day_diff": 4906,
+            "prior_day_games": 7880
+          },
+          {
+            "number": 760,
+            "machine": "頭文字D 2nd",
+            "strict_A_probability": 0.16834,
+            "prior_day_diff": -3426,
+            "prior_day_games": 6166
+          },
+          {
+            "number": 63,
+            "machine": "獣王",
+            "strict_A_probability": 0.16653,
+            "prior_day_diff": -1539,
+            "prior_day_games": 6764
+          },
+          {
+            "number": 59,
+            "machine": "獣王",
+            "strict_A_probability": 0.16218,
+            "prior_day_diff": 1701,
+            "prior_day_games": 5069
+          }
+        ],
+        "candidates": 367
+      }
+    },
+    "6000G_+2000": {
+      "label": {
+        "min_games": 6000,
+        "min_diff": 2000,
+        "description": "G >= 6000 and diff >= +2000 (observed proxy, not confirmed high setting)"
+      },
+      "sampling": {
+        "development_train_dates": 54,
+        "validation_dates": 30,
+        "holdout_dates": 56,
+        "development_positive_rate_pct": 3.59,
+        "holdout_positive_rate_pct": 4.25,
+        "candidate_filter": "AT-like only; excludes A-type/Juggler/technical play"
+      },
+      "selection": {
+        "metric": "Sep: 0.2*Top1 + 0.3*Top3 + 0.5*Top5 precision; 1pt complexity guard",
+        "chosen": "v1_l2",
+        "validation": {
+          "prior": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 4.1,
+            "log_loss": 0.13253,
+            "brier": 0.03571,
+            "top1": {
+              "hits": 8,
+              "picks": 30,
+              "precision_pct": 26.67,
+              "random_pct": 4.1,
+              "lift": 6.508,
+              "mean_diff": -580.4,
+              "deep_loss_pct": 63.33
+            },
+            "top3": {
+              "hits": 25,
+              "picks": 90,
+              "precision_pct": 27.78,
+              "random_pct": 4.1,
+              "lift": 6.779,
+              "mean_diff": 113.7,
+              "deep_loss_pct": 45.56
+            },
+            "top5": {
+              "hits": 43,
+              "picks": 150,
+              "precision_pct": 28.67,
+              "random_pct": 4.1,
+              "lift": 6.996,
+              "mean_diff": 169.8,
+              "deep_loss_pct": 41.33
+            },
+            "top10": {
+              "hits": 69,
+              "picks": 300,
+              "precision_pct": 23.0,
+              "random_pct": 4.1,
+              "lift": 5.613,
+              "mean_diff": -203.5,
+              "deep_loss_pct": 40.67
+            },
+            "objective": 28.003
+          },
+          "v1_l2": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 4.1,
+            "log_loss": 0.1397,
+            "brier": 0.03653,
+            "top1": {
+              "hits": 8,
+              "picks": 30,
+              "precision_pct": 26.67,
+              "random_pct": 4.1,
+              "lift": 6.508,
+              "mean_diff": 7.1,
+              "deep_loss_pct": 46.67
+            },
+            "top3": {
+              "hits": 28,
+              "picks": 90,
+              "precision_pct": 31.11,
+              "random_pct": 4.1,
+              "lift": 7.592,
+              "mean_diff": 157.7,
+              "deep_loss_pct": 45.56
+            },
+            "top5": {
+              "hits": 46,
+              "picks": 150,
+              "precision_pct": 30.67,
+              "random_pct": 4.1,
+              "lift": 7.484,
+              "mean_diff": 20.2,
+              "deep_loss_pct": 46.67
+            },
+            "top10": {
+              "hits": 73,
+              "picks": 300,
+              "precision_pct": 24.33,
+              "random_pct": 4.1,
+              "lift": 5.938,
+              "mean_diff": -245.2,
+              "deep_loss_pct": 41.33
+            },
+            "objective": 30.002
+          },
+          "v2_l2": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 4.1,
+            "log_loss": 0.1392,
+            "brier": 0.03655,
+            "top1": {
+              "hits": 7,
+              "picks": 30,
+              "precision_pct": 23.33,
+              "random_pct": 4.1,
+              "lift": 5.694,
+              "mean_diff": -213.7,
+              "deep_loss_pct": 63.33
+            },
+            "top3": {
+              "hits": 24,
+              "picks": 90,
+              "precision_pct": 26.67,
+              "random_pct": 4.1,
+              "lift": 6.508,
+              "mean_diff": -177.5,
+              "deep_loss_pct": 47.78
+            },
+            "top5": {
+              "hits": 36,
+              "picks": 150,
+              "precision_pct": 24.0,
+              "random_pct": 4.1,
+              "lift": 5.857,
+              "mean_diff": -434.8,
+              "deep_loss_pct": 47.33
+            },
+            "top10": {
+              "hits": 69,
+              "picks": 300,
+              "precision_pct": 23.0,
+              "random_pct": 4.1,
+              "lift": 5.613,
+              "mean_diff": -258.3,
+              "deep_loss_pct": 41.33
+            },
+            "objective": 24.667
+          },
+          "mizumoto_l2": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 4.1,
+            "log_loss": 0.13888,
+            "brier": 0.03626,
+            "top1": {
+              "hits": 7,
+              "picks": 30,
+              "precision_pct": 23.33,
+              "random_pct": 4.1,
+              "lift": 5.694,
+              "mean_diff": 509.0,
+              "deep_loss_pct": 36.67
+            },
+            "top3": {
+              "hits": 20,
+              "picks": 90,
+              "precision_pct": 22.22,
+              "random_pct": 4.1,
+              "lift": 5.423,
+              "mean_diff": -477.4,
+              "deep_loss_pct": 48.89
+            },
+            "top5": {
+              "hits": 38,
+              "picks": 150,
+              "precision_pct": 25.33,
+              "random_pct": 4.1,
+              "lift": 6.182,
+              "mean_diff": -286.9,
+              "deep_loss_pct": 44.67
+            },
+            "top10": {
+              "hits": 72,
+              "picks": 300,
+              "precision_pct": 24.0,
+              "random_pct": 4.1,
+              "lift": 5.857,
+              "mean_diff": -271.5,
+              "deep_loss_pct": 41.0
+            },
+            "objective": 23.997
+          },
+          "mizumoto_l2_loose": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 4.1,
+            "log_loss": 0.13891,
+            "brier": 0.03627,
+            "top1": {
+              "hits": 7,
+              "picks": 30,
+              "precision_pct": 23.33,
+              "random_pct": 4.1,
+              "lift": 5.694,
+              "mean_diff": 509.0,
+              "deep_loss_pct": 36.67
+            },
+            "top3": {
+              "hits": 21,
+              "picks": 90,
+              "precision_pct": 23.33,
+              "random_pct": 4.1,
+              "lift": 5.694,
+              "mean_diff": -317.9,
+              "deep_loss_pct": 47.78
+            },
+            "top5": {
+              "hits": 38,
+              "picks": 150,
+              "precision_pct": 25.33,
+              "random_pct": 4.1,
+              "lift": 6.182,
+              "mean_diff": -286.9,
+              "deep_loss_pct": 44.67
+            },
+            "top10": {
+              "hits": 73,
+              "picks": 300,
+              "precision_pct": 24.33,
+              "random_pct": 4.1,
+              "lift": 5.938,
+              "mean_diff": -224.8,
+              "deep_loss_pct": 41.0
+            },
+            "objective": 24.33
+          },
+          "mizumoto_trees": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 4.1,
+            "log_loss": 0.12973,
+            "brier": 0.0354,
+            "top1": {
+              "hits": 9,
+              "picks": 30,
+              "precision_pct": 30.0,
+              "random_pct": 4.1,
+              "lift": 7.321,
+              "mean_diff": 383.9,
+              "deep_loss_pct": 46.67
+            },
+            "top3": {
+              "hits": 25,
+              "picks": 90,
+              "precision_pct": 27.78,
+              "random_pct": 4.1,
+              "lift": 6.779,
+              "mean_diff": 116.8,
+              "deep_loss_pct": 41.11
+            },
+            "top5": {
+              "hits": 42,
+              "picks": 150,
+              "precision_pct": 28.0,
+              "random_pct": 4.1,
+              "lift": 6.833,
+              "mean_diff": 383.9,
+              "deep_loss_pct": 35.33
+            },
+            "top10": {
+              "hits": 75,
+              "picks": 300,
+              "precision_pct": 25.0,
+              "random_pct": 4.1,
+              "lift": 6.101,
+              "mean_diff": -5.3,
+              "deep_loss_pct": 37.0
+            },
+            "objective": 28.334
+          },
+          "v2_trees": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 4.1,
+            "log_loss": 0.12954,
+            "brier": 0.03539,
+            "top1": {
+              "hits": 7,
+              "picks": 30,
+              "precision_pct": 23.33,
+              "random_pct": 4.1,
+              "lift": 5.694,
+              "mean_diff": -186.8,
+              "deep_loss_pct": 26.67
+            },
+            "top3": {
+              "hits": 23,
+              "picks": 90,
+              "precision_pct": 25.56,
+              "random_pct": 4.1,
+              "lift": 6.236,
+              "mean_diff": -199.0,
+              "deep_loss_pct": 38.89
+            },
+            "top5": {
+              "hits": 36,
+              "picks": 150,
+              "precision_pct": 24.0,
+              "random_pct": 4.1,
+              "lift": 5.857,
+              "mean_diff": -195.7,
+              "deep_loss_pct": 42.67
+            },
+            "top10": {
+              "hits": 69,
+              "picks": 300,
+              "precision_pct": 23.0,
+              "random_pct": 4.1,
+              "lift": 5.613,
+              "mean_diff": -195.9,
+              "deep_loss_pct": 40.0
+            },
+            "objective": 24.334
+          }
+        }
+      },
+      "holdout": {
+        "dates": [
+          "2026-10-01",
+          "2026-11-25"
+        ],
+        "models": {
+          "prior": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 4.25,
+            "log_loss": 0.13559,
+            "brier": 0.03681,
+            "top1": {
+              "hits": 11,
+              "picks": 56,
+              "precision_pct": 19.64,
+              "random_pct": 4.25,
+              "lift": 4.619,
+              "mean_diff": -892.7,
+              "deep_loss_pct": 48.21
+            },
+            "top3": {
+              "hits": 36,
+              "picks": 168,
+              "precision_pct": 21.43,
+              "random_pct": 4.25,
+              "lift": 5.039,
+              "mean_diff": -525.7,
+              "deep_loss_pct": 46.43
+            },
+            "top5": {
+              "hits": 80,
+              "picks": 280,
+              "precision_pct": 28.57,
+              "random_pct": 4.25,
+              "lift": 6.719,
+              "mean_diff": -199.9,
+              "deep_loss_pct": 41.79
+            },
+            "top10": {
+              "hits": 145,
+              "picks": 560,
+              "precision_pct": 25.89,
+              "random_pct": 4.25,
+              "lift": 6.089,
+              "mean_diff": -141.3,
+              "deep_loss_pct": 36.43
+            },
+            "objective": 24.642
+          },
+          "v1_l2": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 4.25,
+            "log_loss": 0.14272,
+            "brier": 0.03766,
+            "top1": {
+              "hits": 19,
+              "picks": 56,
+              "precision_pct": 33.93,
+              "random_pct": 4.25,
+              "lift": 7.978,
+              "mean_diff": 10.1,
+              "deep_loss_pct": 37.5
+            },
+            "top3": {
+              "hits": 49,
+              "picks": 168,
+              "precision_pct": 29.17,
+              "random_pct": 4.25,
+              "lift": 6.859,
+              "mean_diff": -262.9,
+              "deep_loss_pct": 41.07
+            },
+            "top5": {
+              "hits": 80,
+              "picks": 280,
+              "precision_pct": 28.57,
+              "random_pct": 4.25,
+              "lift": 6.719,
+              "mean_diff": -255.9,
+              "deep_loss_pct": 42.86
+            },
+            "top10": {
+              "hits": 153,
+              "picks": 560,
+              "precision_pct": 27.32,
+              "random_pct": 4.25,
+              "lift": 6.425,
+              "mean_diff": -118.0,
+              "deep_loss_pct": 37.14
+            },
+            "objective": 29.822
+          },
+          "v2_l2": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 4.25,
+            "log_loss": 0.14106,
+            "brier": 0.03745,
+            "top1": {
+              "hits": 15,
+              "picks": 56,
+              "precision_pct": 26.79,
+              "random_pct": 4.25,
+              "lift": 6.299,
+              "mean_diff": 72.0,
+              "deep_loss_pct": 39.29
+            },
+            "top3": {
+              "hits": 44,
+              "picks": 168,
+              "precision_pct": 26.19,
+              "random_pct": 4.25,
+              "lift": 6.159,
+              "mean_diff": -317.6,
+              "deep_loss_pct": 47.62
+            },
+            "top5": {
+              "hits": 83,
+              "picks": 280,
+              "precision_pct": 29.64,
+              "random_pct": 4.25,
+              "lift": 6.97,
+              "mean_diff": -125.4,
+              "deep_loss_pct": 42.86
+            },
+            "top10": {
+              "hits": 144,
+              "picks": 560,
+              "precision_pct": 25.71,
+              "random_pct": 4.25,
+              "lift": 6.047,
+              "mean_diff": -271.5,
+              "deep_loss_pct": 39.29
+            },
+            "objective": 28.035
+          },
+          "mizumoto_l2": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 4.25,
+            "log_loss": 0.14032,
+            "brier": 0.03735,
+            "top1": {
+              "hits": 17,
+              "picks": 56,
+              "precision_pct": 30.36,
+              "random_pct": 4.25,
+              "lift": 7.138,
+              "mean_diff": 214.9,
+              "deep_loss_pct": 23.21
+            },
+            "top3": {
+              "hits": 53,
+              "picks": 168,
+              "precision_pct": 31.55,
+              "random_pct": 4.25,
+              "lift": 7.418,
+              "mean_diff": 90.7,
+              "deep_loss_pct": 39.88
+            },
+            "top5": {
+              "hits": 81,
+              "picks": 280,
+              "precision_pct": 28.93,
+              "random_pct": 4.25,
+              "lift": 6.803,
+              "mean_diff": -176.6,
+              "deep_loss_pct": 43.57
+            },
+            "top10": {
+              "hits": 139,
+              "picks": 560,
+              "precision_pct": 24.82,
+              "random_pct": 4.25,
+              "lift": 5.837,
+              "mean_diff": -301.3,
+              "deep_loss_pct": 39.11
+            },
+            "objective": 30.002
+          },
+          "mizumoto_l2_loose": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 4.25,
+            "log_loss": 0.1404,
+            "brier": 0.03738,
+            "top1": {
+              "hits": 17,
+              "picks": 56,
+              "precision_pct": 30.36,
+              "random_pct": 4.25,
+              "lift": 7.138,
+              "mean_diff": 241.2,
+              "deep_loss_pct": 23.21
+            },
+            "top3": {
+              "hits": 55,
+              "picks": 168,
+              "precision_pct": 32.74,
+              "random_pct": 4.25,
+              "lift": 7.698,
+              "mean_diff": 226.5,
+              "deep_loss_pct": 38.1
+            },
+            "top5": {
+              "hits": 81,
+              "picks": 280,
+              "precision_pct": 28.93,
+              "random_pct": 4.25,
+              "lift": 6.803,
+              "mean_diff": -189.2,
+              "deep_loss_pct": 43.93
+            },
+            "top10": {
+              "hits": 135,
+              "picks": 560,
+              "precision_pct": 24.11,
+              "random_pct": 4.25,
+              "lift": 5.669,
+              "mean_diff": -388.6,
+              "deep_loss_pct": 39.64
+            },
+            "objective": 30.359
+          },
+          "mizumoto_trees": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 4.25,
+            "log_loss": 0.13958,
+            "brier": 0.03776,
+            "top1": {
+              "hits": 15,
+              "picks": 56,
+              "precision_pct": 26.79,
+              "random_pct": 4.25,
+              "lift": 6.299,
+              "mean_diff": -308.9,
+              "deep_loss_pct": 30.36
+            },
+            "top3": {
+              "hits": 54,
+              "picks": 168,
+              "precision_pct": 32.14,
+              "random_pct": 4.25,
+              "lift": 7.558,
+              "mean_diff": 317.8,
+              "deep_loss_pct": 33.33
+            },
+            "top5": {
+              "hits": 80,
+              "picks": 280,
+              "precision_pct": 28.57,
+              "random_pct": 4.25,
+              "lift": 6.719,
+              "mean_diff": 47.6,
+              "deep_loss_pct": 38.93
+            },
+            "top10": {
+              "hits": 143,
+              "picks": 560,
+              "precision_pct": 25.54,
+              "random_pct": 4.25,
+              "lift": 6.005,
+              "mean_diff": -115.0,
+              "deep_loss_pct": 38.04
+            },
+            "objective": 29.285
+          },
+          "v2_trees": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 4.25,
+            "log_loss": 0.13286,
+            "brier": 0.03649,
+            "top1": {
+              "hits": 18,
+              "picks": 56,
+              "precision_pct": 32.14,
+              "random_pct": 4.25,
+              "lift": 7.558,
+              "mean_diff": 68.7,
+              "deep_loss_pct": 30.36
+            },
+            "top3": {
+              "hits": 50,
+              "picks": 168,
+              "precision_pct": 29.76,
+              "random_pct": 4.25,
+              "lift": 6.998,
+              "mean_diff": -158.5,
+              "deep_loss_pct": 39.29
+            },
+            "top5": {
+              "hits": 81,
+              "picks": 280,
+              "precision_pct": 28.93,
+              "random_pct": 4.25,
+              "lift": 6.803,
+              "mean_diff": -341.9,
+              "deep_loss_pct": 42.86
+            },
+            "top10": {
+              "hits": 150,
+              "picks": 560,
+              "precision_pct": 26.79,
+              "random_pct": 4.25,
+              "lift": 6.299,
+              "mean_diff": -69.7,
+              "deep_loss_pct": 36.25
+            },
+            "objective": 29.821
+          }
+        },
+        "selected_model": "v1_l2",
+        "selected_metrics": {
+          "days": 56,
+          "seat_predictions": 20552,
+          "base_rate_pct": 4.25,
+          "log_loss": 0.14272,
+          "brier": 0.03766,
+          "top1": {
+            "hits": 19,
+            "picks": 56,
+            "precision_pct": 33.93,
+            "random_pct": 4.25,
+            "lift": 7.978,
+            "mean_diff": 10.1,
+            "deep_loss_pct": 37.5
+          },
+          "top3": {
+            "hits": 49,
+            "picks": 168,
+            "precision_pct": 29.17,
+            "random_pct": 4.25,
+            "lift": 6.859,
+            "mean_diff": -262.9,
+            "deep_loss_pct": 41.07
+          },
+          "top5": {
+            "hits": 80,
+            "picks": 280,
+            "precision_pct": 28.57,
+            "random_pct": 4.25,
+            "lift": 6.719,
+            "mean_diff": -255.9,
+            "deep_loss_pct": 42.86
+          },
+          "top10": {
+            "hits": 153,
+            "picks": 560,
+            "precision_pct": 27.32,
+            "random_pct": 4.25,
+            "lift": 6.425,
+            "mean_diff": -118.0,
+            "deep_loss_pct": 37.14
+          },
+          "objective": 29.822
+        }
+      },
+      "forecast": {
+        "date": "2026-12-01",
+        "history_latest": "2026-11-29",
+        "top20": [
+          {
+            "number": 120,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.44286,
+            "prior_day_diff": 4366,
+            "prior_day_games": 10673
+          },
+          {
+            "number": 124,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.43697,
+            "prior_day_diff": 7254,
+            "prior_day_games": 9002
+          },
+          {
+            "number": 125,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.43697,
+            "prior_day_diff": 15945,
+            "prior_day_games": 9143
+          },
+          {
+            "number": 255,
+            "machine": "アバサー",
+            "strict_A_probability": 0.41288,
+            "prior_day_diff": 3492,
+            "prior_day_games": 7763
+          },
+          {
+            "number": 121,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.40857,
+            "prior_day_diff": 9205,
+            "prior_day_games": 9637
+          },
+          {
+            "number": 122,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.38296,
+            "prior_day_diff": -2037,
+            "prior_day_games": 8613
+          },
+          {
+            "number": 123,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.36239,
+            "prior_day_diff": -2877,
+            "prior_day_games": 9779
+          },
+          {
+            "number": 119,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.29989,
+            "prior_day_diff": -5197,
+            "prior_day_games": 9647
+          },
+          {
+            "number": 748,
+            "machine": "邪神ちゃんドロップキック",
+            "strict_A_probability": 0.256,
+            "prior_day_diff": -6059,
+            "prior_day_games": 8855
+          },
+          {
+            "number": 670,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.16954,
+            "prior_day_diff": 3303,
+            "prior_day_games": 9625
+          },
+          {
+            "number": 66,
+            "machine": "Vivy ‐Fluorite Eye's Song‐",
+            "strict_A_probability": 0.16874,
+            "prior_day_diff": 4906,
+            "prior_day_games": 7880
+          },
+          {
+            "number": 100,
+            "machine": "東京リベンジャーズ",
+            "strict_A_probability": 0.14975,
+            "prior_day_diff": 2341,
+            "prior_day_games": 6510
+          },
+          {
+            "number": 68,
+            "machine": "Vivy ‐Fluorite Eye's Song‐",
+            "strict_A_probability": 0.14725,
+            "prior_day_diff": 6746,
+            "prior_day_games": 6607
+          },
+          {
+            "number": 760,
+            "machine": "頭文字D 2nd",
+            "strict_A_probability": 0.13059,
+            "prior_day_diff": -3426,
+            "prior_day_games": 6166
+          },
+          {
+            "number": 67,
+            "machine": "Vivy ‐Fluorite Eye's Song‐",
+            "strict_A_probability": 0.12969,
+            "prior_day_diff": -914,
+            "prior_day_games": 5360
+          },
+          {
+            "number": 99,
+            "machine": "東京リベンジャーズ",
+            "strict_A_probability": 0.12896,
+            "prior_day_diff": -1664,
+            "prior_day_games": 5151
+          },
+          {
+            "number": 671,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.12279,
+            "prior_day_diff": -1565,
+            "prior_day_games": 8448
+          },
+          {
+            "number": 672,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.12268,
+            "prior_day_diff": -1482,
+            "prior_day_games": 6720
+          },
+          {
+            "number": 69,
+            "machine": "Vivy ‐Fluorite Eye's Song‐",
+            "strict_A_probability": 0.12086,
+            "prior_day_diff": -2462,
+            "prior_day_games": 3432
+          },
+          {
+            "number": 666,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.12002,
+            "prior_day_diff": -1963,
+            "prior_day_games": 7643
+          }
+        ],
+        "candidates": 367
+      }
+    },
+    "7000G_+2000": {
+      "label": {
+        "min_games": 7000,
+        "min_diff": 2000,
+        "description": "G >= 7000 and diff >= +2000 (observed proxy, not confirmed high setting)"
+      },
+      "sampling": {
+        "development_train_dates": 54,
+        "validation_dates": 30,
+        "holdout_dates": 56,
+        "development_positive_rate_pct": 1.79,
+        "holdout_positive_rate_pct": 2.16,
+        "candidate_filter": "AT-like only; excludes A-type/Juggler/technical play"
+      },
+      "selection": {
+        "metric": "Sep: 0.2*Top1 + 0.3*Top3 + 0.5*Top5 precision; 1pt complexity guard",
+        "chosen": "v1_l2",
+        "validation": {
+          "prior": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 2.15,
+            "log_loss": 0.07279,
+            "brier": 0.01877,
+            "top1": {
+              "hits": 9,
+              "picks": 30,
+              "precision_pct": 30.0,
+              "random_pct": 2.15,
+              "lift": 13.964,
+              "mean_diff": -445.2,
+              "deep_loss_pct": 63.33
+            },
+            "top3": {
+              "hits": 21,
+              "picks": 90,
+              "precision_pct": 23.33,
+              "random_pct": 2.15,
+              "lift": 10.861,
+              "mean_diff": 24.9,
+              "deep_loss_pct": 45.56
+            },
+            "top5": {
+              "hits": 41,
+              "picks": 150,
+              "precision_pct": 27.33,
+              "random_pct": 2.15,
+              "lift": 12.723,
+              "mean_diff": 332.2,
+              "deep_loss_pct": 39.33
+            },
+            "top10": {
+              "hits": 65,
+              "picks": 300,
+              "precision_pct": 21.67,
+              "random_pct": 2.15,
+              "lift": 10.085,
+              "mean_diff": -166.7,
+              "deep_loss_pct": 41.0
+            },
+            "objective": 26.664
+          },
+          "v1_l2": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 2.15,
+            "log_loss": 0.07856,
+            "brier": 0.01907,
+            "top1": {
+              "hits": 9,
+              "picks": 30,
+              "precision_pct": 30.0,
+              "random_pct": 2.15,
+              "lift": 13.964,
+              "mean_diff": 542.6,
+              "deep_loss_pct": 46.67
+            },
+            "top3": {
+              "hits": 27,
+              "picks": 90,
+              "precision_pct": 30.0,
+              "random_pct": 2.15,
+              "lift": 13.964,
+              "mean_diff": 410.0,
+              "deep_loss_pct": 45.56
+            },
+            "top5": {
+              "hits": 43,
+              "picks": 150,
+              "precision_pct": 28.67,
+              "random_pct": 2.15,
+              "lift": 13.344,
+              "mean_diff": 38.6,
+              "deep_loss_pct": 47.33
+            },
+            "top10": {
+              "hits": 69,
+              "picks": 300,
+              "precision_pct": 23.0,
+              "random_pct": 2.15,
+              "lift": 10.706,
+              "mean_diff": -149.3,
+              "deep_loss_pct": 39.67
+            },
+            "objective": 29.335
+          },
+          "v2_l2": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 2.15,
+            "log_loss": 0.07844,
+            "brier": 0.01926,
+            "top1": {
+              "hits": 8,
+              "picks": 30,
+              "precision_pct": 26.67,
+              "random_pct": 2.15,
+              "lift": 12.413,
+              "mean_diff": -153.4,
+              "deep_loss_pct": 50.0
+            },
+            "top3": {
+              "hits": 19,
+              "picks": 90,
+              "precision_pct": 21.11,
+              "random_pct": 2.15,
+              "lift": 9.827,
+              "mean_diff": -200.6,
+              "deep_loss_pct": 43.33
+            },
+            "top5": {
+              "hits": 32,
+              "picks": 150,
+              "precision_pct": 21.33,
+              "random_pct": 2.15,
+              "lift": 9.93,
+              "mean_diff": -626.8,
+              "deep_loss_pct": 48.67
+            },
+            "top10": {
+              "hits": 62,
+              "picks": 300,
+              "precision_pct": 20.67,
+              "random_pct": 2.15,
+              "lift": 9.62,
+              "mean_diff": -156.3,
+              "deep_loss_pct": 38.33
+            },
+            "objective": 22.332
+          },
+          "mizumoto_l2": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 2.15,
+            "log_loss": 0.07732,
+            "brier": 0.01898,
+            "top1": {
+              "hits": 6,
+              "picks": 30,
+              "precision_pct": 20.0,
+              "random_pct": 2.15,
+              "lift": 9.31,
+              "mean_diff": 1150.7,
+              "deep_loss_pct": 20.0
+            },
+            "top3": {
+              "hits": 24,
+              "picks": 90,
+              "precision_pct": 26.67,
+              "random_pct": 2.15,
+              "lift": 12.413,
+              "mean_diff": 295.3,
+              "deep_loss_pct": 34.44
+            },
+            "top5": {
+              "hits": 35,
+              "picks": 150,
+              "precision_pct": 23.33,
+              "random_pct": 2.15,
+              "lift": 10.861,
+              "mean_diff": 164.4,
+              "deep_loss_pct": 36.67
+            },
+            "top10": {
+              "hits": 65,
+              "picks": 300,
+              "precision_pct": 21.67,
+              "random_pct": 2.15,
+              "lift": 10.085,
+              "mean_diff": -103.1,
+              "deep_loss_pct": 37.0
+            },
+            "objective": 23.666
+          },
+          "mizumoto_l2_loose": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 2.15,
+            "log_loss": 0.07742,
+            "brier": 0.01898,
+            "top1": {
+              "hits": 8,
+              "picks": 30,
+              "precision_pct": 26.67,
+              "random_pct": 2.15,
+              "lift": 12.413,
+              "mean_diff": 1505.3,
+              "deep_loss_pct": 13.33
+            },
+            "top3": {
+              "hits": 23,
+              "picks": 90,
+              "precision_pct": 25.56,
+              "random_pct": 2.15,
+              "lift": 11.896,
+              "mean_diff": 340.8,
+              "deep_loss_pct": 35.56
+            },
+            "top5": {
+              "hits": 35,
+              "picks": 150,
+              "precision_pct": 23.33,
+              "random_pct": 2.15,
+              "lift": 10.861,
+              "mean_diff": 211.2,
+              "deep_loss_pct": 35.33
+            },
+            "top10": {
+              "hits": 61,
+              "picks": 300,
+              "precision_pct": 20.33,
+              "random_pct": 2.15,
+              "lift": 9.465,
+              "mean_diff": -143.5,
+              "deep_loss_pct": 37.67
+            },
+            "objective": 24.667
+          },
+          "mizumoto_trees": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 2.15,
+            "log_loss": 0.07175,
+            "brier": 0.01877,
+            "top1": {
+              "hits": 9,
+              "picks": 30,
+              "precision_pct": 30.0,
+              "random_pct": 2.15,
+              "lift": 13.964,
+              "mean_diff": 2030.8,
+              "deep_loss_pct": 16.67
+            },
+            "top3": {
+              "hits": 23,
+              "picks": 90,
+              "precision_pct": 25.56,
+              "random_pct": 2.15,
+              "lift": 11.896,
+              "mean_diff": 320.3,
+              "deep_loss_pct": 37.78
+            },
+            "top5": {
+              "hits": 38,
+              "picks": 150,
+              "precision_pct": 25.33,
+              "random_pct": 2.15,
+              "lift": 11.792,
+              "mean_diff": 215.7,
+              "deep_loss_pct": 38.67
+            },
+            "top10": {
+              "hits": 65,
+              "picks": 300,
+              "precision_pct": 21.67,
+              "random_pct": 2.15,
+              "lift": 10.085,
+              "mean_diff": -118.5,
+              "deep_loss_pct": 39.67
+            },
+            "objective": 26.333
+          },
+          "v2_trees": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 2.15,
+            "log_loss": 0.07125,
+            "brier": 0.01875,
+            "top1": {
+              "hits": 3,
+              "picks": 30,
+              "precision_pct": 10.0,
+              "random_pct": 2.15,
+              "lift": 4.655,
+              "mean_diff": -926.4,
+              "deep_loss_pct": 43.33
+            },
+            "top3": {
+              "hits": 17,
+              "picks": 90,
+              "precision_pct": 18.89,
+              "random_pct": 2.15,
+              "lift": 8.792,
+              "mean_diff": -429.2,
+              "deep_loss_pct": 42.22
+            },
+            "top5": {
+              "hits": 27,
+              "picks": 150,
+              "precision_pct": 18.0,
+              "random_pct": 2.15,
+              "lift": 8.379,
+              "mean_diff": -633.8,
+              "deep_loss_pct": 44.0
+            },
+            "top10": {
+              "hits": 63,
+              "picks": 300,
+              "precision_pct": 21.0,
+              "random_pct": 2.15,
+              "lift": 9.775,
+              "mean_diff": -195.5,
+              "deep_loss_pct": 40.0
+            },
+            "objective": 16.667
+          }
+        }
+      },
+      "holdout": {
+        "dates": [
+          "2026-10-01",
+          "2026-11-25"
+        ],
+        "models": {
+          "prior": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 2.16,
+            "log_loss": 0.07244,
+            "brier": 0.01872,
+            "top1": {
+              "hits": 11,
+              "picks": 56,
+              "precision_pct": 19.64,
+              "random_pct": 2.16,
+              "lift": 9.113,
+              "mean_diff": -666.2,
+              "deep_loss_pct": 35.71
+            },
+            "top3": {
+              "hits": 40,
+              "picks": 168,
+              "precision_pct": 23.81,
+              "random_pct": 2.16,
+              "lift": 11.046,
+              "mean_diff": -283.7,
+              "deep_loss_pct": 39.29
+            },
+            "top5": {
+              "hits": 70,
+              "picks": 280,
+              "precision_pct": 25.0,
+              "random_pct": 2.16,
+              "lift": 11.598,
+              "mean_diff": -299.5,
+              "deep_loss_pct": 41.43
+            },
+            "top10": {
+              "hits": 126,
+              "picks": 560,
+              "precision_pct": 22.5,
+              "random_pct": 2.16,
+              "lift": 10.438,
+              "mean_diff": -133.6,
+              "deep_loss_pct": 36.07
+            },
+            "objective": 23.571
+          },
+          "v1_l2": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 2.16,
+            "log_loss": 0.07783,
+            "brier": 0.01907,
+            "top1": {
+              "hits": 14,
+              "picks": 56,
+              "precision_pct": 25.0,
+              "random_pct": 2.16,
+              "lift": 11.598,
+              "mean_diff": 84.5,
+              "deep_loss_pct": 32.14
+            },
+            "top3": {
+              "hits": 44,
+              "picks": 168,
+              "precision_pct": 26.19,
+              "random_pct": 2.16,
+              "lift": 12.15,
+              "mean_diff": -14.4,
+              "deep_loss_pct": 36.9
+            },
+            "top5": {
+              "hits": 72,
+              "picks": 280,
+              "precision_pct": 25.71,
+              "random_pct": 2.16,
+              "lift": 11.93,
+              "mean_diff": -74.3,
+              "deep_loss_pct": 39.64
+            },
+            "top10": {
+              "hits": 131,
+              "picks": 560,
+              "precision_pct": 23.39,
+              "random_pct": 2.16,
+              "lift": 10.853,
+              "mean_diff": -119.3,
+              "deep_loss_pct": 35.89
+            },
+            "objective": 25.712
+          },
+          "v2_l2": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 2.16,
+            "log_loss": 0.07783,
+            "brier": 0.01915,
+            "top1": {
+              "hits": 17,
+              "picks": 56,
+              "precision_pct": 30.36,
+              "random_pct": 2.16,
+              "lift": 14.084,
+              "mean_diff": 756.2,
+              "deep_loss_pct": 25.0
+            },
+            "top3": {
+              "hits": 41,
+              "picks": 168,
+              "precision_pct": 24.4,
+              "random_pct": 2.16,
+              "lift": 11.322,
+              "mean_diff": -281.9,
+              "deep_loss_pct": 42.26
+            },
+            "top5": {
+              "hits": 69,
+              "picks": 280,
+              "precision_pct": 24.64,
+              "random_pct": 2.16,
+              "lift": 11.433,
+              "mean_diff": -296.9,
+              "deep_loss_pct": 42.86
+            },
+            "top10": {
+              "hits": 129,
+              "picks": 560,
+              "precision_pct": 23.04,
+              "random_pct": 2.16,
+              "lift": 10.687,
+              "mean_diff": -218.4,
+              "deep_loss_pct": 37.68
+            },
+            "objective": 25.712
+          },
+          "mizumoto_l2": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 2.16,
+            "log_loss": 0.07862,
+            "brier": 0.01918,
+            "top1": {
+              "hits": 14,
+              "picks": 56,
+              "precision_pct": 25.0,
+              "random_pct": 2.16,
+              "lift": 11.598,
+              "mean_diff": 205.3,
+              "deep_loss_pct": 21.43
+            },
+            "top3": {
+              "hits": 49,
+              "picks": 168,
+              "precision_pct": 29.17,
+              "random_pct": 2.16,
+              "lift": 13.531,
+              "mean_diff": 181.3,
+              "deep_loss_pct": 38.1
+            },
+            "top5": {
+              "hits": 73,
+              "picks": 280,
+              "precision_pct": 26.07,
+              "random_pct": 2.16,
+              "lift": 12.095,
+              "mean_diff": -44.2,
+              "deep_loss_pct": 41.43
+            },
+            "top10": {
+              "hits": 126,
+              "picks": 560,
+              "precision_pct": 22.5,
+              "random_pct": 2.16,
+              "lift": 10.438,
+              "mean_diff": -215.1,
+              "deep_loss_pct": 37.68
+            },
+            "objective": 26.786
+          },
+          "mizumoto_l2_loose": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 2.16,
+            "log_loss": 0.0789,
+            "brier": 0.0192,
+            "top1": {
+              "hits": 13,
+              "picks": 56,
+              "precision_pct": 23.21,
+              "random_pct": 2.16,
+              "lift": 10.77,
+              "mean_diff": -74.5,
+              "deep_loss_pct": 21.43
+            },
+            "top3": {
+              "hits": 50,
+              "picks": 168,
+              "precision_pct": 29.76,
+              "random_pct": 2.16,
+              "lift": 13.807,
+              "mean_diff": 236.2,
+              "deep_loss_pct": 38.1
+            },
+            "top5": {
+              "hits": 72,
+              "picks": 280,
+              "precision_pct": 25.71,
+              "random_pct": 2.16,
+              "lift": 11.93,
+              "mean_diff": -68.0,
+              "deep_loss_pct": 41.43
+            },
+            "top10": {
+              "hits": 125,
+              "picks": 560,
+              "precision_pct": 22.32,
+              "random_pct": 2.16,
+              "lift": 10.356,
+              "mean_diff": -238.2,
+              "deep_loss_pct": 37.86
+            },
+            "objective": 26.425
+          },
+          "mizumoto_trees": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 2.16,
+            "log_loss": 0.07264,
+            "brier": 0.01896,
+            "top1": {
+              "hits": 10,
+              "picks": 56,
+              "precision_pct": 17.86,
+              "random_pct": 2.16,
+              "lift": 8.284,
+              "mean_diff": -143.8,
+              "deep_loss_pct": 32.14
+            },
+            "top3": {
+              "hits": 35,
+              "picks": 168,
+              "precision_pct": 20.83,
+              "random_pct": 2.16,
+              "lift": 9.665,
+              "mean_diff": -141.9,
+              "deep_loss_pct": 38.1
+            },
+            "top5": {
+              "hits": 56,
+              "picks": 280,
+              "precision_pct": 20.0,
+              "random_pct": 2.16,
+              "lift": 9.279,
+              "mean_diff": -415.8,
+              "deep_loss_pct": 41.43
+            },
+            "top10": {
+              "hits": 109,
+              "picks": 560,
+              "precision_pct": 19.46,
+              "random_pct": 2.16,
+              "lift": 9.03,
+              "mean_diff": -62.6,
+              "deep_loss_pct": 35.71
+            },
+            "objective": 19.821
+          },
+          "v2_trees": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 2.16,
+            "log_loss": 0.07105,
+            "brier": 0.01859,
+            "top1": {
+              "hits": 17,
+              "picks": 56,
+              "precision_pct": 30.36,
+              "random_pct": 2.16,
+              "lift": 14.084,
+              "mean_diff": -84.7,
+              "deep_loss_pct": 41.07
+            },
+            "top3": {
+              "hits": 42,
+              "picks": 168,
+              "precision_pct": 25.0,
+              "random_pct": 2.16,
+              "lift": 11.598,
+              "mean_diff": -259.5,
+              "deep_loss_pct": 42.26
+            },
+            "top5": {
+              "hits": 65,
+              "picks": 280,
+              "precision_pct": 23.21,
+              "random_pct": 2.16,
+              "lift": 10.77,
+              "mean_diff": -470.5,
+              "deep_loss_pct": 44.64
+            },
+            "top10": {
+              "hits": 127,
+              "picks": 560,
+              "precision_pct": 22.68,
+              "random_pct": 2.16,
+              "lift": 10.521,
+              "mean_diff": -161.8,
+              "deep_loss_pct": 36.61
+            },
+            "objective": 25.177
+          }
+        },
+        "selected_model": "v1_l2",
+        "selected_metrics": {
+          "days": 56,
+          "seat_predictions": 20552,
+          "base_rate_pct": 2.16,
+          "log_loss": 0.07783,
+          "brier": 0.01907,
+          "top1": {
+            "hits": 14,
+            "picks": 56,
+            "precision_pct": 25.0,
+            "random_pct": 2.16,
+            "lift": 11.598,
+            "mean_diff": 84.5,
+            "deep_loss_pct": 32.14
+          },
+          "top3": {
+            "hits": 44,
+            "picks": 168,
+            "precision_pct": 26.19,
+            "random_pct": 2.16,
+            "lift": 12.15,
+            "mean_diff": -14.4,
+            "deep_loss_pct": 36.9
+          },
+          "top5": {
+            "hits": 72,
+            "picks": 280,
+            "precision_pct": 25.71,
+            "random_pct": 2.16,
+            "lift": 11.93,
+            "mean_diff": -74.3,
+            "deep_loss_pct": 39.64
+          },
+          "top10": {
+            "hits": 131,
+            "picks": 560,
+            "precision_pct": 23.39,
+            "random_pct": 2.16,
+            "lift": 10.853,
+            "mean_diff": -119.3,
+            "deep_loss_pct": 35.89
+          },
+          "objective": 25.712
+        }
+      },
+      "forecast": {
+        "date": "2026-12-01",
+        "history_latest": "2026-11-29",
+        "top20": [
+          {
+            "number": 120,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.33566,
+            "prior_day_diff": 4366,
+            "prior_day_games": 10673
+          },
+          {
+            "number": 255,
+            "machine": "アバサー",
+            "strict_A_probability": 0.33285,
+            "prior_day_diff": 3492,
+            "prior_day_games": 7763
+          },
+          {
+            "number": 124,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.31347,
+            "prior_day_diff": 7254,
+            "prior_day_games": 9002
+          },
+          {
+            "number": 125,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.31347,
+            "prior_day_diff": 15945,
+            "prior_day_games": 9143
+          },
+          {
+            "number": 121,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.2954,
+            "prior_day_diff": 9205,
+            "prior_day_games": 9637
+          },
+          {
+            "number": 123,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.26601,
+            "prior_day_diff": -2877,
+            "prior_day_games": 9779
+          },
+          {
+            "number": 122,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.26193,
+            "prior_day_diff": -2037,
+            "prior_day_games": 8613
+          },
+          {
+            "number": 119,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.25973,
+            "prior_day_diff": -5197,
+            "prior_day_games": 9647
+          },
+          {
+            "number": 748,
+            "machine": "邪神ちゃんドロップキック",
+            "strict_A_probability": 0.14821,
+            "prior_day_diff": -6059,
+            "prior_day_games": 8855
+          },
+          {
+            "number": 670,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.11493,
+            "prior_day_diff": 3303,
+            "prior_day_games": 9625
+          },
+          {
+            "number": 760,
+            "machine": "頭文字D 2nd",
+            "strict_A_probability": 0.09939,
+            "prior_day_diff": -3426,
+            "prior_day_games": 6166
+          },
+          {
+            "number": 66,
+            "machine": "Vivy ‐Fluorite Eye's Song‐",
+            "strict_A_probability": 0.09454,
+            "prior_day_diff": 4906,
+            "prior_day_games": 7880
+          },
+          {
+            "number": 671,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.08729,
+            "prior_day_diff": -1565,
+            "prior_day_games": 8448
+          },
+          {
+            "number": 99,
+            "machine": "東京リベンジャーズ",
+            "strict_A_probability": 0.07748,
+            "prior_day_diff": -1664,
+            "prior_day_games": 5151
+          },
+          {
+            "number": 666,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.07214,
+            "prior_day_diff": -1963,
+            "prior_day_games": 7643
+          },
+          {
+            "number": 663,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.07207,
+            "prior_day_diff": 744,
+            "prior_day_games": 7494
+          },
+          {
+            "number": 672,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.06914,
+            "prior_day_diff": -1482,
+            "prior_day_games": 6720
+          },
+          {
+            "number": 100,
+            "machine": "東京リベンジャーズ",
+            "strict_A_probability": 0.06552,
+            "prior_day_diff": 2341,
+            "prior_day_games": 6510
+          },
+          {
+            "number": 665,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.065,
+            "prior_day_diff": -2041,
+            "prior_day_games": 6099
+          },
+          {
+            "number": 664,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.06222,
+            "prior_day_diff": -2716,
+            "prior_day_games": 6269
+          }
+        ],
+        "candidates": 367
+      }
+    },
+    "7000G_+2500": {
+      "label": {
+        "min_games": 7000,
+        "min_diff": 2500,
+        "description": "G >= 7000 and diff >= +2500 (observed proxy, not confirmed high setting)"
+      },
+      "sampling": {
+        "development_train_dates": 54,
+        "validation_dates": 30,
+        "holdout_dates": 56,
+        "development_positive_rate_pct": 1.54,
+        "holdout_positive_rate_pct": 1.87,
+        "candidate_filter": "AT-like only; excludes A-type/Juggler/technical play"
+      },
+      "selection": {
+        "metric": "Sep: 0.2*Top1 + 0.3*Top3 + 0.5*Top5 precision; 1pt complexity guard",
+        "chosen": "mizumoto_l2",
+        "validation": {
+          "prior": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 1.85,
+            "log_loss": 0.06647,
+            "brier": 0.01651,
+            "top1": {
+              "hits": 7,
+              "picks": 30,
+              "precision_pct": 23.33,
+              "random_pct": 1.85,
+              "lift": 12.625,
+              "mean_diff": -445.2,
+              "deep_loss_pct": 63.33
+            },
+            "top3": {
+              "hits": 21,
+              "picks": 90,
+              "precision_pct": 23.33,
+              "random_pct": 1.85,
+              "lift": 12.625,
+              "mean_diff": 232.0,
+              "deep_loss_pct": 51.11
+            },
+            "top5": {
+              "hits": 34,
+              "picks": 150,
+              "precision_pct": 22.67,
+              "random_pct": 1.85,
+              "lift": 12.264,
+              "mean_diff": -178.7,
+              "deep_loss_pct": 50.67
+            },
+            "top10": {
+              "hits": 55,
+              "picks": 300,
+              "precision_pct": 18.33,
+              "random_pct": 1.85,
+              "lift": 9.92,
+              "mean_diff": -186.5,
+              "deep_loss_pct": 39.67
+            },
+            "objective": 23.0
+          },
+          "v1_l2": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 1.85,
+            "log_loss": 0.07188,
+            "brier": 0.01682,
+            "top1": {
+              "hits": 6,
+              "picks": 30,
+              "precision_pct": 20.0,
+              "random_pct": 1.85,
+              "lift": 10.821,
+              "mean_diff": -405.3,
+              "deep_loss_pct": 56.67
+            },
+            "top3": {
+              "hits": 21,
+              "picks": 90,
+              "precision_pct": 23.33,
+              "random_pct": 1.85,
+              "lift": 12.625,
+              "mean_diff": 107.4,
+              "deep_loss_pct": 52.22
+            },
+            "top5": {
+              "hits": 33,
+              "picks": 150,
+              "precision_pct": 22.0,
+              "random_pct": 1.85,
+              "lift": 11.904,
+              "mean_diff": -501.7,
+              "deep_loss_pct": 53.33
+            },
+            "top10": {
+              "hits": 58,
+              "picks": 300,
+              "precision_pct": 19.33,
+              "random_pct": 1.85,
+              "lift": 10.461,
+              "mean_diff": -206.2,
+              "deep_loss_pct": 40.33
+            },
+            "objective": 21.999
+          },
+          "v2_l2": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 1.85,
+            "log_loss": 0.0717,
+            "brier": 0.01691,
+            "top1": {
+              "hits": 8,
+              "picks": 30,
+              "precision_pct": 26.67,
+              "random_pct": 1.85,
+              "lift": 14.429,
+              "mean_diff": 318.3,
+              "deep_loss_pct": 56.67
+            },
+            "top3": {
+              "hits": 18,
+              "picks": 90,
+              "precision_pct": 20.0,
+              "random_pct": 1.85,
+              "lift": 10.821,
+              "mean_diff": -877.7,
+              "deep_loss_pct": 58.89
+            },
+            "top5": {
+              "hits": 30,
+              "picks": 150,
+              "precision_pct": 20.0,
+              "random_pct": 1.85,
+              "lift": 10.821,
+              "mean_diff": -458.5,
+              "deep_loss_pct": 51.33
+            },
+            "top10": {
+              "hits": 52,
+              "picks": 300,
+              "precision_pct": 17.33,
+              "random_pct": 1.85,
+              "lift": 9.379,
+              "mean_diff": -289.9,
+              "deep_loss_pct": 39.33
+            },
+            "objective": 21.334
+          },
+          "mizumoto_l2": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 1.85,
+            "log_loss": 0.07058,
+            "brier": 0.01667,
+            "top1": {
+              "hits": 10,
+              "picks": 30,
+              "precision_pct": 33.33,
+              "random_pct": 1.85,
+              "lift": 18.036,
+              "mean_diff": 927.8,
+              "deep_loss_pct": 46.67
+            },
+            "top3": {
+              "hits": 22,
+              "picks": 90,
+              "precision_pct": 24.44,
+              "random_pct": 1.85,
+              "lift": 13.226,
+              "mean_diff": 97.1,
+              "deep_loss_pct": 45.56
+            },
+            "top5": {
+              "hits": 32,
+              "picks": 150,
+              "precision_pct": 21.33,
+              "random_pct": 1.85,
+              "lift": 11.543,
+              "mean_diff": -360.4,
+              "deep_loss_pct": 50.67
+            },
+            "top10": {
+              "hits": 54,
+              "picks": 300,
+              "precision_pct": 18.0,
+              "random_pct": 1.85,
+              "lift": 9.739,
+              "mean_diff": -256.4,
+              "deep_loss_pct": 40.33
+            },
+            "objective": 24.663
+          },
+          "mizumoto_l2_loose": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 1.85,
+            "log_loss": 0.07069,
+            "brier": 0.01665,
+            "top1": {
+              "hits": 9,
+              "picks": 30,
+              "precision_pct": 30.0,
+              "random_pct": 1.85,
+              "lift": 16.232,
+              "mean_diff": 725.6,
+              "deep_loss_pct": 50.0
+            },
+            "top3": {
+              "hits": 22,
+              "picks": 90,
+              "precision_pct": 24.44,
+              "random_pct": 1.85,
+              "lift": 13.226,
+              "mean_diff": 9.2,
+              "deep_loss_pct": 44.44
+            },
+            "top5": {
+              "hits": 33,
+              "picks": 150,
+              "precision_pct": 22.0,
+              "random_pct": 1.85,
+              "lift": 11.904,
+              "mean_diff": -286.9,
+              "deep_loss_pct": 50.0
+            },
+            "top10": {
+              "hits": 55,
+              "picks": 300,
+              "precision_pct": 18.33,
+              "random_pct": 1.85,
+              "lift": 9.92,
+              "mean_diff": -191.0,
+              "deep_loss_pct": 40.0
+            },
+            "objective": 24.332
+          },
+          "mizumoto_trees": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 1.85,
+            "log_loss": 0.06552,
+            "brier": 0.01645,
+            "top1": {
+              "hits": 6,
+              "picks": 30,
+              "precision_pct": 20.0,
+              "random_pct": 1.85,
+              "lift": 10.821,
+              "mean_diff": 330.0,
+              "deep_loss_pct": 33.33
+            },
+            "top3": {
+              "hits": 20,
+              "picks": 90,
+              "precision_pct": 22.22,
+              "random_pct": 1.85,
+              "lift": 12.024,
+              "mean_diff": 149.2,
+              "deep_loss_pct": 40.0
+            },
+            "top5": {
+              "hits": 34,
+              "picks": 150,
+              "precision_pct": 22.67,
+              "random_pct": 1.85,
+              "lift": 12.264,
+              "mean_diff": 321.4,
+              "deep_loss_pct": 38.0
+            },
+            "top10": {
+              "hits": 55,
+              "picks": 300,
+              "precision_pct": 18.33,
+              "random_pct": 1.85,
+              "lift": 9.92,
+              "mean_diff": -97.7,
+              "deep_loss_pct": 38.0
+            },
+            "objective": 22.001
+          },
+          "v2_trees": {
+            "days": 30,
+            "seat_predictions": 10982,
+            "base_rate_pct": 1.85,
+            "log_loss": 0.0655,
+            "brier": 0.01652,
+            "top1": {
+              "hits": 6,
+              "picks": 30,
+              "precision_pct": 20.0,
+              "random_pct": 1.85,
+              "lift": 10.821,
+              "mean_diff": -1319.8,
+              "deep_loss_pct": 60.0
+            },
+            "top3": {
+              "hits": 21,
+              "picks": 90,
+              "precision_pct": 23.33,
+              "random_pct": 1.85,
+              "lift": 12.625,
+              "mean_diff": 20.0,
+              "deep_loss_pct": 45.56
+            },
+            "top5": {
+              "hits": 29,
+              "picks": 150,
+              "precision_pct": 19.33,
+              "random_pct": 1.85,
+              "lift": 10.461,
+              "mean_diff": -274.2,
+              "deep_loss_pct": 45.33
+            },
+            "top10": {
+              "hits": 59,
+              "picks": 300,
+              "precision_pct": 19.67,
+              "random_pct": 1.85,
+              "lift": 10.641,
+              "mean_diff": 11.6,
+              "deep_loss_pct": 37.0
+            },
+            "objective": 20.664
+          }
+        }
+      },
+      "holdout": {
+        "dates": [
+          "2026-10-01",
+          "2026-11-25"
+        ],
+        "models": {
+          "prior": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 1.87,
+            "log_loss": 0.06541,
+            "brier": 0.01656,
+            "top1": {
+              "hits": 9,
+              "picks": 56,
+              "precision_pct": 16.07,
+              "random_pct": 1.87,
+              "lift": 8.579,
+              "mean_diff": -1555.9,
+              "deep_loss_pct": 58.93
+            },
+            "top3": {
+              "hits": 31,
+              "picks": 168,
+              "precision_pct": 18.45,
+              "random_pct": 1.87,
+              "lift": 9.85,
+              "mean_diff": -875.9,
+              "deep_loss_pct": 53.57
+            },
+            "top5": {
+              "hits": 67,
+              "picks": 280,
+              "precision_pct": 23.93,
+              "random_pct": 1.87,
+              "lift": 12.774,
+              "mean_diff": -304.4,
+              "deep_loss_pct": 49.29
+            },
+            "top10": {
+              "hits": 115,
+              "picks": 560,
+              "precision_pct": 20.54,
+              "random_pct": 1.87,
+              "lift": 10.962,
+              "mean_diff": -145.5,
+              "deep_loss_pct": 36.43
+            },
+            "objective": 20.714
+          },
+          "v1_l2": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 1.87,
+            "log_loss": 0.07034,
+            "brier": 0.01686,
+            "top1": {
+              "hits": 12,
+              "picks": 56,
+              "precision_pct": 21.43,
+              "random_pct": 1.87,
+              "lift": 11.439,
+              "mean_diff": -579.0,
+              "deep_loss_pct": 48.21
+            },
+            "top3": {
+              "hits": 38,
+              "picks": 168,
+              "precision_pct": 22.62,
+              "random_pct": 1.87,
+              "lift": 12.074,
+              "mean_diff": -127.2,
+              "deep_loss_pct": 47.02
+            },
+            "top5": {
+              "hits": 63,
+              "picks": 280,
+              "precision_pct": 22.5,
+              "random_pct": 1.87,
+              "lift": 12.011,
+              "mean_diff": -455.0,
+              "deep_loss_pct": 48.57
+            },
+            "top10": {
+              "hits": 117,
+              "picks": 560,
+              "precision_pct": 20.89,
+              "random_pct": 1.87,
+              "lift": 11.153,
+              "mean_diff": -132.6,
+              "deep_loss_pct": 36.61
+            },
+            "objective": 22.322
+          },
+          "v2_l2": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 1.87,
+            "log_loss": 0.07047,
+            "brier": 0.01694,
+            "top1": {
+              "hits": 12,
+              "picks": 56,
+              "precision_pct": 21.43,
+              "random_pct": 1.87,
+              "lift": 11.439,
+              "mean_diff": 117.2,
+              "deep_loss_pct": 37.5
+            },
+            "top3": {
+              "hits": 30,
+              "picks": 168,
+              "precision_pct": 17.86,
+              "random_pct": 1.87,
+              "lift": 9.532,
+              "mean_diff": -890.3,
+              "deep_loss_pct": 53.57
+            },
+            "top5": {
+              "hits": 59,
+              "picks": 280,
+              "precision_pct": 21.07,
+              "random_pct": 1.87,
+              "lift": 11.248,
+              "mean_diff": -498.1,
+              "deep_loss_pct": 48.93
+            },
+            "top10": {
+              "hits": 115,
+              "picks": 560,
+              "precision_pct": 20.54,
+              "random_pct": 1.87,
+              "lift": 10.962,
+              "mean_diff": -279.5,
+              "deep_loss_pct": 39.29
+            },
+            "objective": 20.179
+          },
+          "mizumoto_l2": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 1.87,
+            "log_loss": 0.071,
+            "brier": 0.01694,
+            "top1": {
+              "hits": 15,
+              "picks": 56,
+              "precision_pct": 26.79,
+              "random_pct": 1.87,
+              "lift": 14.299,
+              "mean_diff": 309.4,
+              "deep_loss_pct": 28.57
+            },
+            "top3": {
+              "hits": 37,
+              "picks": 168,
+              "precision_pct": 22.02,
+              "random_pct": 1.87,
+              "lift": 11.757,
+              "mean_diff": 100.4,
+              "deep_loss_pct": 39.88
+            },
+            "top5": {
+              "hits": 64,
+              "picks": 280,
+              "precision_pct": 22.86,
+              "random_pct": 1.87,
+              "lift": 12.202,
+              "mean_diff": -263.9,
+              "deep_loss_pct": 43.93
+            },
+            "top10": {
+              "hits": 114,
+              "picks": 560,
+              "precision_pct": 20.36,
+              "random_pct": 1.87,
+              "lift": 10.867,
+              "mean_diff": -237.9,
+              "deep_loss_pct": 37.86
+            },
+            "objective": 23.394
+          },
+          "mizumoto_l2_loose": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 1.87,
+            "log_loss": 0.07125,
+            "brier": 0.01695,
+            "top1": {
+              "hits": 15,
+              "picks": 56,
+              "precision_pct": 26.79,
+              "random_pct": 1.87,
+              "lift": 14.299,
+              "mean_diff": 308.2,
+              "deep_loss_pct": 28.57
+            },
+            "top3": {
+              "hits": 37,
+              "picks": 168,
+              "precision_pct": 22.02,
+              "random_pct": 1.87,
+              "lift": 11.757,
+              "mean_diff": 42.9,
+              "deep_loss_pct": 40.48
+            },
+            "top5": {
+              "hits": 64,
+              "picks": 280,
+              "precision_pct": 22.86,
+              "random_pct": 1.87,
+              "lift": 12.202,
+              "mean_diff": -283.2,
+              "deep_loss_pct": 44.29
+            },
+            "top10": {
+              "hits": 115,
+              "picks": 560,
+              "precision_pct": 20.54,
+              "random_pct": 1.87,
+              "lift": 10.962,
+              "mean_diff": -183.6,
+              "deep_loss_pct": 37.68
+            },
+            "objective": 23.394
+          },
+          "mizumoto_trees": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 1.87,
+            "log_loss": 0.06596,
+            "brier": 0.0168,
+            "top1": {
+              "hits": 11,
+              "picks": 56,
+              "precision_pct": 19.64,
+              "random_pct": 1.87,
+              "lift": 10.486,
+              "mean_diff": -379.8,
+              "deep_loss_pct": 35.71
+            },
+            "top3": {
+              "hits": 36,
+              "picks": 168,
+              "precision_pct": 21.43,
+              "random_pct": 1.87,
+              "lift": 11.439,
+              "mean_diff": 13.7,
+              "deep_loss_pct": 37.5
+            },
+            "top5": {
+              "hits": 60,
+              "picks": 280,
+              "precision_pct": 21.43,
+              "random_pct": 1.87,
+              "lift": 11.439,
+              "mean_diff": 206.6,
+              "deep_loss_pct": 36.07
+            },
+            "top10": {
+              "hits": 95,
+              "picks": 560,
+              "precision_pct": 16.96,
+              "random_pct": 1.87,
+              "lift": 9.056,
+              "mean_diff": -65.0,
+              "deep_loss_pct": 35.89
+            },
+            "objective": 21.072
+          },
+          "v2_trees": {
+            "days": 56,
+            "seat_predictions": 20552,
+            "base_rate_pct": 1.87,
+            "log_loss": 0.06378,
+            "brier": 0.0164,
+            "top1": {
+              "hits": 12,
+              "picks": 56,
+              "precision_pct": 21.43,
+              "random_pct": 1.87,
+              "lift": 11.439,
+              "mean_diff": 75.2,
+              "deep_loss_pct": 32.14
+            },
+            "top3": {
+              "hits": 34,
+              "picks": 168,
+              "precision_pct": 20.24,
+              "random_pct": 1.87,
+              "lift": 10.803,
+              "mean_diff": 6.5,
+              "deep_loss_pct": 36.9
+            },
+            "top5": {
+              "hits": 59,
+              "picks": 280,
+              "precision_pct": 21.07,
+              "random_pct": 1.87,
+              "lift": 11.248,
+              "mean_diff": -131.4,
+              "deep_loss_pct": 39.64
+            },
+            "top10": {
+              "hits": 113,
+              "picks": 560,
+              "precision_pct": 20.18,
+              "random_pct": 1.87,
+              "lift": 10.772,
+              "mean_diff": -128.1,
+              "deep_loss_pct": 37.14
+            },
+            "objective": 20.893
+          }
+        },
+        "selected_model": "mizumoto_l2",
+        "selected_metrics": {
+          "days": 56,
+          "seat_predictions": 20552,
+          "base_rate_pct": 1.87,
+          "log_loss": 0.071,
+          "brier": 0.01694,
+          "top1": {
+            "hits": 15,
+            "picks": 56,
+            "precision_pct": 26.79,
+            "random_pct": 1.87,
+            "lift": 14.299,
+            "mean_diff": 309.4,
+            "deep_loss_pct": 28.57
+          },
+          "top3": {
+            "hits": 37,
+            "picks": 168,
+            "precision_pct": 22.02,
+            "random_pct": 1.87,
+            "lift": 11.757,
+            "mean_diff": 100.4,
+            "deep_loss_pct": 39.88
+          },
+          "top5": {
+            "hits": 64,
+            "picks": 280,
+            "precision_pct": 22.86,
+            "random_pct": 1.87,
+            "lift": 12.202,
+            "mean_diff": -263.9,
+            "deep_loss_pct": 43.93
+          },
+          "top10": {
+            "hits": 114,
+            "picks": 560,
+            "precision_pct": 20.36,
+            "random_pct": 1.87,
+            "lift": 10.867,
+            "mean_diff": -237.9,
+            "deep_loss_pct": 37.86
+          },
+          "objective": 23.394
+        }
+      },
+      "forecast": {
+        "date": "2026-12-01",
+        "history_latest": "2026-11-29",
+        "top20": [
+          {
+            "number": 255,
+            "machine": "アバサー",
+            "strict_A_probability": 0.28114,
+            "prior_day_diff": 3492,
+            "prior_day_games": 7763
+          },
+          {
+            "number": 121,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.25518,
+            "prior_day_diff": 9205,
+            "prior_day_games": 9637
+          },
+          {
+            "number": 125,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.24611,
+            "prior_day_diff": 15945,
+            "prior_day_games": 9143
+          },
+          {
+            "number": 124,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.22168,
+            "prior_day_diff": 7254,
+            "prior_day_games": 9002
+          },
+          {
+            "number": 122,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.18823,
+            "prior_day_diff": -2037,
+            "prior_day_games": 8613
+          },
+          {
+            "number": 120,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.16968,
+            "prior_day_diff": 4366,
+            "prior_day_games": 10673
+          },
+          {
+            "number": 123,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.136,
+            "prior_day_diff": -2877,
+            "prior_day_games": 9779
+          },
+          {
+            "number": 663,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.09984,
+            "prior_day_diff": 744,
+            "prior_day_games": 7494
+          },
+          {
+            "number": 760,
+            "machine": "頭文字D 2nd",
+            "strict_A_probability": 0.08876,
+            "prior_day_diff": -3426,
+            "prior_day_games": 6166
+          },
+          {
+            "number": 119,
+            "machine": "ソードアート・オンラインⅡ",
+            "strict_A_probability": 0.08588,
+            "prior_day_diff": -5197,
+            "prior_day_games": 9647
+          },
+          {
+            "number": 66,
+            "machine": "Vivy ‐Fluorite Eye's Song‐",
+            "strict_A_probability": 0.0747,
+            "prior_day_diff": 4906,
+            "prior_day_games": 7880
+          },
+          {
+            "number": 672,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.07414,
+            "prior_day_diff": -1482,
+            "prior_day_games": 6720
+          },
+          {
+            "number": 665,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.0586,
+            "prior_day_diff": -2041,
+            "prior_day_games": 6099
+          },
+          {
+            "number": 666,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.05402,
+            "prior_day_diff": -1963,
+            "prior_day_games": 7643
+          },
+          {
+            "number": 748,
+            "machine": "邪神ちゃんドロップキック",
+            "strict_A_probability": 0.05241,
+            "prior_day_diff": -6059,
+            "prior_day_games": 8855
+          },
+          {
+            "number": 1008,
+            "machine": "革命機ヴァルヴレイヴ",
+            "strict_A_probability": 0.05179,
+            "prior_day_diff": -4252,
+            "prior_day_games": 5991
+          },
+          {
+            "number": 81,
+            "machine": "少女☆歌劇 レヴュースタァライト ‐The SLOT‐",
+            "strict_A_probability": 0.04993,
+            "prior_day_diff": 4064,
+            "prior_day_games": 7712
+          },
+          {
+            "number": 67,
+            "machine": "Vivy ‐Fluorite Eye's Song‐",
+            "strict_A_probability": 0.04714,
+            "prior_day_diff": -914,
+            "prior_day_games": 5360
+          },
+          {
+            "number": 671,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.04562,
+            "prior_day_diff": -1565,
+            "prior_day_games": 8448
+          },
+          {
+            "number": 667,
+            "machine": "リコリス・リコイル",
+            "strict_A_probability": 0.0449,
+            "prior_day_diff": 69,
+            "prior_day_games": 5560
+          }
+        ],
+        "candidates": 367
+      }
+    }
+  },
+  "method": {
+    "model_families": "prior smoothed historical rates, SSS V1/V2 logistic, Mizumoto-style logistic, small gradient boosted trees",
+    "extra_features": [
+      "5/9/weekend conditional machine/seat rates",
+      "verified block A rate",
+      "seat minus same-day model average difference",
+      "short vs long model trend",
+      "recent seat difference/games/loss risk"
+    ],
+    "model_selection": "September only; October-November never used to select thresholds, models, hyperparameters, or fit weights",
+    "strong_A": "fixed 6000G/+1500 coins primary; sensitivity matrix is diagnostic only",
+    "warning": "A is observed output plus play volume, not a direct high-setting label; high-volume and volatile machines can be favored",
+    "position": "Only verified corridor metadata used; unknown positions receive no speculative corridor feature",
+    "current_forecast": "Coefficients fitted only through Sep 30; observed previous dates may update features"
+  }
+}
