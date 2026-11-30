@@ -7,6 +7,8 @@ on:
       - 'public/reference/suika_rainbow_2026_11.json'
       - 'data/placement_evidence.json'
       - 'data/areas.json'
+      - 'data/records.json'
+      - 'data/roundtable_targets.json'
       - '.github/workflows/research-rotation-adjacency.yml'
   workflow_dispatch:
 permissions:
