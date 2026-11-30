@@ -374,7 +374,10 @@ def run_label(source, layout, gmin, dmin):
     for name in CANDIDATES:
         p, _ = candidate_prob(name, train_all, hold_rows)
         test_results[name] = summarize(scores(hold, p))
-    live_p, _ = candidate_prob(winner, train_all, live)
+    # Live deployment can use all past observations AFTER the locked comparison.
+    # The retrospective test above still uses the Sep-frozen coefficients.
+    live_train = flatten(take_dates(dayrows, "2026-07-08", last_day))
+    live_p, _ = candidate_prob(winner, live_train, live)
     ranked = sorted(
         ({ "number":r["number"], "machine":r["machine"],
            "strict_A_probability":round(float(prob),5),
@@ -401,6 +404,7 @@ def run_label(source, layout, gmin, dmin):
                    "selected_model":winner,
                    "selected_metrics":test_results[winner]},
         "forecast":{"date":forecast_day, "history_latest":last_day,
+                    "live_refit_through":last_day, "hyperparameters_selected_through":TRAIN_END,
                     "top20":ranked[:20], "candidates":len(ranked)}
     }
 
@@ -452,7 +456,7 @@ def main():
           "strong_A":"fixed 6000G/+1500 coins primary; sensitivity matrix is diagnostic only",
           "warning":"A is observed output plus play volume, not a direct high-setting label; high-volume and volatile machines can be favored",
           "position":"Only verified corridor metadata used; unknown positions receive no speculative corridor feature",
-          "current_forecast":"Coefficients fitted only through Sep 30; observed previous dates may update features"},
+          "current_forecast":"Holdout coefficients frozen at Sep 30; current forecast refits selected method on all available previous days with fixed hyperparameters"},
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(doc,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
