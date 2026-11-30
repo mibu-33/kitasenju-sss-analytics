@@ -469,6 +469,13 @@ def main():
                         "prior_day_games":int(s.get("games") or 0),
                         "note":"Research-only rank, not calibrated high-setting probability"}
     integrated=sorted(sc_by_seat.values(),key=lambda x:(-x["relative_score"],x["number"]))
+    # The restricted rank can be compared independently of the store-wide rank.
+    # Some singleton variety seats have no trainable machine model and are listed
+    # as an unranked part of the announced POOL, not assigned invented scores.
+    advertised_ids=set(int(n) for n in announcement["seat_group_ids"])
+    x_machine_rank=[r for r in stage1 if r["x_announced_rotation_group_ids"]]
+    x_seat_rank=[r for r in integrated if r["number"] in advertised_ids]
+    x_unranked=sorted(advertised_ids-set(r["number"] for r in x_seat_rank))
     doc={
         "schema":1,"generated_at_jst":datetime.now(timezone(timedelta(hours=9))).isoformat(timespec="seconds"),
         "target_date":target,"data_latest":last_data,
@@ -508,6 +515,11 @@ def main():
                 "ranking_bonus_policy":"Named rotation candidate group +18 index pts; broad area +8. Prospective exploratory adjustment; NOT holdout validated.",
             },
             "machine_top20":stage1[:20],
+            "x_rotation_pool_top20_machines":x_machine_rank[:20],
+            "x_rotation_pool_top20_seats":x_seat_rank[:20],
+            "x_rotation_pool_seats_total":len(advertised_ids),
+            "x_rotation_pool_ranked_seats":len(x_seat_rank),
+            "x_rotation_pool_unranked_seat_numbers":x_unranked,
             "column_top20":stage2[:20],
             "physical_run_top20":runs[:20],
             "machine_cluster_proxy_available":bool(proxy_by_label),
@@ -527,7 +539,8 @@ def main():
             "The strict-A model published only Top20; missing strict-A probability is neutral and ranking cannot be treated as a full calibrated ensemble.",
             "The prospective 70/25/5 cluster/rotation/strict blend was designed after older reported holdouts and has NOT been independently evaluated.",
             "Machine and column model selection used very few validation dates. Holdout is exploratory, and independent December testing is required.",
-            "X rotation pool is evidence of eligibility, not proof of per-day selection. Promo bonuses applied prospectively and have NOT been backtested."
+            "X rotation pool is evidence of eligibility, not proof of per-day selection. Promo bonuses applied prospectively and have NOT been backtested.",
+            "X-roster restricted ranking is a research subset, not an independently backtested day-specific winner prediction."
         ],
         "provenance":["public/reference/suika_rainbow_2026_11.json",
                       "public/machine_cluster_results.json",
