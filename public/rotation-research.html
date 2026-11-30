@@ -1,0 +1,46 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0c1728"><title>トリエス｜ローテ・並び資料</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,"Noto Sans JP",sans-serif;color:#e6f0fe;background:#09101d}
+*{box-sizing:border-box}body{margin:0}header{background:#0d192c;border-bottom:1px solid #344860;position:sticky;top:0;padding:12px 14px;z-index:2}
+header>div{max-width:1200px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+header h1{font-size:17px;margin:0}nav a{font-size:12px;color:#e5ddff;text-decoration:none;padding:6px 9px;border:1px solid #50608a;border-radius:8px}
+main{max-width:1200px;margin:16px auto 55px;padding:0 12px}section{border:1px solid #2c3e56;background:#101d30;border-radius:14px;padding:15px;margin:12px 0}
+h2{font-size:16px;margin:0 0 10px}p{line-height:1.65}.fine{font-size:12px;color:#aac0dd}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:9px}
+.card{background:#182941;border:1px solid #374e6c;border-radius:10px;padding:12px}.card strong{display:block;font-size:24px;margin:5px 0}.card small{color:#b4c6db;font-size:11px}
+table{border-collapse:collapse;width:100%;font-size:12px}th,td{border-bottom:1px solid #2e415a;padding:9px 8px;text-align:left}th{color:#a8bfdd}td:last-child,th:last-child{text-align:right}
+.scroll{overflow:auto}select{padding:9px 12px;background:#243750;border:1px solid #6887a7;color:#fff;border-radius:8px}
+.note{font-size:12px;color:#c9e1f7}.links a{color:#c2b3ff}.accent{color:#dcc5ff}
+</style></head><body>
+<header><div><h1>トリエス　ローテ・並び研究</h1><nav><a href="forecast.html">予測</a> <a href="strict-forecast.html">強A</a> <a href="floor-map.html">島図</a></nav></div></header>
+<main>
+<section><h2>調査状況</h2><p class="fine">事後の取材・晒し屋報告と実際の差枚を分けて管理。報告された🌈は設定6確定ではありません。ローテは機種と列を別々に調べ、並びは現地で順番を確認した列のみ物理的な隣接として検証します。</p><div id="stat" class="grid"></div><p id="status" class="fine">読込中…</p></section>
+<section><h2>同じ列が再登場した記録</h2><p class="fine">完全に同じ台番号集合が、異なる日に列仕掛けとして再報告された事例。抽選・狙いに使う際には過去の事後報告である点に注意。</p><div class="scroll"><table><thead><tr><th>対象</th><th>台番号</th><th>報告日</th><th>回数</th></tr></thead><tbody id="repeat"></tbody></table></div></section>
+<section><h2>機種ローテ｜11月の全🌈報告</h2><p class="fine">スイカの投稿で言及された機種。掲載のない日が非対象であったとの証明にはならず、設置機種の入替も考慮が必要です。</p><div class="scroll"><table><thead><tr><th>機種</th><th>日付（11月）</th><th>間隔（日）</th><th>回数</th></tr></thead><tbody id="machines"></tbody></table></div></section>
+<section><h2>番号付き並びの答え合わせ</h2><label class="fine" for="report-day">日付選択</label><div><select id="report-day"></select></div><p id="run-count" class="fine"></p><div class="scroll"><table><thead><tr><th>形</th><th>台番号</th><th>強A該当</th><th>平均差枚</th></tr></thead><tbody id="run-table"></tbody></table></div><p class="fine">強A：6,000G以上・差枚+1,500枚以上。取材報告が「並び」とした全台がこの条件を満たすとは限りません。</p></section>
+<section><h2>実店舗の隣接台テスト（1階銀エリア限定）</h2><div class="grid" id="adj"></div><p class="fine">現地で順番が分かっている4列・65台のみ。全451台の並びを検証できたわけではありません。「期待組数」は同じ日・同じ列内の強A台数を固定して位置を入れ替えた場合の値であり、統計的有意差の判定ではありません。</p></section>
+<section><h2>重要な未確定事項</h2><p class="note">2階を含む未確定の台配置、列内の正確な席順、イベント告知時点の予想と営業後の答え合わせの区別が必要です。現在の結果は「報告された位置に再現性があるか」の探索段階で、同じグループを次回的中させた実証ではありません。</p><p class="links"><a href="https://github.com/mibu-33/kitasenju-sss-analytics/blob/main/public/rotation_adjacent_results.json">収集・検証データ（GitHub）</a></p></section>
+</main>
+<script>
+const $=s=>document.getElementById(s),esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const short=a=>a.map(x=>x.slice(8).replace(/^0/,'')).join('・');
+function runDay(data,day){
+ const names={two_run:'2台並び',three_run:'3台並び',five_run:'5台並び'};
+ const r=data.publisher_numbered_runs.groups.filter(x=>x.date===day);
+ $('run-count').textContent=r.length+'組の番号付き報告。報告者の事後分類であり設定確定ではありません。';
+ $('run-table').innerHTML=r.map(x=>'<tr><td>'+names[x.kind]+'</td><td>'+esc(x.numbers.join('・'))+'</td><td>'+x.strict_A_count+'/'+x.numbers.length+'</td><td>'+Number(x.average_diff).toLocaleString()+'枚</td></tr>').join('');
+}
+fetch('rotation_adjacent_results.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(d=>{
+ const runs=d.publisher_numbered_runs.groups;
+ $('status').textContent='データ最終 '+d.last_source_date+' ／ 検証対象 '+d.accepted_days+'日 ／ 確認できる物理的な座席順：銀エリア4列';
+ const stats=[['機種ローテの掲載',d.reported_machine_rotation.days+'日','11月の全🌈報告'],['列の報告',d.reported_columns.reports+'件',d.reported_columns.report_dates+'営業日'],['番号付きの並び',runs.length+'組','11/15・11/25'],['現地で列順が判明',d.physically_verified_corridors.reduce((a,x)=>a+x.numbers.length,0)+'台','全451台の一部']];
+ $('stat').innerHTML=stats.map(x=>'<div class="card"><small>'+x[0]+'</small><strong>'+x[1]+'</strong><small>'+x[2]+'</small></div>').join('');
+ $('repeat').innerHTML=d.reported_columns.same_group_reappearances.map(x=>'<tr><td>'+x.kind+'</td><td>'+esc(x.numbers.join('・'))+'</td><td>'+esc(short(x.dates))+'</td><td>'+x.count+'</td></tr>').join('');
+ $('machines').innerHTML=d.reported_machine_rotation.machine_histories.map(x=>'<tr><td>'+esc(x.machine_label)+'</td><td>'+esc(short(x.dates))+'</td><td>'+esc(x.gap_days.length?x.gap_days.join('・'):'―')+'</td><td>'+x.count+'</td></tr>').join('');
+ const dates=[...new Set(runs.map(x=>x.date))].sort().reverse();
+ $('report-day').innerHTML=dates.map(day=>'<option value="'+day+'">'+day+'</option>').join('');
+ $('report-day').addEventListener('change',e=>runDay(d,e.target.value));runDay(d,dates[0]);
+ const strict=d.physical_neighbor_strict.windows['2'],loose=d.physical_neighbor_loose.windows['2'];
+ $('adj').innerHTML=[['強A 2台隣接',strict.actual_all,strict.expected_all],['緩和A 2台隣接',loose.actual_all,loose.expected_all]].map(v=>'<div class="card"><small>'+v[0]+'</small><strong>'+v[1]+'組</strong><small>位置シャッフル期待：'+Number(v[2]).toFixed(2)+'組</small></div>').join('');
+}).catch(err=>{$('status').textContent='結果を取得できません：'+err.message});
+</script></body></html>
