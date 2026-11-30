@@ -1,0 +1,43 @@
+name: Strict A backtest and forecast
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/strict_a_benchmark.py'
+      - 'tests/test_strict_a_benchmark.py'
+      - 'data/records.json'
+      - 'data/floor_inventory.json'
+      - '.github/workflows/strict-a-benchmark.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sss-strict-a-research
+  cancel-in-progress: false
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install bounded learning dependencies
+        run: python -m pip install 'numpy>=2.0,<3' 'scikit-learn>=1.5,<2'
+      - name: Fit candidate models on pre-October labels and report locked holdout
+        run: python -m scripts.strict_a_benchmark
+      - name: Validate benchmark report
+        run: python tests/test_strict_a_benchmark.py
+      - name: Commit report for pages publication
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/strict_model_results.json
+          if ! git diff --cached --quiet; then
+            git commit -m "research: publish strict A holdout and forecasts"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
