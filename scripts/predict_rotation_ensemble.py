@@ -286,20 +286,48 @@ def main():
     # Stage 1: rank reported full-rainbow machine candidates.
     machine_ranks=predict_seen(hist_m,target,machine_choice,"machine")
     seen_m={r["key"]:r for r in machine_ranks}
+    # Use all-daily machine cluster proxy when its report is available.
+    # Model selection was frozen on September. The relative 70/25/5 blend was
+    # chosen for prospective RESEARCH after reviewing prior reports and must
+    # never be marketed as independently holdout-validated.
+    proxy_file=ROOT/"public"/"machine_cluster_results.json"
+    proxy_data=load("public/machine_cluster_results.json") if proxy_file.exists() else None
+    proxy_by_label={}
+    if proxy_data and proxy_data.get("forecast",{}).get("date")==target:
+        for item in proxy_data["forecast"]["top20"]:
+            label=canonical_machine(item["machine"])
+            proxy_by_label[label]=max(proxy_by_label.get(label,0.),
+                                     float(item["cluster_proxy_probability"]))
+    proxy_values=sorted(proxy_by_label.values())
+    def proxy_percentile(label):
+        if not proxy_values or label not in proxy_by_label:
+            return 0.
+        return 100.*sum(x<=proxy_by_label[label] for x in proxy_values)/len(proxy_values)
+    seen_values=sorted(x["score"] for x in machine_ranks)
+    def report_percentile(label):
+        if not seen_values or label not in seen_m:
+            return 0.
+        return 100.*sum(x<=seen_m[label]["score"] for x in seen_values)/len(seen_values)
     stage1=[]
     for name,nums in bymachine.items():
         if len(nums)<2:continue
         previous=seen_m.get(name)
         base=float(previous["score"]) if previous else 0.
-        # Cold-start still shown; unreported != never selected.
-        idx=sigmoid_rank(17*base+(3 if previous else 0)+
-                          12*max((strict_map.get(num,0.)/smax for num in nums),default=0))
+        strong_overlap=max((strict_map.get(num,0.)/smax for num in nums),default=0)
+        if proxy_by_label:
+            # A missing full-machine source report is not a known negative.
+            idx=sigmoid_rank(.70*proxy_percentile(name)+
+                             .25*report_percentile(name)+5.*strong_overlap)
+        else:
+            idx=sigmoid_rank(17*base+(3 if previous else 0)+12*strong_overlap)
         stage1.append({"machine_label":name,"seat_count":len(nums),"numbers":sorted(nums),
-                       "score_index":round2(idx),"prior_report_count":len(hist_m.get(name,[])),
+                       "score_index":round2(idx),
+                       "machine_cluster_proxy_probability":round(proxy_by_label[name],5) if name in proxy_by_label else None,
+                       "prior_report_count":len(hist_m.get(name,[])),
                        "latest_report":hist_m[name][-1] if hist_m.get(name) else None,
                        "days_since_report":diffdays(target,hist_m[name][-1]) if hist_m.get(name) else None,
                        "known_from_current_inventory":True,
-                       "source":"published all-rainbow history + latest floor inventory; relative index, NOT a probability"})
+                       "source":"Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"})
     stage1.sort(key=lambda x:(-x["score_index"],x["machine_label"]))
 
     # Stage 2: only previously reported column GROUPS (no unseen future groups).
@@ -392,6 +420,7 @@ def main():
             "machine_top20":stage1[:20],
             "column_top20":stage2[:20],
             "physical_run_top20":runs[:20],
+            "machine_cluster_proxy_available":bool(proxy_by_label),
             "integrated_seat_top20":integrated[:20],
             "counts":{"known_reported_machine_labels":len(hist_m),
                       "current_multi_seat_AT_machines":len(stage1),
@@ -406,9 +435,11 @@ def main():
             "Column reports cover only 13 dates; absence of report is unknown, not a negative example.",
             "Physical adjacency is only verified for 1F silver rows observed November 4; column numbers elsewhere are not assumed adjacent.",
             "The strict-A model published only Top20; missing strict-A probability is neutral and ranking cannot be treated as a full calibrated ensemble.",
+            "The prospective 70/25/5 cluster/rotation/strict blend was designed after older reported holdouts and has NOT been independently evaluated.",
             "Machine and column model selection used very few validation dates. Holdout is exploratory, and independent December testing is required."
         ],
         "provenance":["public/reference/suika_rainbow_2026_11.json",
+                      "public/machine_cluster_results.json",
                       "data/placement_evidence.json",
                       "data/floor_inventory.json","data/areas.json",
                       "public/strict_model_results.json"]
