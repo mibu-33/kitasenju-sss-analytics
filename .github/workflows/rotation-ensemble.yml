@@ -10,6 +10,7 @@ on:
       - 'data/floor_inventory.json'
       - 'public/reference/suika_rainbow_2026_11.json'
       - 'public/strict_model_results.json'
+      - 'public/machine_cluster_results.json'
       - '.github/workflows/rotation-ensemble.yml'
   workflow_dispatch:
 permissions:
