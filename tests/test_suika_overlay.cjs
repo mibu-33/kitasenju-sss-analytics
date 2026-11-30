@@ -2,7 +2,8 @@ const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/st
 const src=fs.readFileSync('public/sss-suika.js','utf8');
 new Function(src);
 const data=JSON.parse(fs.readFileSync('public/reference/suika_rainbow_2026_11.json','utf8'));
-assert.equal(data.reports.length,25,'source-backed full-rainbow list extends through Nov 25');
+assert.ok(data.reports.length>=25,'source-backed full-rainbow list covers at least Nov 25');
+assert.equal(data.reports.at(-1).date,data.coverage.all_rainbow_machine_reports.through,'coverage date follows newest sourced report');
 assert.deepEqual(data.reports.find(x=>x.date==='2026-11-15').machine_labels,['ゾンサガ']);
 assert.deepEqual(data.reports.find(x=>x.date==='2026-11-15').explicit_seat_numbers,[74,75,76,77]);
 assert.equal(data.reports.find(x=>x.date==='2026-11-07').machine_labels.length,2);
@@ -20,7 +21,7 @@ assert.equal(n25.categories.find(x=>x.kind==='daily').numbers.length,14);
 assert.equal(n25.categories.find(x=>x.kind==='two_run').numbers.length,28);
 const source25=new Set([...n25.categories.flatMap(x=>x.numbers),70,71,72,73]);
 assert.equal(source25.size,45,'45 unique Nov25 cited machines across 4 groups, with overlap deduplicated');
-assert.equal(data.coverage.all_rainbow_machine_reports.through,'2026-11-25');
+assert.ok(data.coverage.all_rainbow_machine_reports.through>='2026-11-25','reports cover Nov25 and later published dates');
 const inventory=JSON.parse(fs.readFileSync('data/floor_inventory.json','utf8'));
 const worldSeats=inventory.seats.filter(x=>[70,71,72,73].includes(Number(x.number)));
 assert.equal(worldSeats.length,4,'2026-11-25 inventory contains all four cited World Dai Star seats');
@@ -117,7 +118,7 @@ function count(cls){return groups.flatMap(g=>g.children).filter(x=>x.attrs.class
  assert.equal(count('sss-suika-rainbow-stroke'),7,'Nov25 70–73, corner 53 and pair 80–81 highlighted in fake visible SVG');
  assert.match($('sss-suika-status').textContent,/45台/);
  assert.equal(groups.find(x=>x.attrs['aria-label']==='70番').querySelector('rect.cell').getAttribute('fill'),'#b7c5d5','payout color remains independent of rainbows');
- activeDate='2026-11-26';window.sssSuika.onRender();
+ activeDate='2026-12-31';window.sssSuika.onRender();
  assert.equal(window.sssSuika.highlights().mentioned.size,0,'future unreported date not hallucinated');
  assert.match($('sss-suika-status').textContent,/未登録/);
  $('sss-suika-report-date').value='2026-11-15';$('sss-suika-report-date').onchange();
