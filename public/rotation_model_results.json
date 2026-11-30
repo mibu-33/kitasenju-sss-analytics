@@ -1,0 +1,4090 @@
+{
+  "schema": 1,
+  "generated_at_jst": "2026-11-30T17:18:53+09:00",
+  "target_date": "2026-12-01",
+  "data_latest": "2026-11-29",
+  "labels": {
+    "machine": "publisher all-rainbow report; NOT confirmed setting 6",
+    "column": "secondary publication reported column, NOT confirmed setting 6",
+    "runs": "physically adjacent window; reported runs observed on ONLY TWO published dates",
+    "strict": "6000 G and +1500 coins observed, NOT setting 6"
+  },
+  "validation": {
+    "machine": {
+      "frequency": {
+        "test_dates": 7,
+        "reported_targets": 8,
+        "seen_targets": 2,
+        "unseen_targets": 6,
+        "candidate_coverage_pct": 25.0,
+        "top1_correct_days": 1,
+        "top1_day_hit_pct": 14.29,
+        "top_k_target_recall_pct": {
+          "1": 12.5,
+          "3": 12.5,
+          "5": 12.5
+        },
+        "mean_reciprocal_rank_per_target": 0.1346,
+        "daily": [
+          {
+            "date": "2026-11-08",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "青ブタ",
+              "からくり"
+            ],
+            "actual": [
+              "かのかり"
+            ]
+          },
+          {
+            "date": "2026-11-09",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "青ブタ",
+              "かのかり"
+            ],
+            "actual": [
+              "やじきた"
+            ]
+          },
+          {
+            "date": "2026-11-10",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "青ブタ",
+              "かのかり"
+            ],
+            "actual": [
+              "リオ2"
+            ]
+          },
+          {
+            "date": "2026-11-11",
+            "reports": 2,
+            "known_labels": 1,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "青ブタ",
+              "かのかり"
+            ],
+            "actual": [
+              "ゾンサガ",
+              "化物語"
+            ]
+          },
+          {
+            "date": "2026-11-12",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "青ブタ",
+              "かのかり"
+            ],
+            "actual": [
+              "とんスキ"
+            ]
+          },
+          {
+            "date": "2026-11-13",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "青ブタ",
+              "かのかり"
+            ],
+            "actual": [
+              "新鬼3"
+            ]
+          },
+          {
+            "date": "2026-11-14",
+            "reports": 1,
+            "known_labels": 1,
+            "unseen_labels": 0,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "青ブタ",
+              "かのかり"
+            ],
+            "actual": [
+              "防振り"
+            ]
+          }
+        ]
+      },
+      "recent": {
+        "test_dates": 7,
+        "reported_targets": 8,
+        "seen_targets": 2,
+        "unseen_targets": 6,
+        "candidate_coverage_pct": 25.0,
+        "top1_correct_days": 1,
+        "top1_day_hit_pct": 14.29,
+        "top_k_target_recall_pct": {
+          "1": 12.5,
+          "3": 12.5,
+          "5": 12.5
+        },
+        "mean_reciprocal_rank_per_target": 0.1389,
+        "daily": [
+          {
+            "date": "2026-11-08",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "青ブタ",
+              "防振り"
+            ],
+            "actual": [
+              "かのかり"
+            ]
+          },
+          {
+            "date": "2026-11-09",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "青ブタ",
+              "かのかり"
+            ],
+            "actual": [
+              "やじきた"
+            ]
+          },
+          {
+            "date": "2026-11-10",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "やじきた",
+              "青ブタ"
+            ],
+            "actual": [
+              "リオ2"
+            ]
+          },
+          {
+            "date": "2026-11-11",
+            "reports": 2,
+            "known_labels": 1,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "リオ2",
+              "やじきた"
+            ],
+            "actual": [
+              "ゾンサガ",
+              "化物語"
+            ]
+          },
+          {
+            "date": "2026-11-12",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "ゾンサガ",
+              "リオ2"
+            ],
+            "actual": [
+              "とんスキ"
+            ]
+          },
+          {
+            "date": "2026-11-13",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "とんスキ",
+              "ゾンサガ"
+            ],
+            "actual": [
+              "新鬼3"
+            ]
+          },
+          {
+            "date": "2026-11-14",
+            "reports": 1,
+            "known_labels": 1,
+            "unseen_labels": 0,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "新鬼3",
+              "とんスキ"
+            ],
+            "actual": [
+              "防振り"
+            ]
+          }
+        ]
+      },
+      "weekly": {
+        "test_dates": 7,
+        "reported_targets": 8,
+        "seen_targets": 2,
+        "unseen_targets": 6,
+        "candidate_coverage_pct": 25.0,
+        "top1_correct_days": 0,
+        "top1_day_hit_pct": 0.0,
+        "top_k_target_recall_pct": {
+          "1": 0.0,
+          "3": 12.5,
+          "5": 25.0
+        },
+        "mean_reciprocal_rank_per_target": 0.0938,
+        "daily": [
+          {
+            "date": "2026-11-08",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "青ブタ",
+            "top3": [
+              "青ブタ",
+              "からくり",
+              "化物語"
+            ],
+            "actual": [
+              "かのかり"
+            ]
+          },
+          {
+            "date": "2026-11-09",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "青ブタ",
+            "top3": [
+              "青ブタ",
+              "化物語",
+              "かのかり"
+            ],
+            "actual": [
+              "やじきた"
+            ]
+          },
+          {
+            "date": "2026-11-10",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "吉宗",
+            "top3": [
+              "吉宗",
+              "化物語",
+              "青ブタ"
+            ],
+            "actual": [
+              "リオ2"
+            ]
+          },
+          {
+            "date": "2026-11-11",
+            "reports": 2,
+            "known_labels": 1,
+            "unseen_labels": 1,
+            "top1": "東リベ",
+            "top3": [
+              "東リベ",
+              "青ブタ",
+              "からくり"
+            ],
+            "actual": [
+              "ゾンサガ",
+              "化物語"
+            ]
+          },
+          {
+            "date": "2026-11-12",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "戦コレ6",
+            "top3": [
+              "戦コレ6",
+              "青ブタ",
+              "化物語"
+            ],
+            "actual": [
+              "とんスキ"
+            ]
+          },
+          {
+            "date": "2026-11-13",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "吉宗",
+              "青ブタ"
+            ],
+            "actual": [
+              "新鬼3"
+            ]
+          },
+          {
+            "date": "2026-11-14",
+            "reports": 1,
+            "known_labels": 1,
+            "unseen_labels": 0,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "東リベ"
+            ],
+            "actual": [
+              "防振り"
+            ]
+          }
+        ]
+      },
+      "rotation_blend": {
+        "test_dates": 7,
+        "reported_targets": 8,
+        "seen_targets": 2,
+        "unseen_targets": 6,
+        "candidate_coverage_pct": 25.0,
+        "top1_correct_days": 1,
+        "top1_day_hit_pct": 14.29,
+        "top_k_target_recall_pct": {
+          "1": 12.5,
+          "3": 25.0,
+          "5": 25.0
+        },
+        "mean_reciprocal_rank_per_target": 0.1875,
+        "daily": [
+          {
+            "date": "2026-11-08",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "青ブタ",
+              "からくり"
+            ],
+            "actual": [
+              "かのかり"
+            ]
+          },
+          {
+            "date": "2026-11-09",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "青ブタ",
+              "かのかり"
+            ],
+            "actual": [
+              "やじきた"
+            ]
+          },
+          {
+            "date": "2026-11-10",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "青ブタ",
+              "吉宗"
+            ],
+            "actual": [
+              "リオ2"
+            ]
+          },
+          {
+            "date": "2026-11-11",
+            "reports": 2,
+            "known_labels": 1,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "青ブタ",
+              "東リベ"
+            ],
+            "actual": [
+              "ゾンサガ",
+              "化物語"
+            ]
+          },
+          {
+            "date": "2026-11-12",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "青ブタ",
+              "戦コレ6"
+            ],
+            "actual": [
+              "とんスキ"
+            ]
+          },
+          {
+            "date": "2026-11-13",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "青ブタ",
+              "とんスキ"
+            ],
+            "actual": [
+              "新鬼3"
+            ]
+          },
+          {
+            "date": "2026-11-14",
+            "reports": 1,
+            "known_labels": 1,
+            "unseen_labels": 0,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "青ブタ"
+            ],
+            "actual": [
+              "防振り"
+            ]
+          }
+        ]
+      }
+    },
+    "column": {
+      "frequency": {
+        "test_dates": 4,
+        "reported_targets": 15,
+        "seen_targets": 3,
+        "unseen_targets": 12,
+        "candidate_coverage_pct": 20.0,
+        "top1_correct_days": 2,
+        "top1_day_hit_pct": 50.0,
+        "top_k_target_recall_pct": {
+          "1": 13.33,
+          "3": 13.33,
+          "5": 13.33
+        },
+        "mean_reciprocal_rank_per_target": 0.14,
+        "daily": [
+          {
+            "date": "2026-09-22",
+            "reports": 2,
+            "known_labels": 0,
+            "unseen_labels": 2,
+            "top1": "consecutive:758,759,760",
+            "top3": [
+              "consecutive:758,759,760",
+              "consecutive:8,9,10",
+              "horizontal:659,660,661,662,663,664,665,666,667,668,669,670,671,672"
+            ],
+            "actual": [
+              "consecutive:753,754,755",
+              "vertical:655,662,683"
+            ]
+          },
+          {
+            "date": "2026-09-26",
+            "reports": 3,
+            "known_labels": 1,
+            "unseen_labels": 2,
+            "top1": "consecutive:753,754,755",
+            "top3": [
+              "consecutive:753,754,755",
+              "consecutive:758,759,760",
+              "consecutive:8,9,10"
+            ],
+            "actual": [
+              "horizontal:248,249,250,251,252,253,254",
+              "vertical:112,139,142,161,164,191,217,220",
+              "vertical:655,662,683"
+            ]
+          },
+          {
+            "date": "2026-10-10",
+            "reports": 4,
+            "known_labels": 1,
+            "unseen_labels": 3,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "consecutive:753,754,755",
+              "consecutive:758,759,760"
+            ],
+            "actual": [
+              "horizontal:53,54,55,56,57,58,59,60,61,62,63,64,65",
+              "horizontal:716,717,718,719,720",
+              "vertical:114,137,144,159,166,189,194,215,222",
+              "vertical:655,662,683"
+            ]
+          },
+          {
+            "date": "2026-10-31",
+            "reports": 6,
+            "known_labels": 1,
+            "unseen_labels": 5,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "consecutive:753,754,755",
+              "consecutive:758,759,760"
+            ],
+            "actual": [
+              "consecutive:252,253,254,255,256,257,258,259",
+              "horizontal:695,696,697,698,699,700,701,702",
+              "vertical:123,128,175,180,201,206,231",
+              "vertical:5,32,39,63",
+              "vertical:607,617,628",
+              "vertical:655,662,683"
+            ]
+          }
+        ]
+      },
+      "recent": {
+        "test_dates": 4,
+        "reported_targets": 15,
+        "seen_targets": 3,
+        "unseen_targets": 12,
+        "candidate_coverage_pct": 20.0,
+        "top1_correct_days": 2,
+        "top1_day_hit_pct": 50.0,
+        "top_k_target_recall_pct": {
+          "1": 13.33,
+          "3": 20.0,
+          "5": 20.0
+        },
+        "mean_reciprocal_rank_per_target": 0.1667,
+        "daily": [
+          {
+            "date": "2026-09-22",
+            "reports": 2,
+            "known_labels": 0,
+            "unseen_labels": 2,
+            "top1": "consecutive:758,759,760",
+            "top3": [
+              "consecutive:758,759,760",
+              "consecutive:8,9,10",
+              "vertical:122,129,174,181,200,207,230"
+            ],
+            "actual": [
+              "consecutive:753,754,755",
+              "vertical:655,662,683"
+            ]
+          },
+          {
+            "date": "2026-09-26",
+            "reports": 3,
+            "known_labels": 1,
+            "unseen_labels": 2,
+            "top1": "consecutive:753,754,755",
+            "top3": [
+              "consecutive:753,754,755",
+              "vertical:655,662,683",
+              "consecutive:758,759,760"
+            ],
+            "actual": [
+              "horizontal:248,249,250,251,252,253,254",
+              "vertical:112,139,142,161,164,191,217,220",
+              "vertical:655,662,683"
+            ]
+          },
+          {
+            "date": "2026-10-10",
+            "reports": 4,
+            "known_labels": 1,
+            "unseen_labels": 3,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "horizontal:248,249,250,251,252,253,254",
+              "vertical:112,139,142,161,164,191,217,220"
+            ],
+            "actual": [
+              "horizontal:53,54,55,56,57,58,59,60,61,62,63,64,65",
+              "horizontal:716,717,718,719,720",
+              "vertical:114,137,144,159,166,189,194,215,222",
+              "vertical:655,662,683"
+            ]
+          },
+          {
+            "date": "2026-10-31",
+            "reports": 6,
+            "known_labels": 1,
+            "unseen_labels": 5,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "horizontal:53,54,55,56,57,58,59,60,61,62,63,64,65",
+              "horizontal:716,717,718,719,720"
+            ],
+            "actual": [
+              "consecutive:252,253,254,255,256,257,258,259",
+              "horizontal:695,696,697,698,699,700,701,702",
+              "vertical:123,128,175,180,201,206,231",
+              "vertical:5,32,39,63",
+              "vertical:607,617,628",
+              "vertical:655,662,683"
+            ]
+          }
+        ]
+      },
+      "date_condition": {
+        "test_dates": 4,
+        "reported_targets": 15,
+        "seen_targets": 3,
+        "unseen_targets": 12,
+        "candidate_coverage_pct": 20.0,
+        "top1_correct_days": 1,
+        "top1_day_hit_pct": 25.0,
+        "top_k_target_recall_pct": {
+          "1": 6.67,
+          "3": 13.33,
+          "5": 13.33
+        },
+        "mean_reciprocal_rank_per_target": 0.0956,
+        "daily": [
+          {
+            "date": "2026-09-22",
+            "reports": 2,
+            "known_labels": 0,
+            "unseen_labels": 2,
+            "top1": "vertical:122,129,174,181,200,207,230",
+            "top3": [
+              "vertical:122,129,174,181,200,207,230",
+              "vertical:649,668,677",
+              "vertical:7,30,41,61"
+            ],
+            "actual": [
+              "consecutive:753,754,755",
+              "vertical:655,662,683"
+            ]
+          },
+          {
+            "date": "2026-09-26",
+            "reports": 3,
+            "known_labels": 1,
+            "unseen_labels": 2,
+            "top1": "horizontal:659,660,661,662,663,664,665,666,667,668,669,670,671,672",
+            "top3": [
+              "horizontal:659,660,661,662,663,664,665,666,667,668,669,670,671,672",
+              "vertical:10,27,44",
+              "vertical:117,134,147,156,169,186,197,212,225"
+            ],
+            "actual": [
+              "horizontal:248,249,250,251,252,253,254",
+              "vertical:112,139,142,161,164,191,217,220",
+              "vertical:655,662,683"
+            ]
+          },
+          {
+            "date": "2026-10-10",
+            "reports": 4,
+            "known_labels": 1,
+            "unseen_labels": 3,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "consecutive:753,754,755",
+              "consecutive:758,759,760"
+            ],
+            "actual": [
+              "horizontal:53,54,55,56,57,58,59,60,61,62,63,64,65",
+              "horizontal:716,717,718,719,720",
+              "vertical:114,137,144,159,166,189,194,215,222",
+              "vertical:655,662,683"
+            ]
+          },
+          {
+            "date": "2026-10-31",
+            "reports": 6,
+            "known_labels": 1,
+            "unseen_labels": 5,
+            "top1": "consecutive:758,759,760",
+            "top3": [
+              "consecutive:758,759,760",
+              "consecutive:8,9,10",
+              "vertical:655,662,683"
+            ],
+            "actual": [
+              "consecutive:252,253,254,255,256,257,258,259",
+              "horizontal:695,696,697,698,699,700,701,702",
+              "vertical:123,128,175,180,201,206,231",
+              "vertical:5,32,39,63",
+              "vertical:607,617,628",
+              "vertical:655,662,683"
+            ]
+          }
+        ]
+      },
+      "rotation_blend": {
+        "test_dates": 4,
+        "reported_targets": 15,
+        "seen_targets": 3,
+        "unseen_targets": 12,
+        "candidate_coverage_pct": 20.0,
+        "top1_correct_days": 2,
+        "top1_day_hit_pct": 50.0,
+        "top_k_target_recall_pct": {
+          "1": 13.33,
+          "3": 20.0,
+          "5": 20.0
+        },
+        "mean_reciprocal_rank_per_target": 0.1667,
+        "daily": [
+          {
+            "date": "2026-09-22",
+            "reports": 2,
+            "known_labels": 0,
+            "unseen_labels": 2,
+            "top1": "consecutive:758,759,760",
+            "top3": [
+              "consecutive:758,759,760",
+              "consecutive:8,9,10",
+              "vertical:122,129,174,181,200,207,230"
+            ],
+            "actual": [
+              "consecutive:753,754,755",
+              "vertical:655,662,683"
+            ]
+          },
+          {
+            "date": "2026-09-26",
+            "reports": 3,
+            "known_labels": 1,
+            "unseen_labels": 2,
+            "top1": "consecutive:753,754,755",
+            "top3": [
+              "consecutive:753,754,755",
+              "vertical:655,662,683",
+              "consecutive:758,759,760"
+            ],
+            "actual": [
+              "horizontal:248,249,250,251,252,253,254",
+              "vertical:112,139,142,161,164,191,217,220",
+              "vertical:655,662,683"
+            ]
+          },
+          {
+            "date": "2026-10-10",
+            "reports": 4,
+            "known_labels": 1,
+            "unseen_labels": 3,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "horizontal:248,249,250,251,252,253,254",
+              "vertical:112,139,142,161,164,191,217,220"
+            ],
+            "actual": [
+              "horizontal:53,54,55,56,57,58,59,60,61,62,63,64,65",
+              "horizontal:716,717,718,719,720",
+              "vertical:114,137,144,159,166,189,194,215,222",
+              "vertical:655,662,683"
+            ]
+          },
+          {
+            "date": "2026-10-31",
+            "reports": 6,
+            "known_labels": 1,
+            "unseen_labels": 5,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "horizontal:53,54,55,56,57,58,59,60,61,62,63,64,65",
+              "horizontal:716,717,718,719,720"
+            ],
+            "actual": [
+              "consecutive:252,253,254,255,256,257,258,259",
+              "horizontal:695,696,697,698,699,700,701,702",
+              "vertical:123,128,175,180,201,206,231",
+              "vertical:5,32,39,63",
+              "vertical:607,617,628",
+              "vertical:655,662,683"
+            ]
+          }
+        ]
+      }
+    },
+    "chosen_machine_model": "frequency",
+    "chosen_column_model": "frequency",
+    "selection_windows": {
+      "machine": [
+        "2026-11-08",
+        "2026-11-14"
+      ],
+      "column": [
+        "2026-09-22",
+        "2026-10-31"
+      ]
+    },
+    "selection_rule": "Prior-window top5 target recall. A more complex variant needs >=2 extra targets vs frequency; otherwise keep frequency."
+  },
+  "holdout": {
+    "machine": {
+      "frequency": {
+        "test_dates": 14,
+        "reported_targets": 21,
+        "seen_targets": 7,
+        "unseen_targets": 14,
+        "candidate_coverage_pct": 33.33,
+        "top1_correct_days": 1,
+        "top1_day_hit_pct": 7.14,
+        "top_k_target_recall_pct": {
+          "1": 4.76,
+          "3": 9.52,
+          "5": 9.52
+        },
+        "mean_reciprocal_rank_per_target": 0.0921,
+        "daily": [
+          {
+            "date": "2026-11-15",
+            "reports": 1,
+            "known_labels": 1,
+            "unseen_labels": 0,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "青ブタ"
+            ],
+            "actual": [
+              "ゾンサガ"
+            ]
+          },
+          {
+            "date": "2026-11-16",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "ゾンサガ",
+              "防振り"
+            ],
+            "actual": [
+              "ライズ"
+            ]
+          },
+          {
+            "date": "2026-11-17",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "ゾンサガ",
+              "防振り"
+            ],
+            "actual": [
+              "レビュスタ"
+            ]
+          },
+          {
+            "date": "2026-11-18",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "ゾンサガ",
+              "防振り"
+            ],
+            "actual": [
+              "かぐや"
+            ]
+          },
+          {
+            "date": "2026-11-19",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "ゾンサガ",
+              "防振り"
+            ],
+            "actual": [
+              "七つま"
+            ]
+          },
+          {
+            "date": "2026-11-20",
+            "reports": 1,
+            "known_labels": 1,
+            "unseen_labels": 0,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "ゾンサガ",
+              "防振り"
+            ],
+            "actual": [
+              "化物語"
+            ]
+          },
+          {
+            "date": "2026-11-21",
+            "reports": 4,
+            "known_labels": 2,
+            "unseen_labels": 2,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "ゾンサガ",
+              "防振り"
+            ],
+            "actual": [
+              "からくり",
+              "からくり2",
+              "攻殻",
+              "防振り"
+            ]
+          },
+          {
+            "date": "2026-11-22",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "からくり"
+            ],
+            "actual": [
+              "とある2"
+            ]
+          },
+          {
+            "date": "2026-11-23",
+            "reports": 2,
+            "known_labels": 1,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "からくり"
+            ],
+            "actual": [
+              "かのかり",
+              "獣王"
+            ]
+          },
+          {
+            "date": "2026-11-24",
+            "reports": 3,
+            "known_labels": 0,
+            "unseen_labels": 3,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "かのかり"
+            ],
+            "actual": [
+              "パリピ",
+              "マイV",
+              "マイVI"
+            ]
+          },
+          {
+            "date": "2026-11-25",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "かのかり"
+            ],
+            "actual": [
+              "ワタスタ"
+            ]
+          },
+          {
+            "date": "2026-11-26",
+            "reports": 2,
+            "known_labels": 1,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "かのかり"
+            ],
+            "actual": [
+              "かぐや",
+              "喰霊零"
+            ]
+          },
+          {
+            "date": "2026-11-27",
+            "reports": 1,
+            "known_labels": 1,
+            "unseen_labels": 0,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "かぐや"
+            ],
+            "actual": [
+              "喰霊零"
+            ]
+          },
+          {
+            "date": "2026-11-28",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "かぐや"
+            ],
+            "actual": [
+              "アズレン"
+            ]
+          }
+        ]
+      },
+      "recent": {
+        "test_dates": 14,
+        "reported_targets": 21,
+        "seen_targets": 7,
+        "unseen_targets": 14,
+        "candidate_coverage_pct": 33.33,
+        "top1_correct_days": 0,
+        "top1_day_hit_pct": 0.0,
+        "top_k_target_recall_pct": {
+          "1": 0.0,
+          "3": 4.76,
+          "5": 19.05
+        },
+        "mean_reciprocal_rank_per_target": 0.0659,
+        "daily": [
+          {
+            "date": "2026-11-15",
+            "reports": 1,
+            "known_labels": 1,
+            "unseen_labels": 0,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "新鬼3"
+            ],
+            "actual": [
+              "ゾンサガ"
+            ]
+          },
+          {
+            "date": "2026-11-16",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "ゾンサガ",
+            "top3": [
+              "ゾンサガ",
+              "化物語",
+              "防振り"
+            ],
+            "actual": [
+              "ライズ"
+            ]
+          },
+          {
+            "date": "2026-11-17",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "ゾンサガ",
+            "top3": [
+              "ゾンサガ",
+              "化物語",
+              "防振り"
+            ],
+            "actual": [
+              "レビュスタ"
+            ]
+          },
+          {
+            "date": "2026-11-18",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "ゾンサガ",
+            "top3": [
+              "ゾンサガ",
+              "化物語",
+              "防振り"
+            ],
+            "actual": [
+              "かぐや"
+            ]
+          },
+          {
+            "date": "2026-11-19",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "ゾンサガ",
+            "top3": [
+              "ゾンサガ",
+              "化物語",
+              "防振り"
+            ],
+            "actual": [
+              "七つま"
+            ]
+          },
+          {
+            "date": "2026-11-20",
+            "reports": 1,
+            "known_labels": 1,
+            "unseen_labels": 0,
+            "top1": "ゾンサガ",
+            "top3": [
+              "ゾンサガ",
+              "化物語",
+              "七つま"
+            ],
+            "actual": [
+              "化物語"
+            ]
+          },
+          {
+            "date": "2026-11-21",
+            "reports": 4,
+            "known_labels": 2,
+            "unseen_labels": 2,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "ゾンサガ",
+              "七つま"
+            ],
+            "actual": [
+              "からくり",
+              "からくり2",
+              "攻殻",
+              "防振り"
+            ]
+          },
+          {
+            "date": "2026-11-22",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "からくり"
+            ],
+            "actual": [
+              "とある2"
+            ]
+          },
+          {
+            "date": "2026-11-23",
+            "reports": 2,
+            "known_labels": 1,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "からくり"
+            ],
+            "actual": [
+              "かのかり",
+              "獣王"
+            ]
+          },
+          {
+            "date": "2026-11-24",
+            "reports": 3,
+            "known_labels": 0,
+            "unseen_labels": 3,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "かのかり"
+            ],
+            "actual": [
+              "パリピ",
+              "マイV",
+              "マイVI"
+            ]
+          },
+          {
+            "date": "2026-11-25",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "かのかり"
+            ],
+            "actual": [
+              "ワタスタ"
+            ]
+          },
+          {
+            "date": "2026-11-26",
+            "reports": 2,
+            "known_labels": 1,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "かのかり"
+            ],
+            "actual": [
+              "かぐや",
+              "喰霊零"
+            ]
+          },
+          {
+            "date": "2026-11-27",
+            "reports": 1,
+            "known_labels": 1,
+            "unseen_labels": 0,
+            "top1": "かぐや",
+            "top3": [
+              "かぐや",
+              "化物語",
+              "防振り"
+            ],
+            "actual": [
+              "喰霊零"
+            ]
+          },
+          {
+            "date": "2026-11-28",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "喰霊零",
+            "top3": [
+              "喰霊零",
+              "かぐや",
+              "化物語"
+            ],
+            "actual": [
+              "アズレン"
+            ]
+          }
+        ]
+      },
+      "weekly": {
+        "test_dates": 14,
+        "reported_targets": 21,
+        "seen_targets": 7,
+        "unseen_targets": 14,
+        "candidate_coverage_pct": 33.33,
+        "top1_correct_days": 2,
+        "top1_day_hit_pct": 14.29,
+        "top_k_target_recall_pct": {
+          "1": 9.52,
+          "3": 9.52,
+          "5": 14.29
+        },
+        "mean_reciprocal_rank_per_target": 0.1209,
+        "daily": [
+          {
+            "date": "2026-11-15",
+            "reports": 1,
+            "known_labels": 1,
+            "unseen_labels": 0,
+            "top1": "青ブタ",
+            "top3": [
+              "青ブタ",
+              "かのかり",
+              "からくり"
+            ],
+            "actual": [
+              "ゾンサガ"
+            ]
+          },
+          {
+            "date": "2026-11-16",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "青ブタ",
+            "top3": [
+              "青ブタ",
+              "やじきた",
+              "化物語"
+            ],
+            "actual": [
+              "ライズ"
+            ]
+          },
+          {
+            "date": "2026-11-17",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "リオ2",
+            "top3": [
+              "リオ2",
+              "吉宗",
+              "化物語"
+            ],
+            "actual": [
+              "レビュスタ"
+            ]
+          },
+          {
+            "date": "2026-11-18",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "ゾンサガ",
+              "東リベ"
+            ],
+            "actual": [
+              "かぐや"
+            ]
+          },
+          {
+            "date": "2026-11-19",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "とんスキ",
+            "top3": [
+              "とんスキ",
+              "戦コレ6",
+              "やじきた"
+            ],
+            "actual": [
+              "七つま"
+            ]
+          },
+          {
+            "date": "2026-11-20",
+            "reports": 1,
+            "known_labels": 1,
+            "unseen_labels": 0,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "新鬼3",
+              "リオ2"
+            ],
+            "actual": [
+              "化物語"
+            ]
+          },
+          {
+            "date": "2026-11-21",
+            "reports": 4,
+            "known_labels": 2,
+            "unseen_labels": 2,
+            "top1": "防振り",
+            "top3": [
+              "防振り",
+              "化物語",
+              "ゾンサガ"
+            ],
+            "actual": [
+              "からくり",
+              "からくり2",
+              "攻殻",
+              "防振り"
+            ]
+          },
+          {
+            "date": "2026-11-22",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "青ブタ",
+            "top3": [
+              "青ブタ",
+              "からくり",
+              "ゾンサガ"
+            ],
+            "actual": [
+              "とある2"
+            ]
+          },
+          {
+            "date": "2026-11-23",
+            "reports": 2,
+            "known_labels": 1,
+            "unseen_labels": 1,
+            "top1": "青ブタ",
+            "top3": [
+              "青ブタ",
+              "やじきた",
+              "ライズ"
+            ],
+            "actual": [
+              "かのかり",
+              "獣王"
+            ]
+          },
+          {
+            "date": "2026-11-24",
+            "reports": 3,
+            "known_labels": 0,
+            "unseen_labels": 3,
+            "top1": "リオ2",
+            "top3": [
+              "リオ2",
+              "レビュスタ",
+              "吉宗"
+            ],
+            "actual": [
+              "パリピ",
+              "マイV",
+              "マイVI"
+            ]
+          },
+          {
+            "date": "2026-11-25",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "ゾンサガ",
+            "top3": [
+              "ゾンサガ",
+              "化物語",
+              "かぐや"
+            ],
+            "actual": [
+              "ワタスタ"
+            ]
+          },
+          {
+            "date": "2026-11-26",
+            "reports": 2,
+            "known_labels": 1,
+            "unseen_labels": 1,
+            "top1": "とんスキ",
+            "top3": [
+              "とんスキ",
+              "七つま",
+              "戦コレ6"
+            ],
+            "actual": [
+              "かぐや",
+              "喰霊零"
+            ]
+          },
+          {
+            "date": "2026-11-27",
+            "reports": 1,
+            "known_labels": 1,
+            "unseen_labels": 0,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "新鬼3",
+              "防振り"
+            ],
+            "actual": [
+              "喰霊零"
+            ]
+          },
+          {
+            "date": "2026-11-28",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "防振り",
+            "top3": [
+              "防振り",
+              "化物語",
+              "からくり"
+            ],
+            "actual": [
+              "アズレン"
+            ]
+          }
+        ]
+      },
+      "rotation_blend": {
+        "test_dates": 14,
+        "reported_targets": 21,
+        "seen_targets": 7,
+        "unseen_targets": 14,
+        "candidate_coverage_pct": 33.33,
+        "top1_correct_days": 1,
+        "top1_day_hit_pct": 7.14,
+        "top_k_target_recall_pct": {
+          "1": 4.76,
+          "3": 9.52,
+          "5": 9.52
+        },
+        "mean_reciprocal_rank_per_target": 0.0953,
+        "daily": [
+          {
+            "date": "2026-11-15",
+            "reports": 1,
+            "known_labels": 1,
+            "unseen_labels": 0,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "青ブタ"
+            ],
+            "actual": [
+              "ゾンサガ"
+            ]
+          },
+          {
+            "date": "2026-11-16",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "ゾンサガ",
+              "防振り"
+            ],
+            "actual": [
+              "ライズ"
+            ]
+          },
+          {
+            "date": "2026-11-17",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "ゾンサガ"
+            ],
+            "actual": [
+              "レビュスタ"
+            ]
+          },
+          {
+            "date": "2026-11-18",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "ゾンサガ",
+              "防振り"
+            ],
+            "actual": [
+              "かぐや"
+            ]
+          },
+          {
+            "date": "2026-11-19",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "ゾンサガ",
+              "防振り"
+            ],
+            "actual": [
+              "七つま"
+            ]
+          },
+          {
+            "date": "2026-11-20",
+            "reports": 1,
+            "known_labels": 1,
+            "unseen_labels": 0,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "ゾンサガ",
+              "防振り"
+            ],
+            "actual": [
+              "化物語"
+            ]
+          },
+          {
+            "date": "2026-11-21",
+            "reports": 4,
+            "known_labels": 2,
+            "unseen_labels": 2,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "ゾンサガ"
+            ],
+            "actual": [
+              "からくり",
+              "からくり2",
+              "攻殻",
+              "防振り"
+            ]
+          },
+          {
+            "date": "2026-11-22",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "ゾンサガ"
+            ],
+            "actual": [
+              "とある2"
+            ]
+          },
+          {
+            "date": "2026-11-23",
+            "reports": 2,
+            "known_labels": 1,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "ゾンサガ"
+            ],
+            "actual": [
+              "かのかり",
+              "獣王"
+            ]
+          },
+          {
+            "date": "2026-11-24",
+            "reports": 3,
+            "known_labels": 0,
+            "unseen_labels": 3,
+            "top1": "防振り",
+            "top3": [
+              "防振り",
+              "化物語",
+              "かのかり"
+            ],
+            "actual": [
+              "パリピ",
+              "マイV",
+              "マイVI"
+            ]
+          },
+          {
+            "date": "2026-11-25",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "ゾンサガ"
+            ],
+            "actual": [
+              "ワタスタ"
+            ]
+          },
+          {
+            "date": "2026-11-26",
+            "reports": 2,
+            "known_labels": 1,
+            "unseen_labels": 1,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "かのかり"
+            ],
+            "actual": [
+              "かぐや",
+              "喰霊零"
+            ]
+          },
+          {
+            "date": "2026-11-27",
+            "reports": 1,
+            "known_labels": 1,
+            "unseen_labels": 0,
+            "top1": "化物語",
+            "top3": [
+              "化物語",
+              "防振り",
+              "かぐや"
+            ],
+            "actual": [
+              "喰霊零"
+            ]
+          },
+          {
+            "date": "2026-11-28",
+            "reports": 1,
+            "known_labels": 0,
+            "unseen_labels": 1,
+            "top1": "防振り",
+            "top3": [
+              "防振り",
+              "喰霊零",
+              "化物語"
+            ],
+            "actual": [
+              "アズレン"
+            ]
+          }
+        ]
+      }
+    },
+    "column": {
+      "frequency": {
+        "test_dates": 6,
+        "reported_targets": 21,
+        "seen_targets": 4,
+        "unseen_targets": 17,
+        "candidate_coverage_pct": 19.05,
+        "top1_correct_days": 0,
+        "top1_day_hit_pct": 0.0,
+        "top_k_target_recall_pct": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.0
+        },
+        "mean_reciprocal_rank_per_target": 0.0112,
+        "daily": [
+          {
+            "date": "2026-11-06",
+            "reports": 3,
+            "known_labels": 0,
+            "unseen_labels": 3,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "consecutive:252,253,254,255,256,257,258,259",
+              "consecutive:753,754,755"
+            ],
+            "actual": [
+              "vertical:118,133,148,155,170,185,198,211,226",
+              "vertical:605,619,629",
+              "vertical:9,28,43,59"
+            ]
+          },
+          {
+            "date": "2026-11-10",
+            "reports": 4,
+            "known_labels": 1,
+            "unseen_labels": 3,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "consecutive:252,253,254,255,256,257,258,259",
+              "consecutive:753,754,755"
+            ],
+            "actual": [
+              "horizontal:141,142,143,144,145,146,147,148,149,150,151",
+              "horizontal:732,733,734,735,736,737,738,739,740,741",
+              "vertical:10,27,44",
+              "vertical:610,614,631"
+            ]
+          },
+          {
+            "date": "2026-11-16",
+            "reports": 4,
+            "known_labels": 1,
+            "unseen_labels": 3,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "vertical:10,27,44",
+              "consecutive:252,253,254,255,256,257,258,259"
+            ],
+            "actual": [
+              "horizontal:152,153,154,155,156,157,158,159,160,161,162",
+              "vertical:117,134,147,156,169,186,197,212,225",
+              "vertical:17,20,51,54",
+              "vertical:647,670,675"
+            ]
+          },
+          {
+            "date": "2026-11-20",
+            "reports": 3,
+            "known_labels": 0,
+            "unseen_labels": 3,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "vertical:10,27,44",
+              "vertical:117,134,147,156,169,186,197,212,225"
+            ],
+            "actual": [
+              "horizontal:636,637,638,639",
+              "horizontal:742,743,744,745,746,747,748",
+              "vertical:11,26,45"
+            ]
+          },
+          {
+            "date": "2026-11-21",
+            "reports": 4,
+            "known_labels": 1,
+            "unseen_labels": 3,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "vertical:10,27,44",
+              "vertical:117,134,147,156,169,186,197,212,225"
+            ],
+            "actual": [
+              "horizontal:673,674,675,676,677,678,679,680,681,682,683,684,685,686",
+              "vertical:115,136,145,158,167,188,195,214,223",
+              "vertical:5,32,39,63",
+              "vertical:604,620,625,632"
+            ]
+          },
+          {
+            "date": "2026-11-26",
+            "reports": 3,
+            "known_labels": 1,
+            "unseen_labels": 2,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "vertical:10,27,44",
+              "vertical:117,134,147,156,169,186,197,212,225"
+            ],
+            "actual": [
+              "vertical:118,133,148,155,170,185,198,211,226",
+              "vertical:3,34,37,65",
+              "vertical:652,665,680"
+            ]
+          }
+        ]
+      },
+      "recent": {
+        "test_dates": 6,
+        "reported_targets": 21,
+        "seen_targets": 4,
+        "unseen_targets": 17,
+        "candidate_coverage_pct": 19.05,
+        "top1_correct_days": 0,
+        "top1_day_hit_pct": 0.0,
+        "top_k_target_recall_pct": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.0
+        },
+        "mean_reciprocal_rank_per_target": 0.0101,
+        "daily": [
+          {
+            "date": "2026-11-06",
+            "reports": 3,
+            "known_labels": 0,
+            "unseen_labels": 3,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "consecutive:252,253,254,255,256,257,258,259",
+              "horizontal:695,696,697,698,699,700,701,702"
+            ],
+            "actual": [
+              "vertical:118,133,148,155,170,185,198,211,226",
+              "vertical:605,619,629",
+              "vertical:9,28,43,59"
+            ]
+          },
+          {
+            "date": "2026-11-10",
+            "reports": 4,
+            "known_labels": 1,
+            "unseen_labels": 3,
+            "top1": "vertical:118,133,148,155,170,185,198,211,226",
+            "top3": [
+              "vertical:118,133,148,155,170,185,198,211,226",
+              "vertical:605,619,629",
+              "vertical:9,28,43,59"
+            ],
+            "actual": [
+              "horizontal:141,142,143,144,145,146,147,148,149,150,151",
+              "horizontal:732,733,734,735,736,737,738,739,740,741",
+              "vertical:10,27,44",
+              "vertical:610,614,631"
+            ]
+          },
+          {
+            "date": "2026-11-16",
+            "reports": 4,
+            "known_labels": 1,
+            "unseen_labels": 3,
+            "top1": "horizontal:141,142,143,144,145,146,147,148,149,150,151",
+            "top3": [
+              "horizontal:141,142,143,144,145,146,147,148,149,150,151",
+              "horizontal:732,733,734,735,736,737,738,739,740,741",
+              "vertical:10,27,44"
+            ],
+            "actual": [
+              "horizontal:152,153,154,155,156,157,158,159,160,161,162",
+              "vertical:117,134,147,156,169,186,197,212,225",
+              "vertical:17,20,51,54",
+              "vertical:647,670,675"
+            ]
+          },
+          {
+            "date": "2026-11-20",
+            "reports": 3,
+            "known_labels": 0,
+            "unseen_labels": 3,
+            "top1": "vertical:117,134,147,156,169,186,197,212,225",
+            "top3": [
+              "vertical:117,134,147,156,169,186,197,212,225",
+              "horizontal:152,153,154,155,156,157,158,159,160,161,162",
+              "vertical:17,20,51,54"
+            ],
+            "actual": [
+              "horizontal:636,637,638,639",
+              "horizontal:742,743,744,745,746,747,748",
+              "vertical:11,26,45"
+            ]
+          },
+          {
+            "date": "2026-11-21",
+            "reports": 4,
+            "known_labels": 1,
+            "unseen_labels": 3,
+            "top1": "horizontal:636,637,638,639",
+            "top3": [
+              "horizontal:636,637,638,639",
+              "horizontal:742,743,744,745,746,747,748",
+              "vertical:11,26,45"
+            ],
+            "actual": [
+              "horizontal:673,674,675,676,677,678,679,680,681,682,683,684,685,686",
+              "vertical:115,136,145,158,167,188,195,214,223",
+              "vertical:5,32,39,63",
+              "vertical:604,620,625,632"
+            ]
+          },
+          {
+            "date": "2026-11-26",
+            "reports": 3,
+            "known_labels": 1,
+            "unseen_labels": 2,
+            "top1": "vertical:5,32,39,63",
+            "top3": [
+              "vertical:5,32,39,63",
+              "horizontal:673,674,675,676,677,678,679,680,681,682,683,684,685,686",
+              "vertical:115,136,145,158,167,188,195,214,223"
+            ],
+            "actual": [
+              "vertical:118,133,148,155,170,185,198,211,226",
+              "vertical:3,34,37,65",
+              "vertical:652,665,680"
+            ]
+          }
+        ]
+      },
+      "date_condition": {
+        "test_dates": 6,
+        "reported_targets": 21,
+        "seen_targets": 4,
+        "unseen_targets": 17,
+        "candidate_coverage_pct": 19.05,
+        "top1_correct_days": 0,
+        "top1_day_hit_pct": 0.0,
+        "top_k_target_recall_pct": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.0
+        },
+        "mean_reciprocal_rank_per_target": 0.0247,
+        "daily": [
+          {
+            "date": "2026-11-06",
+            "reports": 3,
+            "known_labels": 0,
+            "unseen_labels": 3,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "horizontal:248,249,250,251,252,253,254",
+              "horizontal:659,660,661,662,663,664,665,666,667,668,669,670,671,672"
+            ],
+            "actual": [
+              "vertical:118,133,148,155,170,185,198,211,226",
+              "vertical:605,619,629",
+              "vertical:9,28,43,59"
+            ]
+          },
+          {
+            "date": "2026-11-10",
+            "reports": 4,
+            "known_labels": 1,
+            "unseen_labels": 3,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "horizontal:53,54,55,56,57,58,59,60,61,62,63,64,65",
+              "horizontal:716,717,718,719,720"
+            ],
+            "actual": [
+              "horizontal:141,142,143,144,145,146,147,148,149,150,151",
+              "horizontal:732,733,734,735,736,737,738,739,740,741",
+              "vertical:10,27,44",
+              "vertical:610,614,631"
+            ]
+          },
+          {
+            "date": "2026-11-16",
+            "reports": 4,
+            "known_labels": 1,
+            "unseen_labels": 3,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "vertical:10,27,44",
+              "horizontal:248,249,250,251,252,253,254"
+            ],
+            "actual": [
+              "horizontal:152,153,154,155,156,157,158,159,160,161,162",
+              "vertical:117,134,147,156,169,186,197,212,225",
+              "vertical:17,20,51,54",
+              "vertical:647,670,675"
+            ]
+          },
+          {
+            "date": "2026-11-20",
+            "reports": 3,
+            "known_labels": 0,
+            "unseen_labels": 3,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "vertical:10,27,44",
+              "horizontal:141,142,143,144,145,146,147,148,149,150,151"
+            ],
+            "actual": [
+              "horizontal:636,637,638,639",
+              "horizontal:742,743,744,745,746,747,748",
+              "vertical:11,26,45"
+            ]
+          },
+          {
+            "date": "2026-11-21",
+            "reports": 4,
+            "known_labels": 1,
+            "unseen_labels": 3,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "consecutive:252,253,254,255,256,257,258,259",
+              "consecutive:758,759,760"
+            ],
+            "actual": [
+              "horizontal:673,674,675,676,677,678,679,680,681,682,683,684,685,686",
+              "vertical:115,136,145,158,167,188,195,214,223",
+              "vertical:5,32,39,63",
+              "vertical:604,620,625,632"
+            ]
+          },
+          {
+            "date": "2026-11-26",
+            "reports": 3,
+            "known_labels": 1,
+            "unseen_labels": 2,
+            "top1": "vertical:117,134,147,156,169,186,197,212,225",
+            "top3": [
+              "vertical:117,134,147,156,169,186,197,212,225",
+              "vertical:655,662,683",
+              "vertical:10,27,44"
+            ],
+            "actual": [
+              "vertical:118,133,148,155,170,185,198,211,226",
+              "vertical:3,34,37,65",
+              "vertical:652,665,680"
+            ]
+          }
+        ]
+      },
+      "rotation_blend": {
+        "test_dates": 6,
+        "reported_targets": 21,
+        "seen_targets": 4,
+        "unseen_targets": 17,
+        "candidate_coverage_pct": 19.05,
+        "top1_correct_days": 0,
+        "top1_day_hit_pct": 0.0,
+        "top_k_target_recall_pct": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.0
+        },
+        "mean_reciprocal_rank_per_target": 0.0146,
+        "daily": [
+          {
+            "date": "2026-11-06",
+            "reports": 3,
+            "known_labels": 0,
+            "unseen_labels": 3,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "consecutive:252,253,254,255,256,257,258,259",
+              "horizontal:695,696,697,698,699,700,701,702"
+            ],
+            "actual": [
+              "vertical:118,133,148,155,170,185,198,211,226",
+              "vertical:605,619,629",
+              "vertical:9,28,43,59"
+            ]
+          },
+          {
+            "date": "2026-11-10",
+            "reports": 4,
+            "known_labels": 1,
+            "unseen_labels": 3,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "vertical:118,133,148,155,170,185,198,211,226",
+              "vertical:605,619,629"
+            ],
+            "actual": [
+              "horizontal:141,142,143,144,145,146,147,148,149,150,151",
+              "horizontal:732,733,734,735,736,737,738,739,740,741",
+              "vertical:10,27,44",
+              "vertical:610,614,631"
+            ]
+          },
+          {
+            "date": "2026-11-16",
+            "reports": 4,
+            "known_labels": 1,
+            "unseen_labels": 3,
+            "top1": "vertical:10,27,44",
+            "top3": [
+              "vertical:10,27,44",
+              "vertical:655,662,683",
+              "vertical:118,133,148,155,170,185,198,211,226"
+            ],
+            "actual": [
+              "horizontal:152,153,154,155,156,157,158,159,160,161,162",
+              "vertical:117,134,147,156,169,186,197,212,225",
+              "vertical:17,20,51,54",
+              "vertical:647,670,675"
+            ]
+          },
+          {
+            "date": "2026-11-20",
+            "reports": 3,
+            "known_labels": 0,
+            "unseen_labels": 3,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "vertical:10,27,44",
+              "vertical:117,134,147,156,169,186,197,212,225"
+            ],
+            "actual": [
+              "horizontal:636,637,638,639",
+              "horizontal:742,743,744,745,746,747,748",
+              "vertical:11,26,45"
+            ]
+          },
+          {
+            "date": "2026-11-21",
+            "reports": 4,
+            "known_labels": 1,
+            "unseen_labels": 3,
+            "top1": "vertical:655,662,683",
+            "top3": [
+              "vertical:655,662,683",
+              "vertical:117,134,147,156,169,186,197,212,225",
+              "horizontal:636,637,638,639"
+            ],
+            "actual": [
+              "horizontal:673,674,675,676,677,678,679,680,681,682,683,684,685,686",
+              "vertical:115,136,145,158,167,188,195,214,223",
+              "vertical:5,32,39,63",
+              "vertical:604,620,625,632"
+            ]
+          },
+          {
+            "date": "2026-11-26",
+            "reports": 3,
+            "known_labels": 1,
+            "unseen_labels": 2,
+            "top1": "vertical:117,134,147,156,169,186,197,212,225",
+            "top3": [
+              "vertical:117,134,147,156,169,186,197,212,225",
+              "vertical:5,32,39,63",
+              "vertical:655,662,683"
+            ],
+            "actual": [
+              "vertical:118,133,148,155,170,185,198,211,226",
+              "vertical:3,34,37,65",
+              "vertical:652,665,680"
+            ]
+          }
+        ]
+      }
+    },
+    "windows": {
+      "machine": [
+        "2026-11-15",
+        "2026-11-28"
+      ],
+      "column": [
+        "2026-11-01",
+        "2026-11-29"
+      ]
+    },
+    "chosen_machine": {
+      "test_dates": 14,
+      "reported_targets": 21,
+      "seen_targets": 7,
+      "unseen_targets": 14,
+      "candidate_coverage_pct": 33.33,
+      "top1_correct_days": 1,
+      "top1_day_hit_pct": 7.14,
+      "top_k_target_recall_pct": {
+        "1": 4.76,
+        "3": 9.52,
+        "5": 9.52
+      },
+      "mean_reciprocal_rank_per_target": 0.0921,
+      "daily": [
+        {
+          "date": "2026-11-15",
+          "reports": 1,
+          "known_labels": 1,
+          "unseen_labels": 0,
+          "top1": "化物語",
+          "top3": [
+            "化物語",
+            "防振り",
+            "青ブタ"
+          ],
+          "actual": [
+            "ゾンサガ"
+          ]
+        },
+        {
+          "date": "2026-11-16",
+          "reports": 1,
+          "known_labels": 0,
+          "unseen_labels": 1,
+          "top1": "化物語",
+          "top3": [
+            "化物語",
+            "ゾンサガ",
+            "防振り"
+          ],
+          "actual": [
+            "ライズ"
+          ]
+        },
+        {
+          "date": "2026-11-17",
+          "reports": 1,
+          "known_labels": 0,
+          "unseen_labels": 1,
+          "top1": "化物語",
+          "top3": [
+            "化物語",
+            "ゾンサガ",
+            "防振り"
+          ],
+          "actual": [
+            "レビュスタ"
+          ]
+        },
+        {
+          "date": "2026-11-18",
+          "reports": 1,
+          "known_labels": 0,
+          "unseen_labels": 1,
+          "top1": "化物語",
+          "top3": [
+            "化物語",
+            "ゾンサガ",
+            "防振り"
+          ],
+          "actual": [
+            "かぐや"
+          ]
+        },
+        {
+          "date": "2026-11-19",
+          "reports": 1,
+          "known_labels": 0,
+          "unseen_labels": 1,
+          "top1": "化物語",
+          "top3": [
+            "化物語",
+            "ゾンサガ",
+            "防振り"
+          ],
+          "actual": [
+            "七つま"
+          ]
+        },
+        {
+          "date": "2026-11-20",
+          "reports": 1,
+          "known_labels": 1,
+          "unseen_labels": 0,
+          "top1": "化物語",
+          "top3": [
+            "化物語",
+            "ゾンサガ",
+            "防振り"
+          ],
+          "actual": [
+            "化物語"
+          ]
+        },
+        {
+          "date": "2026-11-21",
+          "reports": 4,
+          "known_labels": 2,
+          "unseen_labels": 2,
+          "top1": "化物語",
+          "top3": [
+            "化物語",
+            "ゾンサガ",
+            "防振り"
+          ],
+          "actual": [
+            "からくり",
+            "からくり2",
+            "攻殻",
+            "防振り"
+          ]
+        },
+        {
+          "date": "2026-11-22",
+          "reports": 1,
+          "known_labels": 0,
+          "unseen_labels": 1,
+          "top1": "化物語",
+          "top3": [
+            "化物語",
+            "防振り",
+            "からくり"
+          ],
+          "actual": [
+            "とある2"
+          ]
+        },
+        {
+          "date": "2026-11-23",
+          "reports": 2,
+          "known_labels": 1,
+          "unseen_labels": 1,
+          "top1": "化物語",
+          "top3": [
+            "化物語",
+            "防振り",
+            "からくり"
+          ],
+          "actual": [
+            "かのかり",
+            "獣王"
+          ]
+        },
+        {
+          "date": "2026-11-24",
+          "reports": 3,
+          "known_labels": 0,
+          "unseen_labels": 3,
+          "top1": "化物語",
+          "top3": [
+            "化物語",
+            "防振り",
+            "かのかり"
+          ],
+          "actual": [
+            "パリピ",
+            "マイV",
+            "マイVI"
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "reports": 1,
+          "known_labels": 0,
+          "unseen_labels": 1,
+          "top1": "化物語",
+          "top3": [
+            "化物語",
+            "防振り",
+            "かのかり"
+          ],
+          "actual": [
+            "ワタスタ"
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "reports": 2,
+          "known_labels": 1,
+          "unseen_labels": 1,
+          "top1": "化物語",
+          "top3": [
+            "化物語",
+            "防振り",
+            "かのかり"
+          ],
+          "actual": [
+            "かぐや",
+            "喰霊零"
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "reports": 1,
+          "known_labels": 1,
+          "unseen_labels": 0,
+          "top1": "化物語",
+          "top3": [
+            "化物語",
+            "防振り",
+            "かぐや"
+          ],
+          "actual": [
+            "喰霊零"
+          ]
+        },
+        {
+          "date": "2026-11-28",
+          "reports": 1,
+          "known_labels": 0,
+          "unseen_labels": 1,
+          "top1": "化物語",
+          "top3": [
+            "化物語",
+            "防振り",
+            "かぐや"
+          ],
+          "actual": [
+            "アズレン"
+          ]
+        }
+      ]
+    },
+    "chosen_column": {
+      "test_dates": 6,
+      "reported_targets": 21,
+      "seen_targets": 4,
+      "unseen_targets": 17,
+      "candidate_coverage_pct": 19.05,
+      "top1_correct_days": 0,
+      "top1_day_hit_pct": 0.0,
+      "top_k_target_recall_pct": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
+      },
+      "mean_reciprocal_rank_per_target": 0.0112,
+      "daily": [
+        {
+          "date": "2026-11-06",
+          "reports": 3,
+          "known_labels": 0,
+          "unseen_labels": 3,
+          "top1": "vertical:655,662,683",
+          "top3": [
+            "vertical:655,662,683",
+            "consecutive:252,253,254,255,256,257,258,259",
+            "consecutive:753,754,755"
+          ],
+          "actual": [
+            "vertical:118,133,148,155,170,185,198,211,226",
+            "vertical:605,619,629",
+            "vertical:9,28,43,59"
+          ]
+        },
+        {
+          "date": "2026-11-10",
+          "reports": 4,
+          "known_labels": 1,
+          "unseen_labels": 3,
+          "top1": "vertical:655,662,683",
+          "top3": [
+            "vertical:655,662,683",
+            "consecutive:252,253,254,255,256,257,258,259",
+            "consecutive:753,754,755"
+          ],
+          "actual": [
+            "horizontal:141,142,143,144,145,146,147,148,149,150,151",
+            "horizontal:732,733,734,735,736,737,738,739,740,741",
+            "vertical:10,27,44",
+            "vertical:610,614,631"
+          ]
+        },
+        {
+          "date": "2026-11-16",
+          "reports": 4,
+          "known_labels": 1,
+          "unseen_labels": 3,
+          "top1": "vertical:655,662,683",
+          "top3": [
+            "vertical:655,662,683",
+            "vertical:10,27,44",
+            "consecutive:252,253,254,255,256,257,258,259"
+          ],
+          "actual": [
+            "horizontal:152,153,154,155,156,157,158,159,160,161,162",
+            "vertical:117,134,147,156,169,186,197,212,225",
+            "vertical:17,20,51,54",
+            "vertical:647,670,675"
+          ]
+        },
+        {
+          "date": "2026-11-20",
+          "reports": 3,
+          "known_labels": 0,
+          "unseen_labels": 3,
+          "top1": "vertical:655,662,683",
+          "top3": [
+            "vertical:655,662,683",
+            "vertical:10,27,44",
+            "vertical:117,134,147,156,169,186,197,212,225"
+          ],
+          "actual": [
+            "horizontal:636,637,638,639",
+            "horizontal:742,743,744,745,746,747,748",
+            "vertical:11,26,45"
+          ]
+        },
+        {
+          "date": "2026-11-21",
+          "reports": 4,
+          "known_labels": 1,
+          "unseen_labels": 3,
+          "top1": "vertical:655,662,683",
+          "top3": [
+            "vertical:655,662,683",
+            "vertical:10,27,44",
+            "vertical:117,134,147,156,169,186,197,212,225"
+          ],
+          "actual": [
+            "horizontal:673,674,675,676,677,678,679,680,681,682,683,684,685,686",
+            "vertical:115,136,145,158,167,188,195,214,223",
+            "vertical:5,32,39,63",
+            "vertical:604,620,625,632"
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "reports": 3,
+          "known_labels": 1,
+          "unseen_labels": 2,
+          "top1": "vertical:655,662,683",
+          "top3": [
+            "vertical:655,662,683",
+            "vertical:10,27,44",
+            "vertical:117,134,147,156,169,186,197,212,225"
+          ],
+          "actual": [
+            "vertical:118,133,148,155,170,185,198,211,226",
+            "vertical:3,34,37,65",
+            "vertical:652,665,680"
+          ]
+        }
+      ]
+    },
+    "notes": "Historical source report recall, not a prediction of actual settings. Cold-start source targets count as misses."
+  },
+  "forecast": {
+    "machine_top20": [
+      {
+        "machine_label": "化物語",
+        "seat_count": 4,
+        "numbers": [
+          659,
+          660,
+          661,
+          662
+        ],
+        "score_index": 30.37,
+        "prior_report_count": 4,
+        "latest_report": "2026-11-20",
+        "days_since_report": 11,
+        "known_from_current_inventory": true,
+        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "防振り",
+        "seat_count": 3,
+        "numbers": [
+          101,
+          102,
+          103
+        ],
+        "score_index": 26.63,
+        "prior_report_count": 3,
+        "latest_report": "2026-11-21",
+        "days_since_report": 10,
+        "known_from_current_inventory": true,
+        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "かぐや",
+        "seat_count": 3,
+        "numbers": [
+          692,
+          693,
+          694
+        ],
+        "score_index": 21.7,
+        "prior_report_count": 2,
+        "latest_report": "2026-11-26",
+        "days_since_report": 5,
+        "known_from_current_inventory": true,
+        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "かのかり",
+        "seat_count": 4,
+        "numbers": [
+          687,
+          688,
+          689,
+          690
+        ],
+        "score_index": 21.7,
+        "prior_report_count": 2,
+        "latest_report": "2026-11-23",
+        "days_since_report": 8,
+        "known_from_current_inventory": true,
+        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "からくり",
+        "seat_count": 5,
+        "numbers": [
+          678,
+          679,
+          680,
+          681,
+          682
+        ],
+        "score_index": 21.7,
+        "prior_report_count": 2,
+        "latest_report": "2026-11-21",
+        "days_since_report": 10,
+        "known_from_current_inventory": true,
+        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "ゾンサガ",
+        "seat_count": 4,
+        "numbers": [
+          74,
+          75,
+          76,
+          77
+        ],
+        "score_index": 21.7,
+        "prior_report_count": 2,
+        "latest_report": "2026-11-15",
+        "days_since_report": 16,
+        "known_from_current_inventory": true,
+        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "喰霊零",
+        "seat_count": 3,
+        "numbers": [
+          149,
+          150,
+          151
+        ],
+        "score_index": 21.7,
+        "prior_report_count": 2,
+        "latest_report": "2026-11-27",
+        "days_since_report": 4,
+        "known_from_current_inventory": true,
+        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "青ブタ",
+        "seat_count": 4,
+        "numbers": [
+          107,
+          108,
+          109,
+          110
+        ],
+        "score_index": 21.7,
+        "prior_report_count": 2,
+        "latest_report": "2026-11-02",
+        "days_since_report": 29,
+        "known_from_current_inventory": true,
+        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "ワタスタ",
+        "seat_count": 4,
+        "numbers": [
+          70,
+          71,
+          72,
+          73
+        ],
+        "score_index": 21.13,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-25",
+        "days_since_report": 6,
+        "known_from_current_inventory": true,
+        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "からくり2",
+        "seat_count": 9,
+        "numbers": [
+          673,
+          674,
+          675,
+          676,
+          677,
+          1009,
+          1010,
+          1011,
+          1012
+        ],
+        "score_index": 14.73,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-21",
+        "days_since_report": 10,
+        "known_from_current_inventory": true,
+        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "とある2",
+        "seat_count": 6,
+        "numbers": [
+          617,
+          618,
+          619,
+          620,
+          621,
+          622
+        ],
+        "score_index": 14.73,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-22",
+        "days_since_report": 9,
+        "known_from_current_inventory": true,
+        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "とんスキ",
+        "seat_count": 3,
+        "numbers": [
+          104,
+          105,
+          106
+        ],
+        "score_index": 14.73,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-12",
+        "days_since_report": 19,
+        "known_from_current_inventory": true,
+        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "やじきた",
+        "seat_count": 4,
+        "numbers": [
+          111,
+          112,
+          113,
+          114
+        ],
+        "score_index": 14.73,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-09",
+        "days_since_report": 22,
+        "known_from_current_inventory": true,
+        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "アズレン",
+        "seat_count": 3,
+        "numbers": [
+          28,
+          29,
+          30
+        ],
+        "score_index": 14.73,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-28",
+        "days_since_report": 3,
+        "known_from_current_inventory": true,
+        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "パリピ",
+        "seat_count": 3,
+        "numbers": [
+          656,
+          657,
+          658
+        ],
+        "score_index": 14.73,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-24",
+        "days_since_report": 7,
+        "known_from_current_inventory": true,
+        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "ライズ",
+        "seat_count": 4,
+        "numbers": [
+          601,
+          602,
+          603,
+          604
+        ],
+        "score_index": 14.73,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-16",
+        "days_since_report": 15,
+        "known_from_current_inventory": true,
+        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "リオ2",
+        "seat_count": 4,
+        "numbers": [
+          141,
+          142,
+          143,
+          144
+        ],
+        "score_index": 14.73,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-10",
+        "days_since_report": 21,
+        "known_from_current_inventory": true,
+        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "レビュスタ",
+        "seat_count": 4,
+        "numbers": [
+          78,
+          79,
+          80,
+          81
+        ],
+        "score_index": 14.73,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-17",
+        "days_since_report": 14,
+        "known_from_current_inventory": true,
+        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "七つま",
+        "seat_count": 3,
+        "numbers": [
+          653,
+          654,
+          655
+        ],
+        "score_index": 14.73,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-19",
+        "days_since_report": 12,
+        "known_from_current_inventory": true,
+        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "吉宗",
+        "seat_count": 4,
+        "numbers": [
+          115,
+          116,
+          117,
+          118
+        ],
+        "score_index": 14.73,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-03",
+        "days_since_report": 28,
+        "known_from_current_inventory": true,
+        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+      }
+    ],
+    "column_top20": [
+      {
+        "id": "vertical:655,662,683",
+        "kind": "vertical",
+        "zone": "gold",
+        "floor": "2F",
+        "label": "金・トイレ階段側4列目",
+        "numbers": [
+          655,
+          662,
+          683
+        ],
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "physical_seat_order_verified": false,
+        "score_index": 25.76,
+        "prior_report_count": 4,
+        "latest_report": "2026-10-31",
+        "days_since_report": 31,
+        "confidence": "Previously reported number set; location orientation is unverified"
+      },
+      {
+        "id": "vertical:10,27,44",
+        "kind": "vertical",
+        "zone": "silver",
+        "floor": "1F",
+        "label": "銀・メイン通路側9列目",
+        "numbers": [
+          10,
+          27,
+          44
+        ],
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "physical_seat_order_verified": false,
+        "score_index": 17.6,
+        "prior_report_count": 2,
+        "latest_report": "2026-11-10",
+        "days_since_report": 21,
+        "confidence": "Previously reported number set; location orientation is unverified"
+      },
+      {
+        "id": "vertical:117,134,147,156,169,186,197,212,225",
+        "kind": "vertical",
+        "zone": "red",
+        "floor": "1F",
+        "label": "赤・メイン通路側9列目",
+        "numbers": [
+          117,
+          134,
+          147,
+          156,
+          169,
+          186,
+          197,
+          212,
+          225
+        ],
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "physical_seat_order_verified": false,
+        "score_index": 17.6,
+        "prior_report_count": 2,
+        "latest_report": "2026-11-16",
+        "days_since_report": 15,
+        "confidence": "Previously reported number set; location orientation is unverified"
+      },
+      {
+        "id": "vertical:118,133,148,155,170,185,198,211,226",
+        "kind": "vertical",
+        "zone": "red",
+        "floor": "1F",
+        "label": "赤・縦列②",
+        "numbers": [
+          118,
+          133,
+          148,
+          155,
+          170,
+          185,
+          198,
+          211,
+          226
+        ],
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "physical_seat_order_verified": false,
+        "score_index": 17.6,
+        "prior_report_count": 2,
+        "latest_report": "2026-11-26",
+        "days_since_report": 5,
+        "confidence": "Previously reported number set; location orientation is unverified"
+      },
+      {
+        "id": "vertical:5,32,39,63",
+        "kind": "vertical",
+        "zone": "silver",
+        "floor": "1F",
+        "label": "銀・入口側5列目",
+        "numbers": [
+          5,
+          32,
+          39,
+          63
+        ],
+        "source_url": "https://note.com/akb_sss_shisa/n/ne73b4776ebca",
+        "physical_seat_order_verified": false,
+        "score_index": 17.6,
+        "prior_report_count": 2,
+        "latest_report": "2026-11-21",
+        "days_since_report": 10,
+        "confidence": "Previously reported number set; location orientation is unverified"
+      },
+      {
+        "id": "vertical:647,670,675",
+        "kind": "vertical",
+        "zone": "gold",
+        "floor": "2F",
+        "label": "金・トイレ階段側12列目",
+        "numbers": [
+          647,
+          670,
+          675
+        ],
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "physical_seat_order_verified": false,
+        "score_index": 15.25,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-16",
+        "days_since_report": 15,
+        "confidence": "Previously reported number set; location orientation is unverified"
+      },
+      {
+        "id": "horizontal:659,660,661,662,663,664,665,666,667,668,669,670,671,672",
+        "kind": "horizontal",
+        "zone": "gold",
+        "floor": "2F",
+        "label": "金・659～672番の横列",
+        "numbers": [
+          659,
+          660,
+          661,
+          662,
+          663,
+          664,
+          665,
+          666,
+          667,
+          668,
+          669,
+          670,
+          671,
+          672
+        ],
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "physical_seat_order_verified": false,
+        "score_index": 15.16,
+        "prior_report_count": 1,
+        "latest_report": "2026-09-06",
+        "days_since_report": 86,
+        "confidence": "Previously reported number set; location orientation is unverified"
+      },
+      {
+        "id": "consecutive:758,759,760",
+        "kind": "consecutive",
+        "zone": "purple",
+        "floor": "2F",
+        "label": "紫・758～760番の3連番",
+        "numbers": [
+          758,
+          759,
+          760
+        ],
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "physical_seat_order_verified": false,
+        "score_index": 14.88,
+        "prior_report_count": 1,
+        "latest_report": "2026-09-21",
+        "days_since_report": 71,
+        "confidence": "Previously reported number set; location orientation is unverified"
+      },
+      {
+        "id": "vertical:122,129,174,181,200,207,230",
+        "kind": "vertical",
+        "zone": "red",
+        "floor": "1F",
+        "label": "赤・列番号未掲載",
+        "numbers": [
+          122,
+          129,
+          174,
+          181,
+          200,
+          207,
+          230
+        ],
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "physical_seat_order_verified": false,
+        "score_index": 13.87,
+        "prior_report_count": 1,
+        "latest_report": "2026-09-12",
+        "days_since_report": 80,
+        "confidence": "Previously reported number set; location orientation is unverified"
+      },
+      {
+        "id": "horizontal:716,717,718,719,720",
+        "kind": "horizontal",
+        "zone": "gold",
+        "floor": "2F",
+        "label": "金・716～720番の横列",
+        "numbers": [
+          716,
+          717,
+          718,
+          719,
+          720
+        ],
+        "source_url": "https://note.com/akb_sss_shisa/n/ne73b4776ebca",
+        "physical_seat_order_verified": false,
+        "score_index": 13.7,
+        "prior_report_count": 1,
+        "latest_report": "2026-10-10",
+        "days_since_report": 52,
+        "confidence": "Previously reported number set; location orientation is unverified"
+      },
+      {
+        "id": "vertical:123,128,175,180,201,206,231",
+        "kind": "vertical",
+        "zone": "red",
+        "floor": "1F",
+        "label": "赤・メイン通路側3列目",
+        "numbers": [
+          123,
+          128,
+          175,
+          180,
+          201,
+          206,
+          231
+        ],
+        "source_url": "https://note.com/akb_sss_shisa/n/ne73b4776ebca",
+        "physical_seat_order_verified": false,
+        "score_index": 13.49,
+        "prior_report_count": 1,
+        "latest_report": "2026-10-31",
+        "days_since_report": 31,
+        "confidence": "Previously reported number set; location orientation is unverified"
+      },
+      {
+        "id": "consecutive:252,253,254,255,256,257,258,259",
+        "kind": "consecutive",
+        "zone": "green",
+        "floor": "1F",
+        "label": "緑・252～259番の8連番",
+        "numbers": [
+          252,
+          253,
+          254,
+          255,
+          256,
+          257,
+          258,
+          259
+        ],
+        "source_url": "https://note.com/akb_sss_shisa/n/ne73b4776ebca",
+        "physical_seat_order_verified": false,
+        "score_index": 13.41,
+        "prior_report_count": 1,
+        "latest_report": "2026-10-31",
+        "days_since_report": 31,
+        "confidence": "Previously reported number set; location orientation is unverified"
+      },
+      {
+        "id": "horizontal:742,743,744,745,746,747,748",
+        "kind": "horizontal",
+        "zone": "purple",
+        "floor": "2F",
+        "label": "紫エリア・横列 742〜748（既存紫Aの部分列）",
+        "numbers": [
+          742,
+          743,
+          744,
+          745,
+          746,
+          747,
+          748
+        ],
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "physical_seat_order_verified": false,
+        "score_index": 13.27,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-20",
+        "days_since_report": 11,
+        "confidence": "Previously reported number set; location orientation is unverified"
+      },
+      {
+        "id": "horizontal:53,54,55,56,57,58,59,60,61,62,63,64,65",
+        "kind": "horizontal",
+        "zone": "unknown",
+        "floor": "1F",
+        "label": "1F・53～65番の横列",
+        "numbers": [
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65
+        ],
+        "source_url": "https://note.com/akb_sss_shisa/n/ne73b4776ebca",
+        "physical_seat_order_verified": false,
+        "score_index": 11.92,
+        "prior_report_count": 1,
+        "latest_report": "2026-10-10",
+        "days_since_report": 52,
+        "confidence": "Previously reported number set; location orientation is unverified"
+      },
+      {
+        "id": "consecutive:753,754,755",
+        "kind": "consecutive",
+        "zone": "purple",
+        "floor": "2F",
+        "label": "紫・753～755番の3連番",
+        "numbers": [
+          753,
+          754,
+          755
+        ],
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "physical_seat_order_verified": false,
+        "score_index": 11.04,
+        "prior_report_count": 1,
+        "latest_report": "2026-09-22",
+        "days_since_report": 70,
+        "confidence": "Previously reported number set; location orientation is unverified"
+      },
+      {
+        "id": "consecutive:8,9,10",
+        "kind": "consecutive",
+        "zone": "silver",
+        "floor": "1F",
+        "label": "銀・8～10番の3連番",
+        "numbers": [
+          8,
+          9,
+          10
+        ],
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "physical_seat_order_verified": false,
+        "score_index": 11.04,
+        "prior_report_count": 1,
+        "latest_report": "2026-09-21",
+        "days_since_report": 71,
+        "confidence": "Previously reported number set; location orientation is unverified"
+      },
+      {
+        "id": "horizontal:141,142,143,144,145,146,147,148,149,150,151",
+        "kind": "horizontal",
+        "zone": "red",
+        "floor": "1F",
+        "label": "赤・141〜151番の横列",
+        "numbers": [
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151
+        ],
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "physical_seat_order_verified": false,
+        "score_index": 11.04,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-10",
+        "days_since_report": 21,
+        "confidence": "Previously reported number set; location orientation is unverified"
+      },
+      {
+        "id": "horizontal:152,153,154,155,156,157,158,159,160,161,162",
+        "kind": "horizontal",
+        "zone": "red",
+        "floor": "1F",
+        "label": "赤・152〜162番の横列",
+        "numbers": [
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162
+        ],
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "physical_seat_order_verified": false,
+        "score_index": 11.04,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-16",
+        "days_since_report": 15,
+        "confidence": "Previously reported number set; location orientation is unverified"
+      },
+      {
+        "id": "horizontal:248,249,250,251,252,253,254",
+        "kind": "horizontal",
+        "zone": "green",
+        "floor": "1F",
+        "label": "緑・248～254番の横列",
+        "numbers": [
+          248,
+          249,
+          250,
+          251,
+          252,
+          253,
+          254
+        ],
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "physical_seat_order_verified": false,
+        "score_index": 11.04,
+        "prior_report_count": 1,
+        "latest_report": "2026-09-26",
+        "days_since_report": 66,
+        "confidence": "Previously reported number set; location orientation is unverified"
+      },
+      {
+        "id": "horizontal:636,637,638,639",
+        "kind": "horizontal",
+        "zone": "gold",
+        "floor": "2F",
+        "label": "金エリア・横列 636〜639",
+        "numbers": [
+          636,
+          637,
+          638,
+          639
+        ],
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "physical_seat_order_verified": false,
+        "score_index": 11.04,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-20",
+        "days_since_report": 11,
+        "confidence": "Previously reported number set; location orientation is unverified"
+      }
+    ],
+    "physical_run_top20": [
+      {
+        "length": 2,
+        "numbers": [
+          15,
+          16
+        ],
+        "floor": "1F",
+        "corridor": "銀1",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 14.78,
+        "machines": [
+          "攻殻"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 3,
+        "numbers": [
+          15,
+          16,
+          17
+        ],
+        "floor": "1F",
+        "corridor": "銀1",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 12.21,
+        "machines": [
+          "攻殻"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 3,
+        "numbers": [
+          14,
+          15,
+          16
+        ],
+        "floor": "1F",
+        "corridor": "銀1",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 11.6,
+        "machines": [
+          "攻殻",
+          "新鬼3"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 2,
+        "numbers": [
+          16,
+          17
+        ],
+        "floor": "1F",
+        "corridor": "銀1",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 10.92,
+        "machines": [
+          "攻殻"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 2,
+        "numbers": [
+          29,
+          30
+        ],
+        "floor": "1F",
+        "corridor": "銀2",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 10.45,
+        "machines": [
+          "アズレン"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 2,
+        "numbers": [
+          53,
+          54
+        ],
+        "floor": "1F",
+        "corridor": "銀4",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 10.26,
+        "machines": [
+          "北斗の拳"
+        ],
+        "strict_top20_overlap_count": 1,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 2,
+        "numbers": [
+          14,
+          15
+        ],
+        "floor": "1F",
+        "corridor": "銀1",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 10.01,
+        "machines": [
+          "攻殻",
+          "新鬼3"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 5,
+        "numbers": [
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "floor": "1F",
+        "corridor": "銀1",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 9.52,
+        "machines": [
+          "攻殻",
+          "新鬼3"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 5,
+        "numbers": [
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "floor": "1F",
+        "corridor": "銀1",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 9.27,
+        "machines": [
+          "攻殻",
+          "新鬼3"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 5,
+        "numbers": [
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "floor": "1F",
+        "corridor": "銀1",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 9.21,
+        "machines": [
+          "攻殻",
+          "新鬼3"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 3,
+        "numbers": [
+          16,
+          17,
+          18
+        ],
+        "floor": "1F",
+        "corridor": "銀1",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 8.68,
+        "machines": [
+          "攻殻"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 3,
+        "numbers": [
+          28,
+          29,
+          30
+        ],
+        "floor": "1F",
+        "corridor": "銀2",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 8.45,
+        "machines": [
+          "アズレン"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 3,
+        "numbers": [
+          13,
+          14,
+          15
+        ],
+        "floor": "1F",
+        "corridor": "銀1",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 8.18,
+        "machines": [
+          "攻殻",
+          "新鬼3"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 2,
+        "numbers": [
+          56,
+          57
+        ],
+        "floor": "1F",
+        "corridor": "銀4",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 7.81,
+        "machines": [
+          "北斗の拳"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 5,
+        "numbers": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "floor": "1F",
+        "corridor": "銀1",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 7.67,
+        "machines": [
+          "攻殻",
+          "新鬼3"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 5,
+        "numbers": [
+          53,
+          54,
+          55,
+          56,
+          57
+        ],
+        "floor": "1F",
+        "corridor": "銀4",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 7.58,
+        "machines": [
+          "北斗の拳"
+        ],
+        "strict_top20_overlap_count": 1,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 3,
+        "numbers": [
+          53,
+          54,
+          55
+        ],
+        "floor": "1F",
+        "corridor": "銀4",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 7.42,
+        "machines": [
+          "北斗の拳"
+        ],
+        "strict_top20_overlap_count": 1,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 3,
+        "numbers": [
+          57,
+          58,
+          59
+        ],
+        "floor": "1F",
+        "corridor": "銀4",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 7.05,
+        "machines": [
+          "北斗の拳",
+          "獣王"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 2,
+        "numbers": [
+          11,
+          12
+        ],
+        "floor": "1F",
+        "corridor": "銀1",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 6.91,
+        "machines": [
+          "新鬼3"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 2,
+        "numbers": [
+          59,
+          60
+        ],
+        "floor": "1F",
+        "corridor": "銀4",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 6.73,
+        "machines": [
+          "獣王"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      }
+    ],
+    "integrated_seat_top20": [
+      {
+        "number": 122,
+        "machine": "ソードアート・オンラインⅡ",
+        "relative_score": 59.4,
+        "strict_A_probability": 0.27449,
+        "machine_index": 12.0,
+        "column_index": 13.87,
+        "run_index": null,
+        "prior_day_diff": -2037,
+        "prior_day_games": 8613,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 121,
+        "machine": "ソードアート・オンラインⅡ",
+        "relative_score": 58.24,
+        "strict_A_probability": 0.27705,
+        "machine_index": 12.0,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": 9205,
+        "prior_day_games": 9637,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 124,
+        "machine": "ソードアート・オンラインⅡ",
+        "relative_score": 58.24,
+        "strict_A_probability": 0.27705,
+        "machine_index": 12.0,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": 7254,
+        "prior_day_games": 9002,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 125,
+        "machine": "ソードアート・オンラインⅡ",
+        "relative_score": 53.52,
+        "strict_A_probability": 0.25326,
+        "machine_index": 12.0,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": 15945,
+        "prior_day_games": 9143,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 120,
+        "machine": "ソードアート・オンラインⅡ",
+        "relative_score": 52.95,
+        "strict_A_probability": 0.25038,
+        "machine_index": 12.0,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": 4366,
+        "prior_day_games": 10673,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 123,
+        "machine": "ソードアート・オンラインⅡ",
+        "relative_score": 51.97,
+        "strict_A_probability": 0.23733,
+        "machine_index": 12.0,
+        "column_index": 13.49,
+        "run_index": null,
+        "prior_day_diff": -2877,
+        "prior_day_games": 9779,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 717,
+        "machine": "革命機ヴァルヴレイヴ",
+        "relative_score": 40.31,
+        "strict_A_probability": 0.18395,
+        "machine_index": 7.97,
+        "column_index": 13.7,
+        "run_index": null,
+        "prior_day_diff": -6543,
+        "prior_day_games": 7818,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 119,
+        "machine": "ソードアート・オンラインⅡ",
+        "relative_score": 40.08,
+        "strict_A_probability": 0.18556,
+        "machine_index": 12.0,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": -5197,
+        "prior_day_games": 9647,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 670,
+        "machine": "リコリス・リコイル",
+        "relative_score": 38.62,
+        "strict_A_probability": 0.175,
+        "machine_index": 7.58,
+        "column_index": 15.25,
+        "run_index": null,
+        "prior_day_diff": 3303,
+        "prior_day_games": 9625,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 672,
+        "machine": "リコリス・リコイル",
+        "relative_score": 38.31,
+        "strict_A_probability": 0.17351,
+        "machine_index": 7.58,
+        "column_index": 15.16,
+        "run_index": null,
+        "prior_day_diff": -1482,
+        "prior_day_games": 6720,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 666,
+        "machine": "リコリス・リコイル",
+        "relative_score": 36.48,
+        "strict_A_probability": 0.16431,
+        "machine_index": 7.58,
+        "column_index": 15.16,
+        "run_index": null,
+        "prior_day_diff": -1963,
+        "prior_day_games": 7643,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 53,
+        "machine": "北斗の拳",
+        "relative_score": 35.18,
+        "strict_A_probability": 0.1576,
+        "machine_index": 6.83,
+        "column_index": 11.92,
+        "run_index": 10.26,
+        "prior_day_diff": -2717,
+        "prior_day_games": 4942,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 70,
+        "machine": "ワールドダイスター",
+        "relative_score": 35.06,
+        "strict_A_probability": 0.14785,
+        "machine_index": 21.13,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": -926,
+        "prior_day_games": 8134,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 66,
+        "machine": "Vivy ‐Fluorite Eye's Song‐",
+        "relative_score": 34.57,
+        "strict_A_probability": 0.16448,
+        "machine_index": 7.12,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": 4906,
+        "prior_day_games": 7880,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 669,
+        "machine": "リコリス・リコイル",
+        "relative_score": 32.43,
+        "strict_A_probability": 0.1439,
+        "machine_index": 7.58,
+        "column_index": 15.16,
+        "run_index": null,
+        "prior_day_diff": -798,
+        "prior_day_games": 4612,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 663,
+        "machine": "リコリス・リコイル",
+        "relative_score": 32.13,
+        "strict_A_probability": 0.14239,
+        "machine_index": 7.58,
+        "column_index": 15.16,
+        "run_index": null,
+        "prior_day_diff": 744,
+        "prior_day_games": 7494,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 1008,
+        "machine": "革命機ヴァルヴレイヴ",
+        "relative_score": 30.18,
+        "strict_A_probability": 0.14119,
+        "machine_index": 7.97,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": -4252,
+        "prior_day_games": 5991,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 662,
+        "machine": "化物語",
+        "relative_score": 23.39,
+        "strict_A_probability": null,
+        "machine_index": 30.37,
+        "column_index": 25.76,
+        "run_index": null,
+        "prior_day_diff": 2663,
+        "prior_day_games": 4076,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 659,
+        "machine": "化物語",
+        "relative_score": 22.12,
+        "strict_A_probability": null,
+        "machine_index": 30.37,
+        "column_index": 15.16,
+        "run_index": null,
+        "prior_day_diff": -365,
+        "prior_day_games": 2112,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 660,
+        "machine": "化物語",
+        "relative_score": 22.12,
+        "strict_A_probability": null,
+        "machine_index": 30.37,
+        "column_index": 15.16,
+        "run_index": null,
+        "prior_day_diff": -1687,
+        "prior_day_games": 1865,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      }
+    ],
+    "counts": {
+      "known_reported_machine_labels": 27,
+      "current_multi_seat_AT_machines": 54,
+      "known_column_groups": 38,
+      "verified_run_windows": 167,
+      "integrated_seats": 332
+    },
+    "method": "Fixed causal mixture of source rotation, historical columns, verified adjacency and preexisting strict A top20. Scores are relative indices and have NO calibrated probability interpretation."
+  },
+  "limitations": [
+    "All source labels are post-event and not independently verified settings.",
+    "November full-rainbow source history is only 28 days; many new target machines have no prior labeled example.",
+    "Column reports cover only 13 dates; absence of report is unknown, not a negative example.",
+    "Physical adjacency is only verified for 1F silver rows observed November 4; column numbers elsewhere are not assumed adjacent.",
+    "The strict-A model published only Top20; missing strict-A probability is neutral and ranking cannot be treated as a full calibrated ensemble.",
+    "Machine and column model selection used very few validation dates. Holdout is exploratory, and independent December testing is required."
+  ],
+  "provenance": [
+    "public/reference/suika_rainbow_2026_11.json",
+    "data/placement_evidence.json",
+    "data/floor_inventory.json",
+    "data/areas.json",
+    "public/strict_model_results.json"
+  ]
+}
