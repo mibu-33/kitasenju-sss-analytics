@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "as_of": "2026-11-26",
+  "as_of": "2026-11-30",
   "store": "ピーアーク北千住SSS",
   "attribution": "スイカのスロット屋🍉 @suicaa_melonn31",
   "source_title": "スイカ本人の11月1〜24日全🌈機種まとめおよび11月25日の台番号付き結果投稿",
@@ -286,6 +286,40 @@
       "source": "スイカ本人の11/25トリエス日別結果投稿",
       "source_url": "https://www.sotwe.com/suicaa_melonn31",
       "source_note": "『全🌈機種 70–73 ダイスター』の明示。個別台番号は別カテゴリで記録する。"
+    },
+    {
+      "date": "2026-11-26",
+      "kind": "all-rainbow-machine-report",
+      "machine_labels": [
+        "喰霊零",
+        "かぐや"
+      ],
+      "explicit_seat_numbers": [],
+      "source": "スイカ本人の11月全🌈結果一覧（11/30投稿で確認）",
+      "source_url": "https://www.sotwe.com/suicaa_melonn31",
+      "source_note": "報告された機種名のみ。台番号・設定6の確証はない。"
+    },
+    {
+      "date": "2026-11-27",
+      "kind": "all-rainbow-machine-report",
+      "machine_labels": [
+        "喰霊零"
+      ],
+      "explicit_seat_numbers": [],
+      "source": "スイカ本人の11月全🌈結果一覧（11/30投稿で確認）",
+      "source_url": "https://www.sotwe.com/suicaa_melonn31",
+      "source_note": "報告された機種名のみ。台番号・設定6の確証はない。"
+    },
+    {
+      "date": "2026-11-28",
+      "kind": "all-rainbow-machine-report",
+      "machine_labels": [
+        "アズレン"
+      ],
+      "explicit_seat_numbers": [],
+      "source": "スイカ本人の11月全🌈結果一覧（11/30投稿で確認）",
+      "source_url": "https://www.sotwe.com/suicaa_melonn31",
+      "source_note": "報告された機種名のみ。台番号・設定6の確証はない。"
     }
   ],
   "individually_reported": [
@@ -510,8 +544,8 @@
   ],
   "coverage": {
     "all_rainbow_machine_reports": {
-      "through": "2026-11-25",
-      "source": "本人の集計および11/25結果"
+      "through": "2026-11-28",
+      "source": "本人11月結果一覧（11/30掲載まで）"
     },
     "individually_numbered_reports": {
       "fully_transcribed_dates": [
