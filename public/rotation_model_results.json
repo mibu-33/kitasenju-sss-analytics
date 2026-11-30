@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at_jst": "2026-11-30T17:18:53+09:00",
+  "generated_at_jst": "2026-11-30T17:22:24+09:00",
   "target_date": "2026-12-01",
   "data_latest": "2026-11-29",
   "labels": {
@@ -2672,20 +2672,127 @@
   "forecast": {
     "machine_top20": [
       {
-        "machine_label": "化物語",
+        "machine_label": "東リベ",
+        "seat_count": 3,
+        "numbers": [
+          98,
+          99,
+          100
+        ],
+        "score_index": 80.59,
+        "machine_cluster_proxy_probability": 0.16234,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-04",
+        "days_since_report": 27,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "ワタスタ",
         "seat_count": 4,
         "numbers": [
-          659,
-          660,
-          661,
-          662
+          70,
+          71,
+          72,
+          73
         ],
-        "score_index": 30.37,
-        "prior_report_count": 4,
-        "latest_report": "2026-11-20",
-        "days_since_report": 11,
+        "score_index": 79.76,
+        "machine_cluster_proxy_probability": 0.13953,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-25",
+        "days_since_report": 6,
         "known_from_current_inventory": true,
-        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "喰霊零",
+        "seat_count": 3,
+        "numbers": [
+          149,
+          150,
+          151
+        ],
+        "score_index": 75.65,
+        "machine_cluster_proxy_probability": 0.10435,
+        "prior_report_count": 2,
+        "latest_report": "2026-11-27",
+        "days_since_report": 4,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "ソードアート・オンラインⅡ",
+        "seat_count": 7,
+        "numbers": [
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125
+        ],
+        "score_index": 75.0,
+        "machine_cluster_proxy_probability": 0.25974,
+        "prior_report_count": 0,
+        "latest_report": null,
+        "days_since_report": null,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "獣王",
+        "seat_count": 7,
+        "numbers": [
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65
+        ],
+        "score_index": 73.59,
+        "machine_cluster_proxy_probability": 0.10606,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-23",
+        "days_since_report": 8,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "Vivy ‐Fluorite Eye's Song‐",
+        "seat_count": 4,
+        "numbers": [
+          66,
+          67,
+          68,
+          69
+        ],
+        "score_index": 69.47,
+        "machine_cluster_proxy_probability": 0.21053,
+        "prior_report_count": 0,
+        "latest_report": null,
+        "days_since_report": null,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "レビュスタ",
+        "seat_count": 4,
+        "numbers": [
+          78,
+          79,
+          80,
+          81
+        ],
+        "score_index": 66.59,
+        "machine_cluster_proxy_probability": 0.0974,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-17",
+        "days_since_report": 14,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
       },
       {
         "machine_label": "防振り",
@@ -2695,12 +2802,13 @@
           102,
           103
         ],
-        "score_index": 26.63,
+        "score_index": 66.07,
+        "machine_cluster_proxy_probability": 0.05844,
         "prior_report_count": 3,
         "latest_report": "2026-11-21",
         "days_since_report": 10,
         "known_from_current_inventory": true,
-        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
       },
       {
         "machine_label": "かぐや",
@@ -2710,12 +2818,122 @@
           693,
           694
         ],
-        "score_index": 21.7,
+        "score_index": 51.15,
+        "machine_cluster_proxy_probability": 0.03896,
         "prior_report_count": 2,
         "latest_report": "2026-11-26",
         "days_since_report": 5,
         "known_from_current_inventory": true,
-        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "ゾンサガ",
+        "seat_count": 4,
+        "numbers": [
+          74,
+          75,
+          76,
+          77
+        ],
+        "score_index": 51.15,
+        "machine_cluster_proxy_probability": 0.03896,
+        "prior_report_count": 2,
+        "latest_report": "2026-11-15",
+        "days_since_report": 16,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "リオ2",
+        "seat_count": 4,
+        "numbers": [
+          141,
+          142,
+          143,
+          144
+        ],
+        "score_index": 49.09,
+        "machine_cluster_proxy_probability": 0.05195,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-10",
+        "days_since_report": 21,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "リコリス・リコイル",
+        "seat_count": 10,
+        "numbers": [
+          663,
+          664,
+          665,
+          666,
+          667,
+          668,
+          669,
+          670,
+          671,
+          672
+        ],
+        "score_index": 48.66,
+        "machine_cluster_proxy_probability": 0.08511,
+        "prior_report_count": 0,
+        "latest_report": null,
+        "days_since_report": null,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "青ブタ",
+        "seat_count": 4,
+        "numbers": [
+          107,
+          108,
+          109,
+          110
+        ],
+        "score_index": 40.65,
+        "machine_cluster_proxy_probability": 0.03191,
+        "prior_report_count": 2,
+        "latest_report": "2026-11-02",
+        "days_since_report": 29,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "ゴジラ対エヴァンゲリオン",
+        "seat_count": 4,
+        "numbers": [
+          683,
+          684,
+          685,
+          686
+        ],
+        "score_index": 38.5,
+        "machine_cluster_proxy_probability": 0.05263,
+        "prior_report_count": 0,
+        "latest_report": null,
+        "days_since_report": null,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "ソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
+        "seat_count": 5,
+        "numbers": [
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "score_index": 38.5,
+        "machine_cluster_proxy_probability": 0.05263,
+        "prior_report_count": 0,
+        "latest_report": null,
+        "days_since_report": null,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
       },
       {
         "machine_label": "かのかり",
@@ -2726,12 +2944,51 @@
           689,
           690
         ],
-        "score_index": 21.7,
+        "score_index": 30.15,
+        "machine_cluster_proxy_probability": 0.02128,
         "prior_report_count": 2,
         "latest_report": "2026-11-23",
         "days_since_report": 8,
         "known_from_current_inventory": true,
-        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "炎炎ノ消防隊2",
+        "seat_count": 8,
+        "numbers": [
+          636,
+          637,
+          638,
+          639,
+          640,
+          641,
+          642,
+          643
+        ],
+        "score_index": 28.0,
+        "machine_cluster_proxy_probability": 0.03896,
+        "prior_report_count": 0,
+        "latest_report": null,
+        "days_since_report": null,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "化物語",
+        "seat_count": 4,
+        "numbers": [
+          659,
+          660,
+          661,
+          662
+        ],
+        "score_index": 25.0,
+        "machine_cluster_proxy_probability": null,
+        "prior_report_count": 4,
+        "latest_report": "2026-11-20",
+        "days_since_report": 11,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
       },
       {
         "machine_label": "からくり",
@@ -2743,75 +3000,13 @@
           681,
           682
         ],
-        "score_index": 21.7,
+        "score_index": 23.15,
+        "machine_cluster_proxy_probability": null,
         "prior_report_count": 2,
         "latest_report": "2026-11-21",
         "days_since_report": 10,
         "known_from_current_inventory": true,
-        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
-      },
-      {
-        "machine_label": "ゾンサガ",
-        "seat_count": 4,
-        "numbers": [
-          74,
-          75,
-          76,
-          77
-        ],
-        "score_index": 21.7,
-        "prior_report_count": 2,
-        "latest_report": "2026-11-15",
-        "days_since_report": 16,
-        "known_from_current_inventory": true,
-        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
-      },
-      {
-        "machine_label": "喰霊零",
-        "seat_count": 3,
-        "numbers": [
-          149,
-          150,
-          151
-        ],
-        "score_index": 21.7,
-        "prior_report_count": 2,
-        "latest_report": "2026-11-27",
-        "days_since_report": 4,
-        "known_from_current_inventory": true,
-        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
-      },
-      {
-        "machine_label": "青ブタ",
-        "seat_count": 4,
-        "numbers": [
-          107,
-          108,
-          109,
-          110
-        ],
-        "score_index": 21.7,
-        "prior_report_count": 2,
-        "latest_report": "2026-11-02",
-        "days_since_report": 29,
-        "known_from_current_inventory": true,
-        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
-      },
-      {
-        "machine_label": "ワタスタ",
-        "seat_count": 4,
-        "numbers": [
-          70,
-          71,
-          72,
-          73
-        ],
-        "score_index": 21.13,
-        "prior_report_count": 1,
-        "latest_report": "2026-11-25",
-        "days_since_report": 6,
-        "known_from_current_inventory": true,
-        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
       },
       {
         "machine_label": "からくり2",
@@ -2827,170 +3022,13 @@
           1011,
           1012
         ],
-        "score_index": 14.73,
+        "score_index": 17.59,
+        "machine_cluster_proxy_probability": null,
         "prior_report_count": 1,
         "latest_report": "2026-11-21",
         "days_since_report": 10,
         "known_from_current_inventory": true,
-        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
-      },
-      {
-        "machine_label": "とある2",
-        "seat_count": 6,
-        "numbers": [
-          617,
-          618,
-          619,
-          620,
-          621,
-          622
-        ],
-        "score_index": 14.73,
-        "prior_report_count": 1,
-        "latest_report": "2026-11-22",
-        "days_since_report": 9,
-        "known_from_current_inventory": true,
-        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
-      },
-      {
-        "machine_label": "とんスキ",
-        "seat_count": 3,
-        "numbers": [
-          104,
-          105,
-          106
-        ],
-        "score_index": 14.73,
-        "prior_report_count": 1,
-        "latest_report": "2026-11-12",
-        "days_since_report": 19,
-        "known_from_current_inventory": true,
-        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
-      },
-      {
-        "machine_label": "やじきた",
-        "seat_count": 4,
-        "numbers": [
-          111,
-          112,
-          113,
-          114
-        ],
-        "score_index": 14.73,
-        "prior_report_count": 1,
-        "latest_report": "2026-11-09",
-        "days_since_report": 22,
-        "known_from_current_inventory": true,
-        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
-      },
-      {
-        "machine_label": "アズレン",
-        "seat_count": 3,
-        "numbers": [
-          28,
-          29,
-          30
-        ],
-        "score_index": 14.73,
-        "prior_report_count": 1,
-        "latest_report": "2026-11-28",
-        "days_since_report": 3,
-        "known_from_current_inventory": true,
-        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
-      },
-      {
-        "machine_label": "パリピ",
-        "seat_count": 3,
-        "numbers": [
-          656,
-          657,
-          658
-        ],
-        "score_index": 14.73,
-        "prior_report_count": 1,
-        "latest_report": "2026-11-24",
-        "days_since_report": 7,
-        "known_from_current_inventory": true,
-        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
-      },
-      {
-        "machine_label": "ライズ",
-        "seat_count": 4,
-        "numbers": [
-          601,
-          602,
-          603,
-          604
-        ],
-        "score_index": 14.73,
-        "prior_report_count": 1,
-        "latest_report": "2026-11-16",
-        "days_since_report": 15,
-        "known_from_current_inventory": true,
-        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
-      },
-      {
-        "machine_label": "リオ2",
-        "seat_count": 4,
-        "numbers": [
-          141,
-          142,
-          143,
-          144
-        ],
-        "score_index": 14.73,
-        "prior_report_count": 1,
-        "latest_report": "2026-11-10",
-        "days_since_report": 21,
-        "known_from_current_inventory": true,
-        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
-      },
-      {
-        "machine_label": "レビュスタ",
-        "seat_count": 4,
-        "numbers": [
-          78,
-          79,
-          80,
-          81
-        ],
-        "score_index": 14.73,
-        "prior_report_count": 1,
-        "latest_report": "2026-11-17",
-        "days_since_report": 14,
-        "known_from_current_inventory": true,
-        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
-      },
-      {
-        "machine_label": "七つま",
-        "seat_count": 3,
-        "numbers": [
-          653,
-          654,
-          655
-        ],
-        "score_index": 14.73,
-        "prior_report_count": 1,
-        "latest_report": "2026-11-19",
-        "days_since_report": 12,
-        "known_from_current_inventory": true,
-        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
-      },
-      {
-        "machine_label": "吉宗",
-        "seat_count": 4,
-        "numbers": [
-          115,
-          116,
-          117,
-          118
-        ],
-        "score_index": 14.73,
-        "prior_report_count": 1,
-        "latest_report": "2026-11-03",
-        "days_since_report": 28,
-        "known_from_current_inventory": true,
-        "source": "published all-rainbow history + latest floor inventory; relative index, NOT a probability"
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
       }
     ],
     "column_top20": [
@@ -3453,185 +3491,16 @@
       {
         "length": 2,
         "numbers": [
-          15,
-          16
-        ],
-        "floor": "1F",
-        "corridor": "銀1",
-        "geometry_verified_from": "2026-11-04",
-        "physical_order_source": "user on-site 2026-11-04",
-        "score_index": 14.78,
-        "machines": [
-          "攻殻"
-        ],
-        "strict_top20_overlap_count": 0,
-        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
-      },
-      {
-        "length": 3,
-        "numbers": [
-          15,
-          16,
-          17
-        ],
-        "floor": "1F",
-        "corridor": "銀1",
-        "geometry_verified_from": "2026-11-04",
-        "physical_order_source": "user on-site 2026-11-04",
-        "score_index": 12.21,
-        "machines": [
-          "攻殻"
-        ],
-        "strict_top20_overlap_count": 0,
-        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
-      },
-      {
-        "length": 3,
-        "numbers": [
-          14,
-          15,
-          16
-        ],
-        "floor": "1F",
-        "corridor": "銀1",
-        "geometry_verified_from": "2026-11-04",
-        "physical_order_source": "user on-site 2026-11-04",
-        "score_index": 11.6,
-        "machines": [
-          "攻殻",
-          "新鬼3"
-        ],
-        "strict_top20_overlap_count": 0,
-        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
-      },
-      {
-        "length": 2,
-        "numbers": [
-          16,
-          17
-        ],
-        "floor": "1F",
-        "corridor": "銀1",
-        "geometry_verified_from": "2026-11-04",
-        "physical_order_source": "user on-site 2026-11-04",
-        "score_index": 10.92,
-        "machines": [
-          "攻殻"
-        ],
-        "strict_top20_overlap_count": 0,
-        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
-      },
-      {
-        "length": 2,
-        "numbers": [
-          29,
-          30
-        ],
-        "floor": "1F",
-        "corridor": "銀2",
-        "geometry_verified_from": "2026-11-04",
-        "physical_order_source": "user on-site 2026-11-04",
-        "score_index": 10.45,
-        "machines": [
-          "アズレン"
-        ],
-        "strict_top20_overlap_count": 0,
-        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
-      },
-      {
-        "length": 2,
-        "numbers": [
-          53,
-          54
+          59,
+          60
         ],
         "floor": "1F",
         "corridor": "銀4",
         "geometry_verified_from": "2026-11-04",
         "physical_order_source": "user on-site 2026-11-04",
-        "score_index": 10.26,
+        "score_index": 33.8,
         "machines": [
-          "北斗の拳"
-        ],
-        "strict_top20_overlap_count": 1,
-        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
-      },
-      {
-        "length": 2,
-        "numbers": [
-          14,
-          15
-        ],
-        "floor": "1F",
-        "corridor": "銀1",
-        "geometry_verified_from": "2026-11-04",
-        "physical_order_source": "user on-site 2026-11-04",
-        "score_index": 10.01,
-        "machines": [
-          "攻殻",
-          "新鬼3"
-        ],
-        "strict_top20_overlap_count": 0,
-        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
-      },
-      {
-        "length": 5,
-        "numbers": [
-          12,
-          13,
-          14,
-          15,
-          16
-        ],
-        "floor": "1F",
-        "corridor": "銀1",
-        "geometry_verified_from": "2026-11-04",
-        "physical_order_source": "user on-site 2026-11-04",
-        "score_index": 9.52,
-        "machines": [
-          "攻殻",
-          "新鬼3"
-        ],
-        "strict_top20_overlap_count": 0,
-        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
-      },
-      {
-        "length": 5,
-        "numbers": [
-          13,
-          14,
-          15,
-          16,
-          17
-        ],
-        "floor": "1F",
-        "corridor": "銀1",
-        "geometry_verified_from": "2026-11-04",
-        "physical_order_source": "user on-site 2026-11-04",
-        "score_index": 9.27,
-        "machines": [
-          "攻殻",
-          "新鬼3"
-        ],
-        "strict_top20_overlap_count": 0,
-        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
-      },
-      {
-        "length": 5,
-        "numbers": [
-          14,
-          15,
-          16,
-          17,
-          18
-        ],
-        "floor": "1F",
-        "corridor": "銀1",
-        "geometry_verified_from": "2026-11-04",
-        "physical_order_source": "user on-site 2026-11-04",
-        "score_index": 9.21,
-        "machines": [
-          "攻殻",
-          "新鬼3"
+          "獣王"
         ],
         "strict_top20_overlap_count": 0,
         "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
@@ -3639,17 +3508,37 @@
       {
         "length": 3,
         "numbers": [
-          16,
-          17,
-          18
+          59,
+          60,
+          61
         ],
         "floor": "1F",
-        "corridor": "銀1",
+        "corridor": "銀4",
         "geometry_verified_from": "2026-11-04",
         "physical_order_source": "user on-site 2026-11-04",
-        "score_index": 8.68,
+        "score_index": 32.36,
         "machines": [
-          "攻殻"
+          "獣王"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 5,
+        "numbers": [
+          59,
+          60,
+          61,
+          62,
+          63
+        ],
+        "floor": "1F",
+        "corridor": "銀4",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 31.62,
+        "machines": [
+          "獣王"
         ],
         "strict_top20_overlap_count": 0,
         "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
@@ -3657,36 +3546,17 @@
       {
         "length": 3,
         "numbers": [
-          28,
-          29,
-          30
+          63,
+          64,
+          65
         ],
         "floor": "1F",
-        "corridor": "銀2",
+        "corridor": "銀4",
         "geometry_verified_from": "2026-11-04",
         "physical_order_source": "user on-site 2026-11-04",
-        "score_index": 8.45,
+        "score_index": 31.0,
         "machines": [
-          "アズレン"
-        ],
-        "strict_top20_overlap_count": 0,
-        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
-      },
-      {
-        "length": 3,
-        "numbers": [
-          13,
-          14,
-          15
-        ],
-        "floor": "1F",
-        "corridor": "銀1",
-        "geometry_verified_from": "2026-11-04",
-        "physical_order_source": "user on-site 2026-11-04",
-        "score_index": 8.18,
-        "machines": [
-          "攻殻",
-          "新鬼3"
+          "獣王"
         ],
         "strict_top20_overlap_count": 0,
         "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
@@ -3694,16 +3564,50 @@
       {
         "length": 2,
         "numbers": [
-          56,
-          57
+          64,
+          65
         ],
         "floor": "1F",
         "corridor": "銀4",
         "geometry_verified_from": "2026-11-04",
         "physical_order_source": "user on-site 2026-11-04",
-        "score_index": 7.81,
+        "score_index": 30.6,
         "machines": [
-          "北斗の拳"
+          "獣王"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 2,
+        "numbers": [
+          62,
+          63
+        ],
+        "floor": "1F",
+        "corridor": "銀4",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 30.51,
+        "machines": [
+          "獣王"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 2,
+        "numbers": [
+          60,
+          61
+        ],
+        "floor": "1F",
+        "corridor": "銀4",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 30.48,
+        "machines": [
+          "獣王"
         ],
         "strict_top20_overlap_count": 0,
         "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
@@ -3711,20 +3615,55 @@
       {
         "length": 5,
         "numbers": [
-          11,
-          12,
-          13,
-          14,
-          15
+          61,
+          62,
+          63,
+          64,
+          65
         ],
         "floor": "1F",
-        "corridor": "銀1",
+        "corridor": "銀4",
         "geometry_verified_from": "2026-11-04",
         "physical_order_source": "user on-site 2026-11-04",
-        "score_index": 7.67,
+        "score_index": 30.34,
         "machines": [
-          "攻殻",
-          "新鬼3"
+          "獣王"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 3,
+        "numbers": [
+          61,
+          62,
+          63
+        ],
+        "floor": "1F",
+        "corridor": "銀4",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 30.16,
+        "machines": [
+          "獣王"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 3,
+        "numbers": [
+          60,
+          61,
+          62
+        ],
+        "floor": "1F",
+        "corridor": "銀4",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 30.06,
+        "machines": [
+          "獣王"
         ],
         "strict_top20_overlap_count": 0,
         "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
@@ -3732,53 +3671,129 @@
       {
         "length": 5,
         "numbers": [
-          53,
-          54,
-          55,
-          56,
-          57
+          60,
+          61,
+          62,
+          63,
+          64
         ],
         "floor": "1F",
         "corridor": "銀4",
         "geometry_verified_from": "2026-11-04",
         "physical_order_source": "user on-site 2026-11-04",
-        "score_index": 7.58,
+        "score_index": 30.05,
         "machines": [
-          "北斗の拳"
+          "獣王"
         ],
-        "strict_top20_overlap_count": 1,
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 2,
+        "numbers": [
+          63,
+          64
+        ],
+        "floor": "1F",
+        "corridor": "銀4",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 30.04,
+        "machines": [
+          "獣王"
+        ],
+        "strict_top20_overlap_count": 0,
         "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
       },
       {
         "length": 3,
         "numbers": [
-          53,
-          54,
-          55
+          62,
+          63,
+          64
         ],
         "floor": "1F",
         "corridor": "銀4",
         "geometry_verified_from": "2026-11-04",
         "physical_order_source": "user on-site 2026-11-04",
-        "score_index": 7.42,
+        "score_index": 29.77,
         "machines": [
-          "北斗の拳"
+          "獣王"
         ],
-        "strict_top20_overlap_count": 1,
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 2,
+        "numbers": [
+          61,
+          62
+        ],
+        "floor": "1F",
+        "corridor": "銀4",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 29.34,
+        "machines": [
+          "獣王"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 5,
+        "numbers": [
+          58,
+          59,
+          60,
+          61,
+          62
+        ],
+        "floor": "1F",
+        "corridor": "銀4",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 25.97,
+        "machines": [
+          "北斗の拳",
+          "獣王"
+        ],
+        "strict_top20_overlap_count": 0,
         "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
       },
       {
         "length": 3,
+        "numbers": [
+          58,
+          59,
+          60
+        ],
+        "floor": "1F",
+        "corridor": "銀4",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 23.71,
+        "machines": [
+          "北斗の拳",
+          "獣王"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 5,
         "numbers": [
           57,
           58,
-          59
+          59,
+          60,
+          61
         ],
         "floor": "1F",
         "corridor": "銀4",
         "geometry_verified_from": "2026-11-04",
         "physical_order_source": "user on-site 2026-11-04",
-        "score_index": 7.05,
+        "score_index": 21.75,
         "machines": [
           "北斗の拳",
           "獣王"
@@ -3789,16 +3804,17 @@
       {
         "length": 2,
         "numbers": [
-          11,
-          12
+          58,
+          59
         ],
         "floor": "1F",
-        "corridor": "銀1",
+        "corridor": "銀4",
         "geometry_verified_from": "2026-11-04",
         "physical_order_source": "user on-site 2026-11-04",
-        "score_index": 6.91,
+        "score_index": 19.83,
         "machines": [
-          "新鬼3"
+          "北斗の拳",
+          "獣王"
         ],
         "strict_top20_overlap_count": 0,
         "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
@@ -3806,28 +3822,47 @@
       {
         "length": 2,
         "numbers": [
-          59,
-          60
+          33,
+          34
         ],
         "floor": "1F",
-        "corridor": "銀4",
+        "corridor": "銀2",
         "geometry_verified_from": "2026-11-04",
         "physical_order_source": "user on-site 2026-11-04",
-        "score_index": 6.73,
+        "score_index": 19.41,
         "machines": [
-          "獣王"
+          "ソードアート・オンライン オルタナティブ ガンゲイル・オンライン"
+        ],
+        "strict_top20_overlap_count": 0,
+        "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
+      },
+      {
+        "length": 3,
+        "numbers": [
+          33,
+          34,
+          35
+        ],
+        "floor": "1F",
+        "corridor": "銀2",
+        "geometry_verified_from": "2026-11-04",
+        "physical_order_source": "user on-site 2026-11-04",
+        "score_index": 18.88,
+        "machines": [
+          "ソードアート・オンライン オルタナティブ ガンゲイル・オンライン"
         ],
         "strict_top20_overlap_count": 0,
         "basis": "physical order verified; index not calibrated; publisher run labels available on two days only"
       }
     ],
+    "machine_cluster_proxy_available": true,
     "integrated_seat_top20": [
       {
         "number": 122,
         "machine": "ソードアート・オンラインⅡ",
-        "relative_score": 59.4,
+        "relative_score": 76.41,
         "strict_A_probability": 0.27449,
-        "machine_index": 12.0,
+        "machine_index": 75.0,
         "column_index": 13.87,
         "run_index": null,
         "prior_day_diff": -2037,
@@ -3837,9 +3872,9 @@
       {
         "number": 121,
         "machine": "ソードアート・オンラインⅡ",
-        "relative_score": 58.24,
+        "relative_score": 75.25,
         "strict_A_probability": 0.27705,
-        "machine_index": 12.0,
+        "machine_index": 75.0,
         "column_index": null,
         "run_index": null,
         "prior_day_diff": 9205,
@@ -3849,9 +3884,9 @@
       {
         "number": 124,
         "machine": "ソードアート・オンラインⅡ",
-        "relative_score": 58.24,
+        "relative_score": 75.25,
         "strict_A_probability": 0.27705,
-        "machine_index": 12.0,
+        "machine_index": 75.0,
         "column_index": null,
         "run_index": null,
         "prior_day_diff": 7254,
@@ -3861,9 +3896,9 @@
       {
         "number": 125,
         "machine": "ソードアート・オンラインⅡ",
-        "relative_score": 53.52,
+        "relative_score": 70.53,
         "strict_A_probability": 0.25326,
-        "machine_index": 12.0,
+        "machine_index": 75.0,
         "column_index": null,
         "run_index": null,
         "prior_day_diff": 15945,
@@ -3873,9 +3908,9 @@
       {
         "number": 120,
         "machine": "ソードアート・オンラインⅡ",
-        "relative_score": 52.95,
+        "relative_score": 69.96,
         "strict_A_probability": 0.25038,
-        "machine_index": 12.0,
+        "machine_index": 75.0,
         "column_index": null,
         "run_index": null,
         "prior_day_diff": 4366,
@@ -3885,9 +3920,9 @@
       {
         "number": 123,
         "machine": "ソードアート・オンラインⅡ",
-        "relative_score": 51.97,
+        "relative_score": 68.98,
         "strict_A_probability": 0.23733,
-        "machine_index": 12.0,
+        "machine_index": 75.0,
         "column_index": 13.49,
         "run_index": null,
         "prior_day_diff": -2877,
@@ -3895,23 +3930,11 @@
         "note": "Research-only rank, not calibrated high-setting probability"
       },
       {
-        "number": 717,
-        "machine": "革命機ヴァルヴレイヴ",
-        "relative_score": 40.31,
-        "strict_A_probability": 0.18395,
-        "machine_index": 7.97,
-        "column_index": 13.7,
-        "run_index": null,
-        "prior_day_diff": -6543,
-        "prior_day_games": 7818,
-        "note": "Research-only rank, not calibrated high-setting probability"
-      },
-      {
         "number": 119,
         "machine": "ソードアート・オンラインⅡ",
-        "relative_score": 40.08,
+        "relative_score": 57.09,
         "strict_A_probability": 0.18556,
-        "machine_index": 12.0,
+        "machine_index": 75.0,
         "column_index": null,
         "run_index": null,
         "prior_day_diff": -5197,
@@ -3919,11 +3942,35 @@
         "note": "Research-only rank, not calibrated high-setting probability"
       },
       {
+        "number": 66,
+        "machine": "Vivy ‐Fluorite Eye's Song‐",
+        "relative_score": 51.41,
+        "strict_A_probability": 0.16448,
+        "machine_index": 69.47,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": 4906,
+        "prior_day_games": 7880,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 70,
+        "machine": "ワールドダイスター",
+        "relative_score": 50.89,
+        "strict_A_probability": 0.14785,
+        "machine_index": 79.76,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": -926,
+        "prior_day_games": 8134,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
         "number": 670,
         "machine": "リコリス・リコイル",
-        "relative_score": 38.62,
+        "relative_score": 49.71,
         "strict_A_probability": 0.175,
-        "machine_index": 7.58,
+        "machine_index": 48.66,
         "column_index": 15.25,
         "run_index": null,
         "prior_day_diff": 3303,
@@ -3933,9 +3980,9 @@
       {
         "number": 672,
         "machine": "リコリス・リコイル",
-        "relative_score": 38.31,
+        "relative_score": 49.4,
         "strict_A_probability": 0.17351,
-        "machine_index": 7.58,
+        "machine_index": 48.66,
         "column_index": 15.16,
         "run_index": null,
         "prior_day_diff": -1482,
@@ -3945,9 +3992,9 @@
       {
         "number": 666,
         "machine": "リコリス・リコイル",
-        "relative_score": 36.48,
+        "relative_score": 47.58,
         "strict_A_probability": 0.16431,
-        "machine_index": 7.58,
+        "machine_index": 48.66,
         "column_index": 15.16,
         "run_index": null,
         "prior_day_diff": -1963,
@@ -3955,47 +4002,11 @@
         "note": "Research-only rank, not calibrated high-setting probability"
       },
       {
-        "number": 53,
-        "machine": "北斗の拳",
-        "relative_score": 35.18,
-        "strict_A_probability": 0.1576,
-        "machine_index": 6.83,
-        "column_index": 11.92,
-        "run_index": 10.26,
-        "prior_day_diff": -2717,
-        "prior_day_games": 4942,
-        "note": "Research-only rank, not calibrated high-setting probability"
-      },
-      {
-        "number": 70,
-        "machine": "ワールドダイスター",
-        "relative_score": 35.06,
-        "strict_A_probability": 0.14785,
-        "machine_index": 21.13,
-        "column_index": null,
-        "run_index": null,
-        "prior_day_diff": -926,
-        "prior_day_games": 8134,
-        "note": "Research-only rank, not calibrated high-setting probability"
-      },
-      {
-        "number": 66,
-        "machine": "Vivy ‐Fluorite Eye's Song‐",
-        "relative_score": 34.57,
-        "strict_A_probability": 0.16448,
-        "machine_index": 7.12,
-        "column_index": null,
-        "run_index": null,
-        "prior_day_diff": 4906,
-        "prior_day_games": 7880,
-        "note": "Research-only rank, not calibrated high-setting probability"
-      },
-      {
         "number": 669,
         "machine": "リコリス・リコイル",
-        "relative_score": 32.43,
+        "relative_score": 43.52,
         "strict_A_probability": 0.1439,
-        "machine_index": 7.58,
+        "machine_index": 48.66,
         "column_index": 15.16,
         "run_index": null,
         "prior_day_diff": -798,
@@ -4005,9 +4016,9 @@
       {
         "number": 663,
         "machine": "リコリス・リコイル",
-        "relative_score": 32.13,
+        "relative_score": 43.22,
         "strict_A_probability": 0.14239,
-        "machine_index": 7.58,
+        "machine_index": 48.66,
         "column_index": 15.16,
         "run_index": null,
         "prior_day_diff": 744,
@@ -4015,51 +4026,75 @@
         "note": "Research-only rank, not calibrated high-setting probability"
       },
       {
-        "number": 1008,
+        "number": 717,
         "machine": "革命機ヴァルヴレイヴ",
-        "relative_score": 30.18,
-        "strict_A_probability": 0.14119,
-        "machine_index": 7.97,
-        "column_index": null,
+        "relative_score": 39.06,
+        "strict_A_probability": 0.18395,
+        "machine_index": 3.32,
+        "column_index": 13.7,
         "run_index": null,
-        "prior_day_diff": -4252,
-        "prior_day_games": 5991,
+        "prior_day_diff": -6543,
+        "prior_day_games": 7818,
         "note": "Research-only rank, not calibrated high-setting probability"
       },
       {
-        "number": 662,
-        "machine": "化物語",
-        "relative_score": 23.39,
+        "number": 63,
+        "machine": "獣王",
+        "relative_score": 35.98,
         "strict_A_probability": null,
-        "machine_index": 30.37,
-        "column_index": 25.76,
-        "run_index": null,
-        "prior_day_diff": 2663,
-        "prior_day_games": 4076,
+        "machine_index": 73.59,
+        "column_index": 17.6,
+        "run_index": 31.62,
+        "prior_day_diff": -1539,
+        "prior_day_games": 6764,
         "note": "Research-only rank, not calibrated high-setting probability"
       },
       {
-        "number": 659,
-        "machine": "化物語",
-        "relative_score": 22.12,
+        "number": 59,
+        "machine": "獣王",
+        "relative_score": 35.43,
         "strict_A_probability": null,
-        "machine_index": 30.37,
-        "column_index": 15.16,
-        "run_index": null,
-        "prior_day_diff": -365,
-        "prior_day_games": 2112,
+        "machine_index": 73.59,
+        "column_index": 11.92,
+        "run_index": 33.8,
+        "prior_day_diff": 1701,
+        "prior_day_games": 5069,
         "note": "Research-only rank, not calibrated high-setting probability"
       },
       {
-        "number": 660,
-        "machine": "化物語",
-        "relative_score": 22.12,
+        "number": 60,
+        "machine": "獣王",
+        "relative_score": 35.43,
         "strict_A_probability": null,
-        "machine_index": 30.37,
-        "column_index": 15.16,
-        "run_index": null,
-        "prior_day_diff": -1687,
-        "prior_day_games": 1865,
+        "machine_index": 73.59,
+        "column_index": 11.92,
+        "run_index": 33.8,
+        "prior_day_diff": -1772,
+        "prior_day_games": 5003,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 61,
+        "machine": "獣王",
+        "relative_score": 35.34,
+        "strict_A_probability": null,
+        "machine_index": 73.59,
+        "column_index": 11.92,
+        "run_index": 32.36,
+        "prior_day_diff": -3283,
+        "prior_day_games": 4982,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 62,
+        "machine": "獣王",
+        "relative_score": 35.3,
+        "strict_A_probability": null,
+        "machine_index": 73.59,
+        "column_index": 11.92,
+        "run_index": 31.62,
+        "prior_day_diff": -3480,
+        "prior_day_games": 6347,
         "note": "Research-only rank, not calibrated high-setting probability"
       }
     ],
@@ -4078,10 +4113,12 @@
     "Column reports cover only 13 dates; absence of report is unknown, not a negative example.",
     "Physical adjacency is only verified for 1F silver rows observed November 4; column numbers elsewhere are not assumed adjacent.",
     "The strict-A model published only Top20; missing strict-A probability is neutral and ranking cannot be treated as a full calibrated ensemble.",
+    "The prospective 70/25/5 cluster/rotation/strict blend was designed after older reported holdouts and has NOT been independently evaluated.",
     "Machine and column model selection used very few validation dates. Holdout is exploratory, and independent December testing is required."
   ],
   "provenance": [
     "public/reference/suika_rainbow_2026_11.json",
+    "public/machine_cluster_results.json",
     "data/placement_evidence.json",
     "data/floor_inventory.json",
     "data/areas.json",
