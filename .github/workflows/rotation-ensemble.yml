@@ -1,0 +1,41 @@
+name: Layered rotation, column and run forecast
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/predict_rotation_ensemble.py'
+      - 'tests/test_rotation_ensemble.py'
+      - 'data/placement_evidence.json'
+      - 'data/areas.json'
+      - 'data/floor_inventory.json'
+      - 'public/reference/suika_rainbow_2026_11.json'
+      - 'public/strict_model_results.json'
+      - '.github/workflows/rotation-ensemble.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sss-rotation-ensemble
+  cancel-in-progress: false
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Chronological source-report holdout and layered rankings
+        run: python -m scripts.predict_rotation_ensemble
+      - name: Validate report contract
+        run: python tests/test_rotation_ensemble.py
+      - name: Publish report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/rotation_model_results.json
+          if ! git diff --cached --quiet; then
+            git commit -m "research: publish layered rotation and adjacency forecasts"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
