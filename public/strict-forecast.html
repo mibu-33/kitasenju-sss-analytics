@@ -29,7 +29,7 @@ table{width:100%;border-collapse:collapse;font-size:12px}th,td{padding:9px 7px;t
 <p class="fine" id="selection-note"></p></section>
 <section><h2>モデル比較：10〜11月の固定テスト</h2>
 <p class="fine">すべて同じA判定・同じ日付で比較。モデルは9月の検証結果だけで選択しており、10〜11月で選び直していません。的中率の単純な比較は、異なる厳しさのA判定間では不適切です。</p>
-<div class="scroll"><table><thead><tr><th>モデル</th><th>Top1</th><th>Top3</th><th>Top5</th><th>Top10</th><th>Top5平均差枚</th><th>Log Loss</th></tr></thead><tbody id="model-table"></tbody></table></div>
+<div class="scroll"><table><thead><tr><th>モデル</th><th>Top1</th><th>Top3</th><th>Top5</th><th>Top10</th><th>Top5平均差枚</th><th>大敗率</th><th>Log Loss</th></tr></thead><tbody id="model-table"></tbody></table></div>
 <p class="fine" id="base-note"></p></section>
 <section><h2 id="forecast-title">次回の台番号ランキング</h2><p class="fine" id="forecast-note"></p><div class="picks" id="picks"></div></section>
 <section><h2>注意点</h2>
@@ -56,12 +56,13 @@ function render(){
   ['Top3 強A率',test.top3.precision_pct+'%','無作為選択 '+test.top3.random_pct+'%'],
   ['Top5 強A率',test.top5.precision_pct+'%','無作為選択 '+test.top5.random_pct+'%'],
   ['Top5 平均差枚',(test.top5.mean_diff>=0?'+':'')+n(test.top5.mean_diff)+'枚','結果に基づく集計で期待値ではない'],
+  ['Top5 大敗率',test.top5.deep_loss_pct+'%','差枚−2,000枚以下の割合'],
   ['テスト対象',n(test.seat_predictions)+'台日',test.days+'営業日']
  ];
  $('summary').innerHTML=items.map(([a,b,c])=>'<div class="metric"><small>'+esc(a)+'</small><strong>'+esc(b)+'</strong><small>'+esc(c)+'</small></div>').join('');
  $('selection-note').textContent='選択方法：'+d.selection.metric+'。7種類の候補を比較し、9月の結果で「'+chosen+'」を採用。現状のデータでの強A発生率は '+d.sampling.holdout_positive_rate_pct+'%。';
  const rows=Object.entries(d.holdout.models).sort((a,b)=>b[1].top5.precision_pct-a[1].top5.precision_pct);
- $('model-table').innerHTML=rows.map(([name,metric])=>'<tr><td>'+esc(name===chosen?'★ '+name:name)+'</td><td>'+metric.top1.precision_pct+'%</td><td>'+metric.top3.precision_pct+'%</td><td>'+metric.top5.precision_pct+'%</td><td>'+metric.top10.precision_pct+'%</td><td>'+n(metric.top5.mean_diff)+'枚</td><td>'+metric.log_loss+'</td></tr>').join('');
+ $('model-table').innerHTML=rows.map(([name,metric])=>'<tr><td>'+esc(name===chosen?'★ '+name:name)+'</td><td>'+metric.top1.precision_pct+'%</td><td>'+metric.top3.precision_pct+'%</td><td>'+metric.top5.precision_pct+'%</td><td>'+metric.top10.precision_pct+'%</td><td>'+n(metric.top5.mean_diff)+'枚</td><td>'+metric.top5.deep_loss_pct+'%</td><td>'+metric.log_loss+'</td></tr>').join('');
  $('base-note').textContent='固定テストでの無作為ランキングのTop5強A率は '+test.top5.random_pct+'%。★は9月で採用したモデル。テストで最良だったモデルを後から選んだわけではありません。';
  $('forecast-title').textContent='次回 '+d.forecast.date+' の台番号ランキング';
  $('forecast-note').textContent='最終入力 '+d.forecast.history_latest+' ｜ '+d.forecast.candidates+'台を予測。モデルの種類は9月までに選択。テストの係数は9月末で固定し、次回予測のみ最新の公開実績まで再学習。';
