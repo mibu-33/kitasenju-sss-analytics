@@ -64,7 +64,7 @@ function render(){
  $('model-table').innerHTML=rows.map(([name,metric])=>'<tr><td>'+esc(name===chosen?'★ '+name:name)+'</td><td>'+metric.top1.precision_pct+'%</td><td>'+metric.top3.precision_pct+'%</td><td>'+metric.top5.precision_pct+'%</td><td>'+metric.top10.precision_pct+'%</td><td>'+n(metric.top5.mean_diff)+'枚</td><td>'+metric.log_loss+'</td></tr>').join('');
  $('base-note').textContent='固定テストでの無作為ランキングのTop5強A率は '+test.top5.random_pct+'%。★は9月で採用したモデル。テストで最良だったモデルを後から選んだわけではありません。';
  $('forecast-title').textContent='次回 '+d.forecast.date+' の台番号ランキング';
- $('forecast-note').textContent='最終入力 '+d.forecast.history_latest+' ｜ '+d.forecast.candidates+'台を予測。学習した係数は9月末で固定し、直前までの公開実績だけを予測特徴量に利用。';
+ $('forecast-note').textContent='最終入力 '+d.forecast.history_latest+' ｜ '+d.forecast.candidates+'台を予測。モデルの種類は9月までに選択。テストの係数は9月末で固定し、次回予測のみ最新の公開実績まで再学習。';
  $('picks').innerHTML=d.forecast.top20.map((x,i)=>'<div class="pick"><div class="rank">'+(i+1)+'</div><div><strong>'+esc(x.number+'番 '+x.machine)+'</strong><small>前日 '+(x.prior_day_diff>=0?'+':'')+n(x.prior_day_diff)+'枚 / '+n(x.prior_day_games)+'G</small></div><div class="prob">'+pct(x.strict_A_probability)+'</div></div>').join('');
  $('source-note').textContent='ソース：'+data.source+' ｜ データ最新 '+data.data_latest+' ｜ レポート生成 '+data.generated_at_jst;
 }
