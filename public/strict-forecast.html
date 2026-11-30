@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>トリエス｜強A予測モデル研究</title><meta name="theme-color" content="#0b1120">
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,"Noto Sans JP",sans-serif;background:#090f1b;color:#eaf3ff}
+*{box-sizing:border-box}body{margin:0}header{background:#0f192a;border-bottom:1px solid #314258;padding:13px 16px;position:sticky;top:0;z-index:2}
+header .wrap{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header h1{margin:0;font-size:18px}header a{color:#d9ceff;text-decoration:none;padding:6px 9px;border:1px solid #665d91;border-radius:8px;font-size:12px}
+main{max-width:1200px;margin:16px auto 60px;padding:0 12px}section{border:1px solid #2d3c50;background:#111d2e;border-radius:14px;padding:15px;margin:12px 0;box-shadow:0 4px 12px #0002}
+h2{font-size:17px;margin:0 0 10px}h3{font-size:14px;margin:12px 0 6px}.fine{color:#adc1da;font-size:12px;line-height:1.7}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:8px}.metric{border:1px solid #2b4561;border-radius:10px;padding:11px;background:#17283d}
+.metric strong{display:block;font-size:24px;font-variant-numeric:tabular-nums;margin:6px 0}.metric small{color:#b7c9db;font-size:11px}
+select{background:#1b2d44;color:#f2f6ff;border:1px solid #627996;border-radius:9px;padding:10px;font-size:14px;font-weight:750;width:min(100%,360px)}
+table{width:100%;border-collapse:collapse;font-size:12px}th,td{padding:9px 7px;text-align:right;border-bottom:1px solid #314157;font-variant-numeric:tabular-nums;white-space:nowrap}th:first-child,td:first-child{text-align:left}th{color:#9ec2e5}
+.scroll{overflow:auto}.pick{border:1px solid #354968;background:#15263a;border-radius:10px;padding:10px 12px;display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center}
+.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,345px),1fr));gap:8px}
+.rank{font-size:17px;font-weight:850;color:#d4c5ff}.pick strong{font-size:13px;display:block}.pick small{display:block;color:#a2b5ca;font-size:11px;margin-top:4px}.prob{font-weight:800;color:#cbbcff;font-variant-numeric:tabular-nums}
+.good{color:#87dbbd}.warn{color:#f6ca7b}.status{padding:20px;text-align:center;color:#b3c6dd}
+</style></head><body>
+<header><div class="wrap"><h1>トリエス 強A予測モデル研究</h1><nav><a href="forecast.html">従来の予測</a> <a href="index.html">島図</a></nav></div></header>
+<main><section>
+<h2>高稼働店向け・判定強化の比較</h2>
+<p class="fine">水元で使った台・機種・ブロック・直近重視・営業日別・機種平均との差枚の特徴を取り込み、複数条件で検証しています。高設定の確定予測ではありません。スコアは当日G数と差枚の観測条件を満たす確率です。</p>
+<label class="fine" for="label-picker">評価するA判定（厳しさの感度分析）</label>
+<div><select id="label-picker"><option>読み込み中</option></select></div>
+<p class="fine" id="status">公開データを取得中…</p>
+</section>
+<div id="result" hidden>
+<section><h2 id="metric-title">検証結果</h2><div class="grid" id="summary"></div>
+<p class="fine" id="selection-note"></p></section>
+<section><h2>モデル比較：10〜11月の固定テスト</h2>
+<p class="fine">すべて同じA判定・同じ日付で比較。モデルは9月の検証結果だけで選択しており、10〜11月で選び直していません。的中率の単純な比較は、異なる厳しさのA判定間では不適切です。</p>
+<div class="scroll"><table><thead><tr><th>モデル</th><th>Top1</th><th>Top3</th><th>Top5</th><th>Top10</th><th>Top5平均差枚</th><th>Log Loss</th></tr></thead><tbody id="model-table"></tbody></table></div>
+<p class="fine" id="base-note"></p></section>
+<section><h2 id="forecast-title">次回の台番号ランキング</h2><p class="fine" id="forecast-note"></p><div class="picks" id="picks"></div></section>
+<section><h2>注意点</h2>
+<p class="fine">「A」は高設定が確定した台ではなく、差枚とG数による代理指標。とくに荒い機種・人気機種には偏りが生まれるため、台を選ぶ際は平均差枚、深いマイナス率、機種の状況も確認してください。検証は過去に確認済みの10〜11月であり、12月以降の未使用データが最終的な検証になります。</p>
+<p class="fine" id="source-note"></p></section>
+</div></main>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct=x=>(100*Number(x)).toFixed(1)+'%';
+const n=x=>Number(x).toLocaleString('ja-JP');
+let data=null;
+function render(){
+ const key=$('label-picker').value;
+ const d=data.labels[key];
+ if(!d)return;
+ $('result').hidden=false;
+ const chosen=d.selection.chosen, test=d.holdout.selected_metrics;
+ const label=d.label;
+ $('metric-title').textContent=label.min_games.toLocaleString()+'G以上・差枚+'+label.min_diff.toLocaleString()+'枚以上';
+ const items=[
+  ['選択モデル',chosen,'9月の検証だけで選択'],
+  ['Top1 強A率',test.top1.precision_pct+'%','無作為選択 '+test.top1.random_pct+'%'],
+  ['Top3 強A率',test.top3.precision_pct+'%','無作為選択 '+test.top3.random_pct+'%'],
+  ['Top5 強A率',test.top5.precision_pct+'%','無作為選択 '+test.top5.random_pct+'%'],
+  ['Top5 平均差枚',(test.top5.mean_diff>=0?'+':'')+n(test.top5.mean_diff)+'枚','結果に基づく集計で期待値ではない'],
+  ['テスト対象',n(test.seat_predictions)+'台日',test.days+'営業日']
+ ];
+ $('summary').innerHTML=items.map(([a,b,c])=>'<div class="metric"><small>'+esc(a)+'</small><strong>'+esc(b)+'</strong><small>'+esc(c)+'</small></div>').join('');
+ $('selection-note').textContent='選択方法：'+d.selection.metric+'。7種類の候補を比較し、9月の結果で「'+chosen+'」を採用。現状のデータでの強A発生率は '+d.sampling.holdout_positive_rate_pct+'%。';
+ const rows=Object.entries(d.holdout.models).sort((a,b)=>b[1].top5.precision_pct-a[1].top5.precision_pct);
+ $('model-table').innerHTML=rows.map(([name,metric])=>'<tr><td>'+esc(name===chosen?'★ '+name:name)+'</td><td>'+metric.top1.precision_pct+'%</td><td>'+metric.top3.precision_pct+'%</td><td>'+metric.top5.precision_pct+'%</td><td>'+metric.top10.precision_pct+'%</td><td>'+n(metric.top5.mean_diff)+'枚</td><td>'+metric.log_loss+'</td></tr>').join('');
+ $('base-note').textContent='固定テストでの無作為ランキングのTop5強A率は '+test.top5.random_pct+'%。★は9月で採用したモデル。テストで最良だったモデルを後から選んだわけではありません。';
+ $('forecast-title').textContent='次回 '+d.forecast.date+' の台番号ランキング';
+ $('forecast-note').textContent='最終入力 '+d.forecast.history_latest+' ｜ '+d.forecast.candidates+'台を予測。学習した係数は9月末で固定し、直前までの公開実績だけを予測特徴量に利用。';
+ $('picks').innerHTML=d.forecast.top20.map((x,i)=>'<div class="pick"><div class="rank">'+(i+1)+'</div><div><strong>'+esc(x.number+'番 '+x.machine)+'</strong><small>前日 '+(x.prior_day_diff>=0?'+':'')+n(x.prior_day_diff)+'枚 / '+n(x.prior_day_games)+'G</small></div><div class="prob">'+pct(x.strict_A_probability)+'</div></div>').join('');
+ $('source-note').textContent='ソース：'+data.source+' ｜ データ最新 '+data.data_latest+' ｜ レポート生成 '+data.generated_at_jst;
+}
+fetch('strict_model_results.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(d=>{
+ data=d;
+ const keys=Object.keys(d.labels);
+ $('label-picker').innerHTML=keys.map(k=>'<option value="'+esc(k)+'">'+esc(d.labels[k].label.min_games+'G / +'+d.labels[k].label.min_diff+'枚')+'</option>').join('');
+ $('label-picker').value=d.primary;
+ $('label-picker').addEventListener('change',render);
+ $('status').textContent='固定検証：'+d.split.holdout+'。判定を切り替えて各モデルの成績を確認できます。';
+ render();
+}).catch(e=>{$('status').textContent='結果ファイルをまだ取得できません。自動学習の実行状況を確認してください：'+e.message});
+</script></body></html>
