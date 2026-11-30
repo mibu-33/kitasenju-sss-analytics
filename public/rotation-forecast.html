@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1424">
+<title>トリエス｜ローテ×列×並び 3段階予測</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,"Noto Sans JP",sans-serif;color:#ecf3ff;background:#09101d}
+*{box-sizing:border-box}body{margin:0}header{padding:13px 15px;background:#0f1b2c;border-bottom:1px solid #384e6b;position:sticky;top:0;z-index:3}
+header .inner{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{margin:0;font-size:19px;line-height:1.5}nav a{color:#ded5ff;text-decoration:none;font-size:12px;padding:7px 8px;border:1px solid #5d628f;border-radius:8px;margin-left:4px}
+main{max-width:1180px;margin:16px auto 50px;padding:0 13px}.intro{color:#a6b8d2;font-size:12px;line-height:1.7;margin:8px 0}
+section{background:#101d30;border:1px solid #334763;border-radius:13px;padding:14px;margin:11px 0}
+h2{margin:0 0 10px;font-size:16px}.note{font-size:12px;color:#adbfda;line-height:1.7}.muted{font-size:11px;color:#95abc7}.lead{display:flex;align-items:center;flex-wrap:wrap;gap:9px}.pill{padding:4px 9px;border-radius:999px;background:#283a58;border:1px solid #5669a0;color:#d8d3ff;font-size:11px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:9px}
+.metr{border:1px solid #344963;border-radius:11px;padding:10px 12px;background:#192941}.metr strong{display:block;font-size:23px;margin:4px 0;font-variant-numeric:tabular-nums}.metr small{font-size:11px;color:#b4c7de}
+.item{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:9px;align-items:center;border:1px solid #314661;border-radius:10px;background:#15263a;padding:11px}
+.index{font-weight:800;font-size:17px;color:#cbbaff;text-align:center}.item strong{display:block;font-size:13px;line-height:1.4;overflow-wrap:anywhere}
+.item small{font-size:11px;color:#aec1d8;display:block;margin-top:4px;line-height:1.5}
+.score{font-size:15px;font-weight:800;color:#d9d0ff;white-space:nowrap}
+.controls{margin-bottom:11px;display:flex;gap:6px;flex-wrap:wrap}
+button{border:1px solid #567296;border-radius:8px;color:#e4ebff;background:#203652;padding:8px 11px;font-size:12px;font-weight:650;cursor:pointer}
+button.active{background:#5b4fa0;border-color:#9e91f1}
+table{border-collapse:collapse;width:100%;font-size:12px;min-width:520px}th,td{text-align:left;border-bottom:1px solid #2c4260;padding:8px 6px}
+th{color:#a3c1e4}td:last-child,th:last-child{text-align:right}.scroll{overflow:auto}.sub{font-size:13px;color:#b3c9e0}
+.err{color:#ffd2a3;font-size:12px}a{color:#cbbfff}
+</style>
+</head><body>
+<header><div class="inner"><h1>トリエス｜3段階ローテ予測</h1>
+<nav><a href="forecast.html">旧予測</a><a href="strict-forecast.html">強A</a><a href="rotation-research.html">収集データ</a><a href="floor-map.html">島図</a></nav></div></header>
+<main>
+<p class="intro">機種のローテ → 列の再登場 → 物理的な並び候補を別々に評価し、最後に強Aスコアと統合。推測順位の数値は相対指数であり、設定6の確率ではありません。</p>
+<section><div class="lead"><h2 id="target">結果を読み込み中…</h2><span class="pill">探索モデル</span></div>
+<div id="overview" class="grid"></div><p id="status" class="note">GitHubで生成した集計JSONを取得中…</p></section>
+<section><h2>過去データでの検証（事後報告の予測）</h2>
+<p class="note">11月前半などの過去データでモデル選択を行い、後半を分離して比較。初登場の機種・列は「取り逃し」に数えています。実際の設定6を当てた確率ではありません。</p>
+<div class="grid" id="test-results"></div>
+<div class="scroll"><table><thead><tr><th>対象</th><th>検証日数</th><th>過去登場あり</th><th>初登場</th><th>Top1一致日</th><th>Top5掲載捕捉率</th></tr></thead><tbody id="test-table"></tbody></table></div></section>
+<section><h2>① 機種ローテ（全🌈掲載機種候補）</h2><p class="note">現在設置されているAT系・2台以上を候補に、事後報告の登場間隔と直近傾向で順位を作成。掲載がないことを不採用とみなさない。</p>
+<div class="grid" id="machines"></div></section>
+<section><h2>② 列・横列の再登場候補</h2><p class="note">「以前報告された同じ台番号群」から選択。初めて報告される新しい列はこの候補集合の外なので、現状では予測不能。縦列の台番号順＝物理的な隣接順とは限らない。</p>
+<div class="grid" id="columns"></div></section>
+<section><h2>③ 2・3・5台並び候補</h2><p class="note">現地で実際の順序を確認できている**1階銀4列のみ**。全館に未確認の隣接関係を適用していません。候補の相対点数は過去の並び的中率ではありません。</p>
+<div class="controls"><button type="button" data-length="2" class="active">2台並び</button><button type="button" data-length="3">3台並び</button><button type="button" data-length="5">5台並び</button></div>
+<div id="runs" class="grid"></div></section>
+<section><h2>④ 統合台番号ランキング（研究版）</h2><p class="note">強A上位20台のスコアを中心に、機種・列・並び候補の指数を加算。これは**調整済み確率でも実戦収益の期待値でもなく**、過去に未使用の12月以降の結果で検証が必要です。</p>
+<div class="grid" id="seats"></div></section>
+<section><h2>検証上の制約</h2><div class="note" id="limitations"></div>
+<p class="sub">ソースと計算結果：<a href="https://github.com/mibu-33/kitasenju-sss-analytics/blob/main/public/rotation_model_results.json">JSONを見る</a></p></section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let report=null,len=2;
+const pct=n=>Number(n).toFixed(2)+'%';
+function card(i,title,detail,score){
+ return '<article class="item"><div class="index">'+(i+1)+'</div><div><strong>'+esc(title)+'</strong><small>'+esc(detail)+'</small></div><div class="score">'+esc(score)+'</div></article>';
+}
+function renderRuns(){
+ const r=report.forecast.physical_run_top20.filter(x=>x.length===len);
+ $('runs').innerHTML=r.length?r.map((x,i)=>card(i,x.numbers.join('・')+'番',x.corridor+' / '+x.machines.join('・')+' / 強A TOP20該当'+x.strict_top20_overlap_count+'台',x.score_index+'pt')).join(''):'<p class="note">この長さの候補はまだありません。</p>';
+ document.querySelectorAll('[data-length]').forEach(x=>x.classList.toggle('active',Number(x.dataset.length)===len));
+}
+function render(d){
+ report=d;
+ $('target').textContent=d.target_date+' のローテ予測';
+ const counts=d.forecast.counts;
+ const main=[['候補機種',counts.current_multi_seat_AT_machines,'AT系・現在2台以上'],['列候補',counts.known_column_groups,'事後に報告された台番号群'],['物理並び候補',counts.verified_run_windows,'銀4列のみ・2/3/5台窓'],['統合候補',counts.integrated_seats,'現在の複数設置AT台']];
+ $('overview').innerHTML=main.map(x=>'<div class="metr"><small>'+esc(x[0])+'</small><strong>'+esc(x[1])+'</strong><small>'+esc(x[2])+'</small></div>').join('');
+ $('status').textContent='入力日：'+d.data_latest+' ／ 選択モデル：機種='+d.validation.chosen_machine_model+'、列='+d.validation.chosen_column_model+'（検証期間より前に選択）。結果作成 '+d.generated_at_jst;
+ const tests=[['掲載機種',d.holdout.chosen_machine],['列・横列',d.holdout.chosen_column]];
+ $('test-results').innerHTML=tests.map(([name,t])=>'<div class="metr"><small>'+esc(name)+'のTop5掲載捕捉率</small><strong>'+pct(t.top_k_target_recall_pct['5'])+'</strong><small>既知候補カバー率 '+pct(t.candidate_coverage_pct)+' ／ 対象 '+t.reported_targets+'件</small></div>').join('');
+ $('test-table').innerHTML=tests.map(([name,t])=>'<tr><td>'+esc(name)+'</td><td>'+t.test_dates+'</td><td>'+t.seen_targets+'</td><td>'+t.unseen_targets+'</td><td>'+t.top1_correct_days+'</td><td>'+pct(t.top_k_target_recall_pct['5'])+'</td></tr>').join('');
+ $('machines').innerHTML=d.forecast.machine_top20.map((x,i)=>card(i,x.machine_label+'（'+x.seat_count+'台）','前回掲載：'+(x.latest_report||'記録なし')+' / 登場'+x.prior_report_count+'回 / 台番号 '+x.numbers.slice(0,6).join('・')+(x.numbers.length>6?'…':''),x.score_index+'pt')).join('');
+ $('columns').innerHTML=d.forecast.column_top20.map((x,i)=>card(i,x.label||x.kind,x.numbers.join('・')+'番 / 過去'+x.prior_report_count+'回 / 直近 '+x.latest_report,x.score_index+'pt')).join('');
+ $('seats').innerHTML=d.forecast.integrated_seat_top20.map((x,i)=>card(i,x.number+'番 '+x.machine,
+   '強A：'+(x.strict_A_probability===null?'上位20圏外':pct(100*x.strict_A_probability))+' / 機種指数 '+x.machine_index+' / 列 '+(x.column_index??'未確認')+' / 並び '+(x.run_index??'未確認'),
+   x.relative_score+'pt')).join('');
+ $('limitations').innerHTML=d.limitations.map(x=>'<p>・'+esc(x)+'</p>').join('');
+ renderRuns();
+}
+document.querySelectorAll('[data-length]').forEach(b=>b.addEventListener('click',()=>{len=Number(b.dataset.length);if(report)renderRuns()}));
+fetch('rotation_model_results.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(render)
+.catch(e=>{$('status').innerHTML='<span class="err">データ未生成または配信待ち：'+esc(e.message)+'</span>'});
+</script></body></html>
