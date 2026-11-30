@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at_jst": "2026-11-30T17:30:47+09:00",
+  "generated_at_jst": "2026-11-30T17:31:20+09:00",
   "target_date": "2026-12-01",
   "data_latest": "2026-11-29",
   "labels": {
@@ -3307,6 +3307,671 @@
         "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
       }
     ],
+    "x_rotation_pool_top20_machines": [
+      {
+        "machine_label": "ワタスタ",
+        "seat_count": 4,
+        "numbers": [
+          70,
+          71,
+          72,
+          73
+        ],
+        "score_index": 94.37,
+        "x_announced_rotation_group_ids": [
+          "blue"
+        ],
+        "x_roster_bonus": 8.0,
+        "machine_cluster_proxy_probability": 0.13953,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-25",
+        "days_since_report": 6,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "東リベ",
+        "seat_count": 3,
+        "numbers": [
+          98,
+          99,
+          100
+        ],
+        "score_index": 93.0,
+        "x_announced_rotation_group_ids": [
+          "blue"
+        ],
+        "x_roster_bonus": 8.0,
+        "machine_cluster_proxy_probability": 0.16234,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-04",
+        "days_since_report": 27,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "防振り",
+        "seat_count": 3,
+        "numbers": [
+          101,
+          102,
+          103
+        ],
+        "score_index": 91.7,
+        "x_announced_rotation_group_ids": [
+          "blue"
+        ],
+        "x_roster_bonus": 8.0,
+        "machine_cluster_proxy_probability": 0.05844,
+        "prior_report_count": 3,
+        "latest_report": "2026-11-21",
+        "days_since_report": 10,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "レビュスタ",
+        "seat_count": 4,
+        "numbers": [
+          78,
+          79,
+          80,
+          81
+        ],
+        "score_index": 87.81,
+        "x_announced_rotation_group_ids": [
+          "blue"
+        ],
+        "x_roster_bonus": 8.0,
+        "machine_cluster_proxy_probability": 0.0974,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-17",
+        "days_since_report": 14,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "ゾンサガ",
+        "seat_count": 4,
+        "numbers": [
+          74,
+          75,
+          76,
+          77
+        ],
+        "score_index": 85.59,
+        "x_announced_rotation_group_ids": [
+          "blue"
+        ],
+        "x_roster_bonus": 8.0,
+        "machine_cluster_proxy_probability": 0.03896,
+        "prior_report_count": 2,
+        "latest_report": "2026-11-15",
+        "days_since_report": 16,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "青ブタ",
+        "seat_count": 4,
+        "numbers": [
+          107,
+          108,
+          109,
+          110
+        ],
+        "score_index": 81.7,
+        "x_announced_rotation_group_ids": [
+          "blue"
+        ],
+        "x_roster_bonus": 8.0,
+        "machine_cluster_proxy_probability": 0.03191,
+        "prior_report_count": 2,
+        "latest_report": "2026-11-02",
+        "days_since_report": 29,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "からくり",
+        "seat_count": 5,
+        "numbers": [
+          678,
+          679,
+          680,
+          681,
+          682
+        ],
+        "score_index": 81.33,
+        "x_announced_rotation_group_ids": [
+          "karakuri"
+        ],
+        "x_roster_bonus": 18.0,
+        "machine_cluster_proxy_probability": 0.01299,
+        "prior_report_count": 2,
+        "latest_report": "2026-11-21",
+        "days_since_report": 10,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "Vivy ‐Fluorite Eye's Song‐",
+        "seat_count": 4,
+        "numbers": [
+          66,
+          67,
+          68,
+          69
+        ],
+        "score_index": 79.67,
+        "x_announced_rotation_group_ids": [
+          "blue"
+        ],
+        "x_roster_bonus": 8.0,
+        "machine_cluster_proxy_probability": 0.21053,
+        "prior_report_count": 0,
+        "latest_report": null,
+        "days_since_report": null,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "からくり2",
+        "seat_count": 9,
+        "numbers": [
+          673,
+          674,
+          675,
+          676,
+          677,
+          1009,
+          1010,
+          1011,
+          1012
+        ],
+        "score_index": 69.3,
+        "x_announced_rotation_group_ids": [
+          "karakuri2"
+        ],
+        "x_roster_bonus": 18.0,
+        "machine_cluster_proxy_probability": 0.00649,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-21",
+        "days_since_report": 10,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "とんスキ",
+        "seat_count": 3,
+        "numbers": [
+          104,
+          105,
+          106
+        ],
+        "score_index": 64.48,
+        "x_announced_rotation_group_ids": [
+          "blue"
+        ],
+        "x_roster_bonus": 8.0,
+        "machine_cluster_proxy_probability": 0.00775,
+        "prior_report_count": 1,
+        "latest_report": "2026-11-12",
+        "days_since_report": 19,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "革命機ヴァルヴレイヴ",
+        "seat_count": 30,
+        "numbers": [
+          695,
+          696,
+          697,
+          698,
+          699,
+          700,
+          701,
+          702,
+          703,
+          704,
+          705,
+          706,
+          707,
+          708,
+          709,
+          710,
+          711,
+          712,
+          713,
+          714,
+          715,
+          716,
+          717,
+          718,
+          719,
+          720,
+          1005,
+          1006,
+          1007,
+          1008
+        ],
+        "score_index": 55.02,
+        "x_announced_rotation_group_ids": [
+          "vvv"
+        ],
+        "x_roster_bonus": 18.0,
+        "machine_cluster_proxy_probability": 0.00649,
+        "prior_report_count": 0,
+        "latest_report": null,
+        "days_since_report": null,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "革命機ヴァルヴレイヴ2",
+        "seat_count": 13,
+        "numbers": [
+          623,
+          624,
+          625,
+          626,
+          627,
+          628,
+          629,
+          630,
+          631,
+          632,
+          633,
+          634,
+          635
+        ],
+        "score_index": 51.7,
+        "x_announced_rotation_group_ids": [
+          "vvv2"
+        ],
+        "x_roster_bonus": 18.0,
+        "machine_cluster_proxy_probability": 0.00649,
+        "prior_report_count": 0,
+        "latest_report": null,
+        "days_since_report": null,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "ストリートファイター6",
+        "seat_count": 3,
+        "numbers": [
+          92,
+          93,
+          94
+        ],
+        "score_index": 46.89,
+        "x_announced_rotation_group_ids": [
+          "blue"
+        ],
+        "x_roster_bonus": 8.0,
+        "machine_cluster_proxy_probability": 0.00775,
+        "prior_report_count": 0,
+        "latest_report": null,
+        "days_since_report": null,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "いざ！番長",
+        "seat_count": 3,
+        "numbers": [
+          95,
+          96,
+          97
+        ],
+        "score_index": 41.7,
+        "x_announced_rotation_group_ids": [
+          "blue"
+        ],
+        "x_roster_bonus": 8.0,
+        "machine_cluster_proxy_probability": 0.00649,
+        "prior_report_count": 0,
+        "latest_report": null,
+        "days_since_report": null,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "シャーマンキング",
+        "seat_count": 4,
+        "numbers": [
+          88,
+          89,
+          90,
+          91
+        ],
+        "score_index": 41.7,
+        "x_announced_rotation_group_ids": [
+          "blue"
+        ],
+        "x_roster_bonus": 8.0,
+        "machine_cluster_proxy_probability": 0.00649,
+        "prior_report_count": 0,
+        "latest_report": null,
+        "days_since_report": null,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "デビル メイ クライ5 スタイリッシュトライブ",
+        "seat_count": 3,
+        "numbers": [
+          85,
+          86,
+          87
+        ],
+        "score_index": 41.7,
+        "x_announced_rotation_group_ids": [
+          "blue"
+        ],
+        "x_roster_bonus": 8.0,
+        "machine_cluster_proxy_probability": 0.00649,
+        "prior_report_count": 0,
+        "latest_report": null,
+        "days_since_report": null,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      },
+      {
+        "machine_label": "バイオハザードRE:3",
+        "seat_count": 3,
+        "numbers": [
+          82,
+          83,
+          84
+        ],
+        "score_index": 41.7,
+        "x_announced_rotation_group_ids": [
+          "blue"
+        ],
+        "x_roster_bonus": 8.0,
+        "machine_cluster_proxy_probability": 0.00649,
+        "prior_report_count": 0,
+        "latest_report": null,
+        "days_since_report": null,
+        "known_from_current_inventory": true,
+        "source": "Daily historical machine-cluster proxy + reported rainbow rotation; relative index, NOT a probability"
+      }
+    ],
+    "x_rotation_pool_top20_seats": [
+      {
+        "number": 70,
+        "machine": "ワールドダイスター",
+        "relative_score": 54.83,
+        "strict_A_probability": 0.14785,
+        "machine_index": 94.37,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": -926,
+        "prior_day_games": 8134,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 66,
+        "machine": "Vivy ‐Fluorite Eye's Song‐",
+        "relative_score": 54.16,
+        "strict_A_probability": 0.16448,
+        "machine_index": 79.67,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": 4906,
+        "prior_day_games": 7880,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 717,
+        "machine": "革命機ヴァルヴレイヴ",
+        "relative_score": 53.02,
+        "strict_A_probability": 0.18395,
+        "machine_index": 55.02,
+        "column_index": 13.7,
+        "run_index": null,
+        "prior_day_diff": -6543,
+        "prior_day_games": 7818,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 1008,
+        "machine": "革命機ヴァルヴレイヴ",
+        "relative_score": 42.88,
+        "strict_A_probability": 0.14119,
+        "machine_index": 55.02,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": -4252,
+        "prior_day_games": 5991,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 71,
+        "machine": "ワールドダイスター",
+        "relative_score": 37.58,
+        "strict_A_probability": null,
+        "machine_index": 94.37,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": 7377,
+        "prior_day_games": 6215,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 72,
+        "machine": "ワールドダイスター",
+        "relative_score": 37.58,
+        "strict_A_probability": null,
+        "machine_index": 94.37,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": 1729,
+        "prior_day_games": 7219,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 73,
+        "machine": "ワールドダイスター",
+        "relative_score": 37.58,
+        "strict_A_probability": null,
+        "machine_index": 94.37,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": -1743,
+        "prior_day_games": 4976,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 98,
+        "machine": "東京リベンジャーズ",
+        "relative_score": 37.21,
+        "strict_A_probability": null,
+        "machine_index": 93.0,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": -1558,
+        "prior_day_games": 4417,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 99,
+        "machine": "東京リベンジャーズ",
+        "relative_score": 37.21,
+        "strict_A_probability": null,
+        "machine_index": 93.0,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": -1664,
+        "prior_day_games": 5151,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 100,
+        "machine": "東京リベンジャーズ",
+        "relative_score": 37.21,
+        "strict_A_probability": null,
+        "machine_index": 93.0,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": 2341,
+        "prior_day_games": 6510,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 101,
+        "machine": "痛いのは嫌なので防御力に極振りしたいと思います。",
+        "relative_score": 36.86,
+        "strict_A_probability": null,
+        "machine_index": 91.7,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": 1682,
+        "prior_day_games": 5115,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 102,
+        "machine": "痛いのは嫌なので防御力に極振りしたいと思います。",
+        "relative_score": 36.86,
+        "strict_A_probability": null,
+        "machine_index": 91.7,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": -151,
+        "prior_day_games": 5170,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 103,
+        "machine": "痛いのは嫌なので防御力に極振りしたいと思います。",
+        "relative_score": 36.86,
+        "strict_A_probability": null,
+        "machine_index": 91.7,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": 707,
+        "prior_day_games": 5315,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 78,
+        "machine": "少女☆歌劇 レヴュースタァライト ‐The SLOT‐",
+        "relative_score": 35.81,
+        "strict_A_probability": null,
+        "machine_index": 87.81,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": 195,
+        "prior_day_games": 7284,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 79,
+        "machine": "少女☆歌劇 レヴュースタァライト ‐The SLOT‐",
+        "relative_score": 35.81,
+        "strict_A_probability": null,
+        "machine_index": 87.81,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": -2432,
+        "prior_day_games": 4921,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 80,
+        "machine": "少女☆歌劇 レヴュースタァライト ‐The SLOT‐",
+        "relative_score": 35.81,
+        "strict_A_probability": null,
+        "machine_index": 87.81,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": -581,
+        "prior_day_games": 5403,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 81,
+        "machine": "少女☆歌劇 レヴュースタァライト ‐The SLOT‐",
+        "relative_score": 35.81,
+        "strict_A_probability": null,
+        "machine_index": 87.81,
+        "column_index": null,
+        "run_index": null,
+        "prior_day_diff": 4064,
+        "prior_day_games": 7712,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 678,
+        "machine": "Lからくりサーカス",
+        "relative_score": 35.38,
+        "strict_A_probability": null,
+        "machine_index": 81.33,
+        "column_index": 11.04,
+        "run_index": null,
+        "prior_day_diff": -2731,
+        "prior_day_games": 3642,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 679,
+        "machine": "Lからくりサーカス",
+        "relative_score": 35.38,
+        "strict_A_probability": null,
+        "machine_index": 81.33,
+        "column_index": 11.04,
+        "run_index": null,
+        "prior_day_diff": -830,
+        "prior_day_games": 3674,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      },
+      {
+        "number": 680,
+        "machine": "Lからくりサーカス",
+        "relative_score": 35.38,
+        "strict_A_probability": null,
+        "machine_index": 81.33,
+        "column_index": 11.04,
+        "run_index": null,
+        "prior_day_diff": -1266,
+        "prior_day_games": 6224,
+        "note": "Research-only rank, not calibrated high-setting probability"
+      }
+    ],
+    "x_rotation_pool_seats_total": 128,
+    "x_rotation_pool_ranked_seats": 102,
+    "x_rotation_pool_unranked_seat_numbers": [
+      742,
+      743,
+      744,
+      745,
+      746,
+      747,
+      748,
+      749,
+      750,
+      751,
+      752,
+      753,
+      754,
+      755,
+      756,
+      757,
+      758,
+      759,
+      760,
+      761,
+      762,
+      1013,
+      1014,
+      1015,
+      1016,
+      1017
+    ],
     "column_top20": [
       {
         "id": "vertical:655,662,683",
@@ -4394,7 +5059,8 @@
     "The strict-A model published only Top20; missing strict-A probability is neutral and ranking cannot be treated as a full calibrated ensemble.",
     "The prospective 70/25/5 cluster/rotation/strict blend was designed after older reported holdouts and has NOT been independently evaluated.",
     "Machine and column model selection used very few validation dates. Holdout is exploratory, and independent December testing is required.",
-    "X rotation pool is evidence of eligibility, not proof of per-day selection. Promo bonuses applied prospectively and have NOT been backtested."
+    "X rotation pool is evidence of eligibility, not proof of per-day selection. Promo bonuses applied prospectively and have NOT been backtested.",
+    "X-roster restricted ranking is a research subset, not an independently backtested day-specific winner prediction."
   ],
   "provenance": [
     "public/reference/suika_rainbow_2026_11.json",
