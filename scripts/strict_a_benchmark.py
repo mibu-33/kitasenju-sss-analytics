@@ -406,7 +406,13 @@ def run_label(source, layout, gmin, dmin):
 
 
 def main():
-    source = old.complete_daily_records()
+    raw_source = old.complete_daily_records()
+    # A scraped day can contain 450 valid seat IDs but bogus zero differences.
+    # Such days are unknown labels, not 450 true negatives.
+    quarantined = [d for d,rows in raw_source.items()
+                   if sum(abs(r["diff"]) > 1e-9 for r in rows.values())
+                      < max(25, int(.05 * len(rows)))]
+    source = {d:rows for d,rows in raw_source.items() if d not in quarantined}
     if len(source) < 100 or any(len(x) < 400 for x in source.values()):
         raise ValueError("Incomplete store data not accepted for training")
     layout = read_layout()
@@ -431,7 +437,8 @@ def main():
     doc = {
         "schema":1, "generated_at_jst":datetime.now(timezone(timedelta(hours=9))).isoformat(),
         "source":SOURCE,
-        "original_days":len(source),
+        "original_days":len(raw_source),
+        "usable_days":len(source), "quarantined_days":quarantined,
         "data_latest":max(source),
         "split":{"early_train_end":TRAIN_EARLY_END,"validation":"2026-09-01..2026-09-30",
                  "holdout":"2026-10-01..2026-11-25","locked":True},
