@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "store": "ピーアーク北千住SSS（トリエス）",
+  "purpose": "Capture readable pre-target X announcement images/text separately from later outcome check photos; these are promoter candidate pools, NOT verified setting 6",
+  "verified_at": "2026-11-30",
+  "rotation_groups": [
+    {
+      "id": "vvv",
+      "name": "革命機ヴァルヴレイヴ",
+      "match_machine": "革命機ヴァルヴレイヴ"
+    },
+    {
+      "id": "vvv2",
+      "name": "革命機ヴァルヴレイヴ2",
+      "match_machine": "革命機ヴァルヴレイヴ2"
+    },
+    {
+      "id": "karakuri",
+      "name": "Lからくりサーカス",
+      "match_machine": "からくり"
+    },
+    {
+      "id": "karakuri2",
+      "name": "からくりサーカス2",
+      "match_machine": "からくり2"
+    },
+    {
+      "id": "purple",
+      "name": "紫バラエティ",
+      "match_zone": "purple"
+    },
+    {
+      "id": "blue",
+      "name": "青エリア塊機種",
+      "match_zone": "blue"
+    }
+  ],
+  "periods": [
+    {
+      "start": "2026-11-02",
+      "end": "2026-11-08",
+      "name": "週刊りみっとくん",
+      "group_ids": [
+        "vvv",
+        "vvv2",
+        "karakuri",
+        "karakuri2",
+        "purple",
+        "blue"
+      ],
+      "availability_for_historical_backtest": "not_verified",
+      "source_type": "November archive of daily advance-oriented text reproduced retrospectively",
+      "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+      "note": "Original posting timestamp for each day's image not independently confirmed"
+    },
+    {
+      "start": "2026-11-16",
+      "end": "2026-11-22",
+      "name": "週刊りみっとくん",
+      "group_ids": [
+        "vvv",
+        "vvv2",
+        "karakuri",
+        "karakuri2",
+        "purple",
+        "blue"
+      ],
+      "availability_for_historical_backtest": "not_verified",
+      "source_type": "November archive",
+      "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7"
+    },
+    {
+      "start": "2026-11-23",
+      "end": "2026-11-29",
+      "name": "七珍万宝7Days",
+      "group_ids": [
+        "vvv",
+        "vvv2",
+        "karakuri",
+        "karakuri2",
+        "purple",
+        "blue"
+      ],
+      "availability_for_historical_backtest": "not_verified",
+      "source_type": "November archive",
+      "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+      "note": "Same rotating pool described for event days; do not confuse with a different promoter series"
+    },
+    {
+      "start": "2026-11-30",
+      "end": "2026-12-04",
+      "name": "週刊りみっとくん",
+      "group_ids": [
+        "vvv",
+        "vvv2",
+        "karakuri",
+        "karakuri2",
+        "purple",
+        "blue"
+      ],
+      "available_from": "2026-11-30",
+      "availability_for_historical_backtest": "pre_target_from_december_1_only",
+      "source_type": "X promoter text and November 30 flyer",
+      "source_url": "https://www.sotwe.com/suicaa_melonn31",
+      "crosscheck_url": "https://www.sotwe.com/slot_channel_",
+      "schedule_url": "https://raiten-ex.com/%E6%9D%B1%E4%BA%AC%E9%83%BD-%E3%83%94%E3%83%BC%E3%82%A2%E3%83%BC%E3%82%AF%E5%8C%97%E5%8D%83%E4%BD%8FSSS/",
+      "note": "Dates known as of Nov 30 from published event calendar. Each listed group is a rotation POOL candidate, not a promise each one wins on every date."
+    }
+  ],
+  "photo_evidence": [
+    {
+      "id": "2026-11-30-recommend",
+      "date_applies": "2026-11-30",
+      "category": "daily_recommendations",
+      "source_account": "@slot_channel_",
+      "published_at_jst": "2026-11-29T21:49:33+09:00",
+      "source_post": "https://x.com/slot_channel_/status/2127021583814553676",
+      "source_archive": "https://www.triplex777.com/detail/index.php?id=1223&mode=kotei_on&tid=849871",
+      "image_url": "https://pbs.twimg.com/media/HYSzXg2aUAAoN9M.jpg",
+      "description": "トリエスの毎日オススメ機種（画像内の各台画像）。週ローテの結果確定リストではない"
+    },
+    {
+      "id": "2026-11-30-always",
+      "date_applies": "2026-11-30",
+      "category": "daily_recommendations",
+      "source_account": "@slot_channel_",
+      "published_at_jst": "2026-11-29T21:49:33+09:00",
+      "source_post": "https://x.com/slot_channel_/status/2127021583814553676",
+      "source_archive": "https://www.triplex777.com/detail/index.php?id=1223&mode=kotei_on&tid=849871",
+      "image_url": "https://pbs.twimg.com/media/HYSzXg8bsAAGHa4.jpg",
+      "description": "トリエスは絶対に譲らねぇ：からくり系・喰種・カバネリ等の毎日常設注目枠"
+    },
+    {
+      "id": "2026-11-30-rotation-banner",
+      "date_applies": "2026-11-30",
+      "category": "rotation_advertisement",
+      "source_account": "@Kitasenjusss",
+      "published_at_jst": null,
+      "source_post": "https://www.sotwe.com/Kitasenjusss",
+      "image_url": "https://pbs.twimg.com/media/HYShC9uaEAAXGqf.jpg",
+      "description": "11月もいくぜトリエス、ローテ告知の上部バナー。単体では当日対象機種を指定していない"
+    },
+    {
+      "id": "2026-11-30-recap",
+      "date_applies": "2026-11-30",
+      "category": "post_event_recap",
+      "source_account": "@slot_channel_",
+      "published_at_jst": "2026-11-29T21:49:33+09:00",
+      "source_post": "https://x.com/slot_channel_/status/2127021583814553676",
+      "source_archive": "https://www.triplex777.com/detail/index.php?id=1223&mode=kotei_on&tid=849871",
+      "image_url": "https://pbs.twimg.com/media/HYSzXgpa8AAtcJ0.jpg",
+      "description": "過去の11月の全🌈掲載日付きポスター。記載対象日より前の予測に使ってはいけない"
+    }
+  ],
+  "restrictions": [
+    "Do not mark all six rotation groups as simultaneous winners.",
+    "Do not train/backtest old dates with month-end compiled posters unless original publication time is independently verified.",
+    "Promoter recommendation images are not independent proofs of settings or promised same-day winners.",
+    "Blue and purple are area pools, not identified individual winner machines or physically verified adjacent seats.",
+    "Never use post-event recap as information available on the day being recapped."
+  ]
+}
