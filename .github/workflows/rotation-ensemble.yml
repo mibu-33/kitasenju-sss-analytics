@@ -9,6 +9,7 @@ on:
       - 'data/areas.json'
       - 'data/floor_inventory.json'
       - 'public/reference/suika_rainbow_2026_11.json'
+      - 'public/reference/x_rotation_announcements_2026.json'
       - 'public/strict_model_results.json'
       - 'public/machine_cluster_results.json'
       - '.github/workflows/rotation-ensemble.yml'
