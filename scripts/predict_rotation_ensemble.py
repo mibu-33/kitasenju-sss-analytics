@@ -294,7 +294,7 @@ def main():
     proxy_data=load("public/machine_cluster_results.json") if proxy_file.exists() else None
     proxy_by_label={}
     if proxy_data and proxy_data.get("forecast",{}).get("date")==target:
-        for item in proxy_data["forecast"]["top20"]:
+        for item in proxy_data["forecast"].get("ranked_all",proxy_data["forecast"]["top20"]):
             label=canonical_machine(item["machine"])
             proxy_by_label[label]=max(proxy_by_label.get(label,0.),
                                      float(item["cluster_proxy_probability"]))
