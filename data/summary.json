@@ -1294,5 +1294,14 @@
     "wins": 149,
     "count": 451,
     "source": "slo-navi-derived"
+  },
+  {
+    "date": "2026-11-29",
+    "avg_diff": -69.9,
+    "avg_games": 4368.8,
+    "win_rate": 36.14,
+    "wins": 163,
+    "count": 451,
+    "source": "slo-navi-derived"
   }
 ]
