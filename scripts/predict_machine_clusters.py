@@ -238,6 +238,7 @@ def main():
       "holdout":{"selected":tests[selected],"models":tests},
       "forecast":{"date":live[0]["date"],"latest_source":max(source),
                   "refit_through":max(source),"top20":forecast[:20],
+                  "ranked_all":forecast,
                   "all_machine_count":len(forecast)},
       "warnings":["This predicts high-output machine CLUSTERS; cannot certify full-6 or all-rainbow.",
                   "Past performance on source reports must be evaluated separately.",
