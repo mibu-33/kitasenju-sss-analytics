@@ -222,6 +222,66 @@ def candidate_floor_machines():
         bymachine[label].append(int(seat["number"]))
     return dict(bymachine),floor
 
+def x_announced_rotation(target,bymachine):
+    """Only apply explicitly dated pre-target promotion, never month-end backfilled posts."""
+    f=ROOT/"public/reference/x_rotation_announcements_2026.json"
+    if not f.exists():
+        return {"active":False,"groups":[],"machine_group_ids":{},"seat_group_ids":{},"photos":[]}
+    src=load("public/reference/x_rotation_announcements_2026.json")
+    previous=(date.fromisoformat(target)-timedelta(days=1)).isoformat()
+    periods=[x for x in src.get("periods",[]) if x["start"]<=target<=x["end"]
+             and x.get("available_from") and x["available_from"]<=previous]
+    if not periods:
+        return {"active":False,"groups":[],"machine_group_ids":{},"seat_group_ids":{},
+                "photos":[],"note":"No independently timestamped historical promo is admitted"}
+    selected=periods[-1]
+    wanted=set(selected["group_ids"])
+    bynum={int(n):m for m,nums in bymachine.items() for n in nums}
+    all_seats=load("data/floor_inventory.json")["seats"]
+    num_machine={int(s["number"]):canonical_machine(s["machine"]) for s in all_seats}
+    areas=load("data/areas.json")
+    zones=defaultdict(set)
+    for a in areas:
+        if a.get("zone") in ("blue","purple"):
+            zones[a["zone"]].add(int(a["number"]))
+    results=[]
+    machine_groups=defaultdict(list)
+    seat_groups=defaultdict(list)
+    for group in src["rotation_groups"]:
+        if group["id"] not in wanted:
+            continue
+        if "match_machine" in group:
+            nums=sorted(bymachine.get(group["match_machine"],[]))
+            # Can be empty if the current inventory has changed since X was posted.
+        else:
+            zone=group["match_zone"]
+            nums=sorted(zones.get(zone,set()) & set(num_machine))
+        for num in nums:
+            seat_groups[num].append(group["id"])
+            if num in bynum:
+                machine_groups[bynum[num]].append(group["id"])
+        results.append({
+            "id":group["id"],"name":group["name"],
+            "kind":"named_machine" if "match_machine" in group else "area_pool",
+            "numbers":nums,"seat_count":len(nums),
+            "not_guaranteed_winner":True,
+        })
+    photo=[x for x in src.get("photo_evidence",[])
+           if x.get("category") in ("daily_recommendations","rotation_advertisement")
+           and (not x.get("published_at_jst") or x["published_at_jst"][:10]<=previous)]
+    return {
+        "active":True,"campaign":selected["name"],"campaign_from":selected["start"],
+        "campaign_through":selected["end"],"available_from":selected["available_from"],
+        "groups":results,
+        "machine_group_ids":{k:sorted(set(v)) for k,v in machine_groups.items()},
+        "seat_group_ids":{str(k):sorted(set(v)) for k,v in seat_groups.items()},
+        "photos":[{"id":x["id"],"image_url":x["image_url"],
+                   "kind":x["category"],"source_post":x.get("source_post")}
+                  for x in photo],
+        "note":"ROSTER candidates only: none of these groups is guaranteed to be a daily winning target; 11/30 posters do not retroactively enter old tests"
+    }
+
+
 def physical_runs():
     rows=load("data/areas.json")
     corridors=defaultdict(list)
@@ -308,6 +368,8 @@ def main():
         if not seen_values or label not in seen_m:
             return 0.
         return 100.*sum(x<=seen_m[label]["score"] for x in seen_values)/len(seen_values)
+    announcement=x_announced_rotation(target,bymachine)
+    announced_m=announcement["machine_group_ids"]
     stage1=[]
     for name,nums in bymachine.items():
         if len(nums)<2:continue
@@ -320,8 +382,15 @@ def main():
                              .25*report_percentile(name)+5.*strong_overlap)
         else:
             idx=sigmoid_rank(17*base+(3 if previous else 0)+12*strong_overlap)
+        announced=announced_m.get(name,[])
+        # Hypothesis-only prospective bonus, NOT calibrated or validated on prior data:
+        # named machine is stronger evidence of eligibility than a broad area.
+        promo_bonus=18. if any(g in ("vvv","vvv2","karakuri","karakuri2") for g in announced) else 8. if announced else 0.
+        idx=sigmoid_rank(idx+promo_bonus)
         stage1.append({"machine_label":name,"seat_count":len(nums),"numbers":sorted(nums),
                        "score_index":round2(idx),
+                       "x_announced_rotation_group_ids":announced,
+                       "x_roster_bonus":promo_bonus,
                        "machine_cluster_proxy_probability":round(proxy_by_label[name],5) if name in proxy_by_label else None,
                        "prior_report_count":len(hist_m.get(name,[])),
                        "latest_report":hist_m[name][-1] if hist_m.get(name) else None,
@@ -428,6 +497,16 @@ def main():
             "note":"Independent output-proxy ranking test, not a validated test of the final blended rotation ranking"
         },
         "forecast":{
+            "x_announcement":{
+                "active":announcement["active"],
+                "campaign":announcement.get("campaign"),
+                "campaign_from":announcement.get("campaign_from"),
+                "campaign_through":announcement.get("campaign_through"),
+                "groups":announcement["groups"],
+                "photos":announcement["photos"],
+                "note":announcement["note"],
+                "ranking_bonus_policy":"Named rotation candidate group +18 index pts; broad area +8. Prospective exploratory adjustment; NOT holdout validated.",
+            },
             "machine_top20":stage1[:20],
             "column_top20":stage2[:20],
             "physical_run_top20":runs[:20],
@@ -447,10 +526,12 @@ def main():
             "Physical adjacency is only verified for 1F silver rows observed November 4; column numbers elsewhere are not assumed adjacent.",
             "The strict-A model published only Top20; missing strict-A probability is neutral and ranking cannot be treated as a full calibrated ensemble.",
             "The prospective 70/25/5 cluster/rotation/strict blend was designed after older reported holdouts and has NOT been independently evaluated.",
-            "Machine and column model selection used very few validation dates. Holdout is exploratory, and independent December testing is required."
+            "Machine and column model selection used very few validation dates. Holdout is exploratory, and independent December testing is required.",
+            "X rotation pool is evidence of eligibility, not proof of per-day selection. Promo bonuses applied prospectively and have NOT been backtested."
         ],
         "provenance":["public/reference/suika_rainbow_2026_11.json",
                       "public/machine_cluster_results.json",
+                      "public/reference/x_rotation_announcements_2026.json",
                       "data/placement_evidence.json",
                       "data/floor_inventory.json","data/areas.json",
                       "public/strict_model_results.json"]
