@@ -1,0 +1,2184 @@
+{
+  "schema": 1,
+  "generated_at_jst": "2026-11-30T17:10:56+09:00",
+  "source_days": 145,
+  "accepted_days": 144,
+  "excluded_source_days": [
+    "2026-07-21"
+  ],
+  "last_source_date": "2026-11-29",
+  "strict_A": {
+    "min_games": 6000,
+    "min_diff": 1500,
+    "definition": "Same-day output proxy; no setting 6 certification"
+  },
+  "reported_machine_rotation": {
+    "days": 28,
+    "from": "2026-11-01",
+    "to": "2026-11-28",
+    "distinct_machine_labels": 27,
+    "machine_histories": [
+      {
+        "machine_label": "化物語",
+        "dates": [
+          "2026-11-06",
+          "2026-11-07",
+          "2026-11-11",
+          "2026-11-20"
+        ],
+        "count": 4,
+        "gap_days": [
+          1,
+          4,
+          9
+        ],
+        "last_reported": "2026-11-20",
+        "days_since_last": 8
+      },
+      {
+        "machine_label": "防振り",
+        "dates": [
+          "2026-11-07",
+          "2026-11-14",
+          "2026-11-21"
+        ],
+        "count": 3,
+        "gap_days": [
+          7,
+          7
+        ],
+        "last_reported": "2026-11-21",
+        "days_since_last": 7
+      },
+      {
+        "machine_label": "かぐや",
+        "dates": [
+          "2026-11-18",
+          "2026-11-26"
+        ],
+        "count": 2,
+        "gap_days": [
+          8
+        ],
+        "last_reported": "2026-11-26",
+        "days_since_last": 2
+      },
+      {
+        "machine_label": "かのかり",
+        "dates": [
+          "2026-11-08",
+          "2026-11-23"
+        ],
+        "count": 2,
+        "gap_days": [
+          15
+        ],
+        "last_reported": "2026-11-23",
+        "days_since_last": 5
+      },
+      {
+        "machine_label": "からくり",
+        "dates": [
+          "2026-11-01",
+          "2026-11-21"
+        ],
+        "count": 2,
+        "gap_days": [
+          20
+        ],
+        "last_reported": "2026-11-21",
+        "days_since_last": 7
+      },
+      {
+        "machine_label": "ゾンサガ",
+        "dates": [
+          "2026-11-11",
+          "2026-11-15"
+        ],
+        "count": 2,
+        "gap_days": [
+          4
+        ],
+        "last_reported": "2026-11-15",
+        "days_since_last": 13
+      },
+      {
+        "machine_label": "喰霊零",
+        "dates": [
+          "2026-11-26",
+          "2026-11-27"
+        ],
+        "count": 2,
+        "gap_days": [
+          1
+        ],
+        "last_reported": "2026-11-27",
+        "days_since_last": 1
+      },
+      {
+        "machine_label": "青ブタ",
+        "dates": [
+          "2026-11-01",
+          "2026-11-02"
+        ],
+        "count": 2,
+        "gap_days": [
+          1
+        ],
+        "last_reported": "2026-11-02",
+        "days_since_last": 26
+      },
+      {
+        "machine_label": "からくり2",
+        "dates": [
+          "2026-11-21"
+        ],
+        "count": 1,
+        "gap_days": [],
+        "last_reported": "2026-11-21",
+        "days_since_last": 7
+      },
+      {
+        "machine_label": "とある2",
+        "dates": [
+          "2026-11-22"
+        ],
+        "count": 1,
+        "gap_days": [],
+        "last_reported": "2026-11-22",
+        "days_since_last": 6
+      },
+      {
+        "machine_label": "とんスキ",
+        "dates": [
+          "2026-11-12"
+        ],
+        "count": 1,
+        "gap_days": [],
+        "last_reported": "2026-11-12",
+        "days_since_last": 16
+      },
+      {
+        "machine_label": "やじきた",
+        "dates": [
+          "2026-11-09"
+        ],
+        "count": 1,
+        "gap_days": [],
+        "last_reported": "2026-11-09",
+        "days_since_last": 19
+      },
+      {
+        "machine_label": "アズレン",
+        "dates": [
+          "2026-11-28"
+        ],
+        "count": 1,
+        "gap_days": [],
+        "last_reported": "2026-11-28",
+        "days_since_last": 0
+      },
+      {
+        "machine_label": "パリピ",
+        "dates": [
+          "2026-11-24"
+        ],
+        "count": 1,
+        "gap_days": [],
+        "last_reported": "2026-11-24",
+        "days_since_last": 4
+      },
+      {
+        "machine_label": "マイV",
+        "dates": [
+          "2026-11-24"
+        ],
+        "count": 1,
+        "gap_days": [],
+        "last_reported": "2026-11-24",
+        "days_since_last": 4
+      },
+      {
+        "machine_label": "マイVI",
+        "dates": [
+          "2026-11-24"
+        ],
+        "count": 1,
+        "gap_days": [],
+        "last_reported": "2026-11-24",
+        "days_since_last": 4
+      },
+      {
+        "machine_label": "ライズ",
+        "dates": [
+          "2026-11-16"
+        ],
+        "count": 1,
+        "gap_days": [],
+        "last_reported": "2026-11-16",
+        "days_since_last": 12
+      },
+      {
+        "machine_label": "リオ2",
+        "dates": [
+          "2026-11-10"
+        ],
+        "count": 1,
+        "gap_days": [],
+        "last_reported": "2026-11-10",
+        "days_since_last": 18
+      },
+      {
+        "machine_label": "レビュスタ",
+        "dates": [
+          "2026-11-17"
+        ],
+        "count": 1,
+        "gap_days": [],
+        "last_reported": "2026-11-17",
+        "days_since_last": 11
+      },
+      {
+        "machine_label": "ワタスタ",
+        "dates": [
+          "2026-11-25"
+        ],
+        "count": 1,
+        "gap_days": [],
+        "last_reported": "2026-11-25",
+        "days_since_last": 3
+      },
+      {
+        "machine_label": "七つま",
+        "dates": [
+          "2026-11-19"
+        ],
+        "count": 1,
+        "gap_days": [],
+        "last_reported": "2026-11-19",
+        "days_since_last": 9
+      },
+      {
+        "machine_label": "吉宗",
+        "dates": [
+          "2026-11-03"
+        ],
+        "count": 1,
+        "gap_days": [],
+        "last_reported": "2026-11-03",
+        "days_since_last": 25
+      },
+      {
+        "machine_label": "戦コレ6",
+        "dates": [
+          "2026-11-05"
+        ],
+        "count": 1,
+        "gap_days": [],
+        "last_reported": "2026-11-05",
+        "days_since_last": 23
+      },
+      {
+        "machine_label": "攻殻",
+        "dates": [
+          "2026-11-21"
+        ],
+        "count": 1,
+        "gap_days": [],
+        "last_reported": "2026-11-21",
+        "days_since_last": 7
+      },
+      {
+        "machine_label": "新鬼3",
+        "dates": [
+          "2026-11-13"
+        ],
+        "count": 1,
+        "gap_days": [],
+        "last_reported": "2026-11-13",
+        "days_since_last": 15
+      },
+      {
+        "machine_label": "東リベ",
+        "dates": [
+          "2026-11-04"
+        ],
+        "count": 1,
+        "gap_days": [],
+        "last_reported": "2026-11-04",
+        "days_since_last": 24
+      },
+      {
+        "machine_label": "獣王",
+        "dates": [
+          "2026-11-23"
+        ],
+        "count": 1,
+        "gap_days": [],
+        "last_reported": "2026-11-23",
+        "days_since_last": 5
+      }
+    ],
+    "adjacent_comparable_dates": 27,
+    "same_machine_next_day_cases": [
+      {
+        "previous": "2026-11-01",
+        "date": "2026-11-02",
+        "machines": [
+          "青ブタ"
+        ]
+      },
+      {
+        "previous": "2026-11-06",
+        "date": "2026-11-07",
+        "machines": [
+          "化物語"
+        ]
+      },
+      {
+        "previous": "2026-11-26",
+        "date": "2026-11-27",
+        "machines": [
+          "喰霊零"
+        ]
+      }
+    ],
+    "caveat": "Reported all-rainbow machines, NOT confirmed setting 6. The candidate installation universe is not known on every date."
+  },
+  "reported_columns": {
+    "reports": 45,
+    "report_dates": 13,
+    "kind_counts": {
+      "vertical": 30,
+      "horizontal": 11,
+      "consecutive": 4
+    },
+    "same_group_reappearances": [
+      {
+        "kind": "vertical",
+        "numbers": [
+          655,
+          662,
+          683
+        ],
+        "dates": [
+          "2026-09-22",
+          "2026-09-26",
+          "2026-10-10",
+          "2026-10-31"
+        ],
+        "count": 4,
+        "elapsed_days": [
+          4,
+          14,
+          21
+        ]
+      },
+      {
+        "kind": "vertical",
+        "numbers": [
+          5,
+          32,
+          39,
+          63
+        ],
+        "dates": [
+          "2026-10-31",
+          "2026-11-21"
+        ],
+        "count": 2,
+        "elapsed_days": [
+          21
+        ]
+      },
+      {
+        "kind": "vertical",
+        "numbers": [
+          10,
+          27,
+          44
+        ],
+        "dates": [
+          "2026-09-06",
+          "2026-11-10"
+        ],
+        "count": 2,
+        "elapsed_days": [
+          65
+        ]
+      },
+      {
+        "kind": "vertical",
+        "numbers": [
+          117,
+          134,
+          147,
+          156,
+          169,
+          186,
+          197,
+          212,
+          225
+        ],
+        "dates": [
+          "2026-09-06",
+          "2026-11-16"
+        ],
+        "count": 2,
+        "elapsed_days": [
+          71
+        ]
+      },
+      {
+        "kind": "vertical",
+        "numbers": [
+          118,
+          133,
+          148,
+          155,
+          170,
+          185,
+          198,
+          211,
+          226
+        ],
+        "dates": [
+          "2026-11-06",
+          "2026-11-26"
+        ],
+        "count": 2,
+        "elapsed_days": [
+          20
+        ]
+      }
+    ],
+    "date_by_date": [
+      {
+        "date": "2026-09-06",
+        "kind": "vertical",
+        "floor": "1F",
+        "zone": "red",
+        "label": "赤・メイン通路側9列目",
+        "numbers": [
+          117,
+          134,
+          147,
+          156,
+          169,
+          186,
+          197,
+          212,
+          225
+        ],
+        "seat_count": 9,
+        "observed_seats": 9,
+        "strict_A_count": 2,
+        "strict_A_rate_pct": 22.22,
+        "average_diff": -455.0,
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-09-06",
+        "kind": "vertical",
+        "floor": "1F",
+        "zone": "silver",
+        "label": "銀・メイン通路側9列目",
+        "numbers": [
+          10,
+          27,
+          44
+        ],
+        "seat_count": 3,
+        "observed_seats": 3,
+        "strict_A_count": 0,
+        "strict_A_rate_pct": 0.0,
+        "average_diff": -213.0,
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-09-06",
+        "kind": "vertical",
+        "floor": "2F",
+        "zone": "gold",
+        "label": "金・紫エリア側9列目",
+        "numbers": [
+          605,
+          619,
+          626
+        ],
+        "seat_count": 3,
+        "observed_seats": 3,
+        "strict_A_count": 0,
+        "strict_A_rate_pct": 0.0,
+        "average_diff": -2632.3,
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-09-06",
+        "kind": "horizontal",
+        "floor": "2F",
+        "zone": "gold",
+        "label": "金・659～672番の横列",
+        "numbers": [
+          659,
+          660,
+          661,
+          662,
+          663,
+          664,
+          665,
+          666,
+          667,
+          668,
+          669,
+          670,
+          671,
+          672
+        ],
+        "seat_count": 14,
+        "observed_seats": 14,
+        "strict_A_count": 3,
+        "strict_A_rate_pct": 21.43,
+        "average_diff": 3016.0,
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-09-12",
+        "kind": "vertical",
+        "floor": "1F",
+        "zone": "silver",
+        "label": "銀・列番号未掲載",
+        "numbers": [
+          7,
+          30,
+          41,
+          61
+        ],
+        "seat_count": 4,
+        "observed_seats": 4,
+        "strict_A_count": 0,
+        "strict_A_rate_pct": 0.0,
+        "average_diff": 4536.2,
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-09-12",
+        "kind": "vertical",
+        "floor": "1F",
+        "zone": "red",
+        "label": "赤・列番号未掲載",
+        "numbers": [
+          122,
+          129,
+          174,
+          181,
+          200,
+          207,
+          230
+        ],
+        "seat_count": 7,
+        "observed_seats": 7,
+        "strict_A_count": 0,
+        "strict_A_rate_pct": 0.0,
+        "average_diff": 602.9,
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-09-12",
+        "kind": "vertical",
+        "floor": "2F",
+        "zone": "gold",
+        "label": "金・列番号未掲載",
+        "numbers": [
+          649,
+          668,
+          677
+        ],
+        "seat_count": 3,
+        "observed_seats": 3,
+        "strict_A_count": 1,
+        "strict_A_rate_pct": 33.33,
+        "average_diff": 802.3,
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-09-22",
+        "kind": "vertical",
+        "floor": "2F",
+        "zone": "gold",
+        "label": "金・トイレ階段側4列目",
+        "numbers": [
+          655,
+          662,
+          683
+        ],
+        "seat_count": 3,
+        "observed_seats": 3,
+        "strict_A_count": 1,
+        "strict_A_rate_pct": 33.33,
+        "average_diff": 3236.7,
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-09-26",
+        "kind": "horizontal",
+        "floor": "1F",
+        "zone": "green",
+        "label": "緑・248～254番の横列",
+        "numbers": [
+          248,
+          249,
+          250,
+          251,
+          252,
+          253,
+          254
+        ],
+        "seat_count": 7,
+        "observed_seats": 7,
+        "strict_A_count": 0,
+        "strict_A_rate_pct": 0.0,
+        "average_diff": 421.9,
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-09-26",
+        "kind": "vertical",
+        "floor": "1F",
+        "zone": "red",
+        "label": "赤・列番号未掲載",
+        "numbers": [
+          112,
+          139,
+          142,
+          161,
+          164,
+          191,
+          217,
+          220
+        ],
+        "seat_count": 8,
+        "observed_seats": 8,
+        "strict_A_count": 5,
+        "strict_A_rate_pct": 62.5,
+        "average_diff": 2882.8,
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-09-26",
+        "kind": "vertical",
+        "floor": "2F",
+        "zone": "gold",
+        "label": "金・列番号未掲載",
+        "numbers": [
+          655,
+          662,
+          683
+        ],
+        "seat_count": 3,
+        "observed_seats": 3,
+        "strict_A_count": 1,
+        "strict_A_rate_pct": 33.33,
+        "average_diff": 8189.7,
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-10-10",
+        "kind": "vertical",
+        "floor": "1F",
+        "zone": "red",
+        "label": "赤・列番号未掲載",
+        "numbers": [
+          114,
+          137,
+          144,
+          159,
+          166,
+          189,
+          194,
+          215,
+          222
+        ],
+        "seat_count": 9,
+        "observed_seats": 9,
+        "strict_A_count": 2,
+        "strict_A_rate_pct": 22.22,
+        "average_diff": 631.0,
+        "source_url": "https://note.com/akb_sss_shisa/n/ne73b4776ebca",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-10-10",
+        "kind": "vertical",
+        "floor": "2F",
+        "zone": "gold",
+        "label": "金・列番号未掲載",
+        "numbers": [
+          655,
+          662,
+          683
+        ],
+        "seat_count": 3,
+        "observed_seats": 3,
+        "strict_A_count": 1,
+        "strict_A_rate_pct": 33.33,
+        "average_diff": 4493.0,
+        "source_url": "https://note.com/akb_sss_shisa/n/ne73b4776ebca",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-10-10",
+        "kind": "horizontal",
+        "floor": "1F",
+        "zone": "unknown",
+        "label": "1F・53～65番の横列",
+        "numbers": [
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65
+        ],
+        "seat_count": 13,
+        "observed_seats": 13,
+        "strict_A_count": 8,
+        "strict_A_rate_pct": 61.54,
+        "average_diff": 3555.3,
+        "source_url": "https://note.com/akb_sss_shisa/n/ne73b4776ebca",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-10-10",
+        "kind": "horizontal",
+        "floor": "2F",
+        "zone": "gold",
+        "label": "金・716～720番の横列",
+        "numbers": [
+          716,
+          717,
+          718,
+          719,
+          720
+        ],
+        "seat_count": 5,
+        "observed_seats": 5,
+        "strict_A_count": 1,
+        "strict_A_rate_pct": 20.0,
+        "average_diff": -82.8,
+        "source_url": "https://note.com/akb_sss_shisa/n/ne73b4776ebca",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-10-31",
+        "kind": "vertical",
+        "floor": "1F",
+        "zone": "silver",
+        "label": "銀・入口側5列目",
+        "numbers": [
+          5,
+          32,
+          39,
+          63
+        ],
+        "seat_count": 4,
+        "observed_seats": 4,
+        "strict_A_count": 0,
+        "strict_A_rate_pct": 0.0,
+        "average_diff": 2661.2,
+        "source_url": "https://note.com/akb_sss_shisa/n/ne73b4776ebca",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-10-31",
+        "kind": "vertical",
+        "floor": "1F",
+        "zone": "red",
+        "label": "赤・メイン通路側3列目",
+        "numbers": [
+          123,
+          128,
+          175,
+          180,
+          201,
+          206,
+          231
+        ],
+        "seat_count": 7,
+        "observed_seats": 7,
+        "strict_A_count": 3,
+        "strict_A_rate_pct": 42.86,
+        "average_diff": 1080.7,
+        "source_url": "https://note.com/akb_sss_shisa/n/ne73b4776ebca",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-10-31",
+        "kind": "vertical",
+        "floor": "2F",
+        "zone": "gold",
+        "label": "金・紫エリア側7列目",
+        "numbers": [
+          607,
+          617,
+          628
+        ],
+        "seat_count": 3,
+        "observed_seats": 3,
+        "strict_A_count": 1,
+        "strict_A_rate_pct": 33.33,
+        "average_diff": 6908.7,
+        "source_url": "https://note.com/akb_sss_shisa/n/ne73b4776ebca",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-10-31",
+        "kind": "vertical",
+        "floor": "2F",
+        "zone": "gold",
+        "label": "金・トイレ階段側4列目",
+        "numbers": [
+          655,
+          662,
+          683
+        ],
+        "seat_count": 3,
+        "observed_seats": 3,
+        "strict_A_count": 0,
+        "strict_A_rate_pct": 0.0,
+        "average_diff": -2638.3,
+        "source_url": "https://note.com/akb_sss_shisa/n/ne73b4776ebca",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-10-31",
+        "kind": "horizontal",
+        "floor": "2F",
+        "zone": "gold",
+        "label": "金・695～702番の横列",
+        "numbers": [
+          695,
+          696,
+          697,
+          698,
+          699,
+          700,
+          701,
+          702
+        ],
+        "seat_count": 8,
+        "observed_seats": 8,
+        "strict_A_count": 3,
+        "strict_A_rate_pct": 37.5,
+        "average_diff": 572.9,
+        "source_url": "https://note.com/akb_sss_shisa/n/ne73b4776ebca",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-10-31",
+        "kind": "consecutive",
+        "floor": "1F",
+        "zone": "green",
+        "label": "緑・252～259番の8連番",
+        "numbers": [
+          252,
+          253,
+          254,
+          255,
+          256,
+          257,
+          258,
+          259
+        ],
+        "seat_count": 8,
+        "observed_seats": 8,
+        "strict_A_count": 1,
+        "strict_A_rate_pct": 12.5,
+        "average_diff": 1748.9,
+        "source_url": "https://note.com/akb_sss_shisa/n/ne73b4776ebca",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-09-21",
+        "kind": "consecutive",
+        "floor": "1F",
+        "zone": "silver",
+        "label": "銀・8～10番の3連番",
+        "numbers": [
+          8,
+          9,
+          10
+        ],
+        "seat_count": 3,
+        "observed_seats": 3,
+        "strict_A_count": 0,
+        "strict_A_rate_pct": 0.0,
+        "average_diff": 617.0,
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-09-21",
+        "kind": "consecutive",
+        "floor": "2F",
+        "zone": "purple",
+        "label": "紫・758～760番の3連番",
+        "numbers": [
+          758,
+          759,
+          760
+        ],
+        "seat_count": 3,
+        "observed_seats": 3,
+        "strict_A_count": 0,
+        "strict_A_rate_pct": 0.0,
+        "average_diff": 1975.7,
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-09-22",
+        "kind": "consecutive",
+        "floor": "2F",
+        "zone": "purple",
+        "label": "紫・753～755番の3連番",
+        "numbers": [
+          753,
+          754,
+          755
+        ],
+        "seat_count": 3,
+        "observed_seats": 3,
+        "strict_A_count": 0,
+        "strict_A_rate_pct": 0.0,
+        "average_diff": -958.7,
+        "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-11-06",
+        "kind": "vertical",
+        "floor": "1F",
+        "zone": "silver",
+        "label": "銀・縦列①",
+        "numbers": [
+          9,
+          28,
+          43,
+          59
+        ],
+        "seat_count": 4,
+        "observed_seats": 4,
+        "strict_A_count": 0,
+        "strict_A_rate_pct": 0.0,
+        "average_diff": 1288.0,
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "source_type": "secondary-summarized-2026-11-06-answer-check",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-11-06",
+        "kind": "vertical",
+        "floor": "1F",
+        "zone": "red",
+        "label": "赤・縦列②",
+        "numbers": [
+          118,
+          133,
+          148,
+          155,
+          170,
+          185,
+          198,
+          211,
+          226
+        ],
+        "seat_count": 9,
+        "observed_seats": 9,
+        "strict_A_count": 4,
+        "strict_A_rate_pct": 44.44,
+        "average_diff": 4391.8,
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "source_type": "secondary-summarized-2026-11-06-answer-check",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-11-06",
+        "kind": "vertical",
+        "floor": "2F",
+        "zone": "gold",
+        "label": "金・縦列③",
+        "numbers": [
+          605,
+          619,
+          629
+        ],
+        "seat_count": 3,
+        "observed_seats": 3,
+        "strict_A_count": 0,
+        "strict_A_rate_pct": 0.0,
+        "average_diff": 1573.0,
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "source_type": "secondary-summarized-2026-11-06-answer-check",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-11-10",
+        "kind": "horizontal",
+        "floor": "1F",
+        "zone": "red",
+        "label": "赤・141〜151番の横列",
+        "numbers": [
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151
+        ],
+        "seat_count": 11,
+        "observed_seats": 11,
+        "strict_A_count": 4,
+        "strict_A_rate_pct": 36.36,
+        "average_diff": 1431.7,
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-11-10",
+        "kind": "horizontal",
+        "floor": "2F",
+        "zone": "gold",
+        "label": "金・732〜741番の横列",
+        "numbers": [
+          732,
+          733,
+          734,
+          735,
+          736,
+          737,
+          738,
+          739,
+          740,
+          741
+        ],
+        "seat_count": 10,
+        "observed_seats": 10,
+        "strict_A_count": 0,
+        "strict_A_rate_pct": 0.0,
+        "average_diff": 558.1,
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-11-10",
+        "kind": "vertical",
+        "floor": "1F",
+        "zone": "silver",
+        "label": "銀・10/27/44の縦列",
+        "numbers": [
+          10,
+          27,
+          44
+        ],
+        "seat_count": 3,
+        "observed_seats": 3,
+        "strict_A_count": 0,
+        "strict_A_rate_pct": 0.0,
+        "average_diff": 4841.0,
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-11-10",
+        "kind": "vertical",
+        "floor": "2F",
+        "zone": "gold",
+        "label": "金・610/614/631の縦列",
+        "numbers": [
+          610,
+          614,
+          631
+        ],
+        "seat_count": 3,
+        "observed_seats": 3,
+        "strict_A_count": 0,
+        "strict_A_rate_pct": 0.0,
+        "average_diff": 2429.3,
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-11-16",
+        "kind": "vertical",
+        "floor": "1F",
+        "zone": "silver",
+        "label": "銀・メイン通路側2列目",
+        "numbers": [
+          17,
+          20,
+          51,
+          54
+        ],
+        "seat_count": 4,
+        "observed_seats": 4,
+        "strict_A_count": 1,
+        "strict_A_rate_pct": 25.0,
+        "average_diff": -383.5,
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-11-16",
+        "kind": "vertical",
+        "floor": "2F",
+        "zone": "gold",
+        "label": "金・トイレ階段側12列目",
+        "numbers": [
+          647,
+          670,
+          675
+        ],
+        "seat_count": 3,
+        "observed_seats": 3,
+        "strict_A_count": 0,
+        "strict_A_rate_pct": 0.0,
+        "average_diff": -1624.3,
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-11-16",
+        "kind": "horizontal",
+        "floor": "1F",
+        "zone": "red",
+        "label": "赤・152〜162番の横列",
+        "numbers": [
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162
+        ],
+        "seat_count": 11,
+        "observed_seats": 11,
+        "strict_A_count": 1,
+        "strict_A_rate_pct": 9.09,
+        "average_diff": 1970.2,
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-11-16",
+        "kind": "vertical",
+        "floor": "1F",
+        "zone": "red",
+        "label": "赤・カウンター側7列目（既存9列目報告と同一台番号群、位置表現不一致）",
+        "numbers": [
+          117,
+          134,
+          147,
+          156,
+          169,
+          186,
+          197,
+          212,
+          225
+        ],
+        "seat_count": 9,
+        "observed_seats": 9,
+        "strict_A_count": 3,
+        "strict_A_rate_pct": 33.33,
+        "average_diff": 1780.8,
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-11-20",
+        "kind": "vertical",
+        "floor": "1F",
+        "zone": "silver",
+        "label": "銀エリア・縦列（列番号未掲載）",
+        "numbers": [
+          11,
+          26,
+          45
+        ],
+        "seat_count": 3,
+        "observed_seats": 3,
+        "strict_A_count": 0,
+        "strict_A_rate_pct": 0.0,
+        "average_diff": 2549.3,
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-11-20",
+        "kind": "horizontal",
+        "floor": "2F",
+        "zone": "gold",
+        "label": "金エリア・横列 636〜639",
+        "numbers": [
+          636,
+          637,
+          638,
+          639
+        ],
+        "seat_count": 4,
+        "observed_seats": 4,
+        "strict_A_count": 1,
+        "strict_A_rate_pct": 25.0,
+        "average_diff": -143.5,
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-11-20",
+        "kind": "horizontal",
+        "floor": "2F",
+        "zone": "purple",
+        "label": "紫エリア・横列 742〜748（既存紫Aの部分列）",
+        "numbers": [
+          742,
+          743,
+          744,
+          745,
+          746,
+          747,
+          748
+        ],
+        "seat_count": 7,
+        "observed_seats": 7,
+        "strict_A_count": 2,
+        "strict_A_rate_pct": 28.57,
+        "average_diff": 1079.9,
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-11-21",
+        "kind": "horizontal",
+        "floor": "2F",
+        "zone": "gold",
+        "label": "金・横列（673〜686）",
+        "numbers": [
+          673,
+          674,
+          675,
+          676,
+          677,
+          678,
+          679,
+          680,
+          681,
+          682,
+          683,
+          684,
+          685,
+          686
+        ],
+        "seat_count": 14,
+        "observed_seats": 14,
+        "strict_A_count": 2,
+        "strict_A_rate_pct": 14.29,
+        "average_diff": 5085.6,
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-11-21",
+        "kind": "vertical",
+        "floor": "1F",
+        "zone": "silver",
+        "label": "銀・縦列①（列位置未記載）",
+        "numbers": [
+          5,
+          32,
+          39,
+          63
+        ],
+        "seat_count": 4,
+        "observed_seats": 4,
+        "strict_A_count": 1,
+        "strict_A_rate_pct": 25.0,
+        "average_diff": 4686.5,
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-11-21",
+        "kind": "vertical",
+        "floor": "1F",
+        "zone": "red",
+        "label": "赤・縦列②（列位置未記載）",
+        "numbers": [
+          115,
+          136,
+          145,
+          158,
+          167,
+          188,
+          195,
+          214,
+          223
+        ],
+        "seat_count": 9,
+        "observed_seats": 9,
+        "strict_A_count": 4,
+        "strict_A_rate_pct": 44.44,
+        "average_diff": 3305.3,
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-11-21",
+        "kind": "vertical",
+        "floor": "2F",
+        "zone": "gold",
+        "label": "金・縦列③（列位置未記載）",
+        "numbers": [
+          604,
+          620,
+          625,
+          632
+        ],
+        "seat_count": 4,
+        "observed_seats": 4,
+        "strict_A_count": 1,
+        "strict_A_rate_pct": 25.0,
+        "average_diff": 2800.8,
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-11-26",
+        "kind": "vertical",
+        "floor": "1F",
+        "zone": "silver",
+        "label": "銀・出入口側3列目",
+        "numbers": [
+          3,
+          34,
+          37,
+          65
+        ],
+        "seat_count": 4,
+        "observed_seats": 4,
+        "strict_A_count": 1,
+        "strict_A_rate_pct": 25.0,
+        "average_diff": 9513.8,
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-11-26",
+        "kind": "vertical",
+        "floor": "1F",
+        "zone": "red",
+        "label": "赤・カウンター側8列目",
+        "numbers": [
+          118,
+          133,
+          148,
+          155,
+          170,
+          185,
+          198,
+          211,
+          226
+        ],
+        "seat_count": 9,
+        "observed_seats": 9,
+        "strict_A_count": 4,
+        "strict_A_rate_pct": 44.44,
+        "average_diff": 972.2,
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      },
+      {
+        "date": "2026-11-26",
+        "kind": "vertical",
+        "floor": "2F",
+        "zone": "gold",
+        "label": "金・トイレ・階段側7列目",
+        "numbers": [
+          652,
+          665,
+          680
+        ],
+        "seat_count": 3,
+        "observed_seats": 3,
+        "strict_A_count": 0,
+        "strict_A_rate_pct": 0.0,
+        "average_diff": -2036.3,
+        "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+        "source_type": "secondary-compiled-after-report",
+        "physical_order_verified": false
+      }
+    ],
+    "caveat": "These are third-party selected result reports, not a randomly sampled list or independent proof of a setting distribution. Exact physical seat order is not validated."
+  },
+  "publisher_numbered_runs": {
+    "source_classification": "publisher post-event reported sets; not independently confirmed settings",
+    "groups": [
+      {
+        "date": "2026-11-15",
+        "kind": "five_run",
+        "numbers": [
+          73,
+          74,
+          75,
+          76,
+          77
+        ],
+        "source_url": "https://www.sotwe.com/suicaa_melonn31",
+        "source_type": "publisher-numbered-post-event-answer-check",
+        "observed_seats": 5,
+        "strict_A_count": 2,
+        "average_diff": 1908.6
+      },
+      {
+        "date": "2026-11-15",
+        "kind": "five_run",
+        "numbers": [
+          703,
+          704,
+          705,
+          706,
+          707
+        ],
+        "source_url": "https://www.sotwe.com/suicaa_melonn31",
+        "source_type": "publisher-numbered-post-event-answer-check",
+        "observed_seats": 5,
+        "strict_A_count": 0,
+        "average_diff": 2249.0
+      },
+      {
+        "date": "2026-11-15",
+        "kind": "three_run",
+        "numbers": [
+          50,
+          51,
+          52
+        ],
+        "source_url": "https://www.sotwe.com/suicaa_melonn31",
+        "source_type": "publisher-numbered-post-event-answer-check",
+        "observed_seats": 3,
+        "strict_A_count": 0,
+        "average_diff": 1754.0
+      },
+      {
+        "date": "2026-11-15",
+        "kind": "three_run",
+        "numbers": [
+          177,
+          178,
+          179
+        ],
+        "source_url": "https://www.sotwe.com/suicaa_melonn31",
+        "source_type": "publisher-numbered-post-event-answer-check",
+        "observed_seats": 3,
+        "strict_A_count": 1,
+        "average_diff": 1783.3
+      },
+      {
+        "date": "2026-11-15",
+        "kind": "three_run",
+        "numbers": [
+          227,
+          228,
+          229
+        ],
+        "source_url": "https://www.sotwe.com/suicaa_melonn31",
+        "source_type": "publisher-numbered-post-event-answer-check",
+        "observed_seats": 3,
+        "strict_A_count": 2,
+        "average_diff": 1385.3
+      },
+      {
+        "date": "2026-11-15",
+        "kind": "three_run",
+        "numbers": [
+          244,
+          245,
+          246
+        ],
+        "source_url": "https://www.sotwe.com/suicaa_melonn31",
+        "source_type": "publisher-numbered-post-event-answer-check",
+        "observed_seats": 3,
+        "strict_A_count": 0,
+        "average_diff": 1431.0
+      },
+      {
+        "date": "2026-11-15",
+        "kind": "three_run",
+        "numbers": [
+          743,
+          744,
+          745
+        ],
+        "source_url": "https://www.sotwe.com/suicaa_melonn31",
+        "source_type": "publisher-numbered-post-event-answer-check",
+        "observed_seats": 3,
+        "strict_A_count": 0,
+        "average_diff": -347.7
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "two_run",
+        "numbers": [
+          53,
+          54
+        ],
+        "source_url": "https://www.sotwe.com/suicaa_melonn31",
+        "source_type": "publisher-numbered-post-event-answer-check",
+        "observed_seats": 2,
+        "strict_A_count": 1,
+        "average_diff": 5677.0
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "two_run",
+        "numbers": [
+          80,
+          81
+        ],
+        "source_url": "https://www.sotwe.com/suicaa_melonn31",
+        "source_type": "publisher-numbered-post-event-answer-check",
+        "observed_seats": 2,
+        "strict_A_count": 1,
+        "average_diff": 3696.0
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "two_run",
+        "numbers": [
+          182,
+          183
+        ],
+        "source_url": "https://www.sotwe.com/suicaa_melonn31",
+        "source_type": "publisher-numbered-post-event-answer-check",
+        "observed_seats": 2,
+        "strict_A_count": 0,
+        "average_diff": 1138.0
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "two_run",
+        "numbers": [
+          229,
+          230
+        ],
+        "source_url": "https://www.sotwe.com/suicaa_melonn31",
+        "source_type": "publisher-numbered-post-event-answer-check",
+        "observed_seats": 2,
+        "strict_A_count": 1,
+        "average_diff": 1377.0
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "two_run",
+        "numbers": [
+          254,
+          255
+        ],
+        "source_url": "https://www.sotwe.com/suicaa_melonn31",
+        "source_type": "publisher-numbered-post-event-answer-check",
+        "observed_seats": 2,
+        "strict_A_count": 1,
+        "average_diff": 765.0
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "two_run",
+        "numbers": [
+          622,
+          623
+        ],
+        "source_url": "https://www.sotwe.com/suicaa_melonn31",
+        "source_type": "publisher-numbered-post-event-answer-check",
+        "observed_seats": 2,
+        "strict_A_count": 0,
+        "average_diff": -1006.0
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "two_run",
+        "numbers": [
+          633,
+          634
+        ],
+        "source_url": "https://www.sotwe.com/suicaa_melonn31",
+        "source_type": "publisher-numbered-post-event-answer-check",
+        "observed_seats": 2,
+        "strict_A_count": 0,
+        "average_diff": -2773.0
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "two_run",
+        "numbers": [
+          655,
+          656
+        ],
+        "source_url": "https://www.sotwe.com/suicaa_melonn31",
+        "source_type": "publisher-numbered-post-event-answer-check",
+        "observed_seats": 2,
+        "strict_A_count": 0,
+        "average_diff": -250.0
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "two_run",
+        "numbers": [
+          677,
+          678
+        ],
+        "source_url": "https://www.sotwe.com/suicaa_melonn31",
+        "source_type": "publisher-numbered-post-event-answer-check",
+        "observed_seats": 2,
+        "strict_A_count": 0,
+        "average_diff": 1358.0
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "two_run",
+        "numbers": [
+          686,
+          687
+        ],
+        "source_url": "https://www.sotwe.com/suicaa_melonn31",
+        "source_type": "publisher-numbered-post-event-answer-check",
+        "observed_seats": 2,
+        "strict_A_count": 1,
+        "average_diff": 109.0
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "two_run",
+        "numbers": [
+          705,
+          706
+        ],
+        "source_url": "https://www.sotwe.com/suicaa_melonn31",
+        "source_type": "publisher-numbered-post-event-answer-check",
+        "observed_seats": 2,
+        "strict_A_count": 0,
+        "average_diff": -430.5
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "two_run",
+        "numbers": [
+          717,
+          718
+        ],
+        "source_url": "https://www.sotwe.com/suicaa_melonn31",
+        "source_type": "publisher-numbered-post-event-answer-check",
+        "observed_seats": 2,
+        "strict_A_count": 0,
+        "average_diff": -169.5
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "two_run",
+        "numbers": [
+          751,
+          752
+        ],
+        "source_url": "https://www.sotwe.com/suicaa_melonn31",
+        "source_type": "publisher-numbered-post-event-answer-check",
+        "observed_seats": 2,
+        "strict_A_count": 0,
+        "average_diff": 1788.0
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "two_run",
+        "numbers": [
+          2008,
+          2009
+        ],
+        "source_url": "https://www.sotwe.com/suicaa_melonn31",
+        "source_type": "publisher-numbered-post-event-answer-check",
+        "observed_seats": 2,
+        "strict_A_count": 1,
+        "average_diff": 150.5
+      }
+    ],
+    "counts": {
+      "five_run": 2,
+      "three_run": 5,
+      "two_run": 14
+    }
+  },
+  "physically_verified_corridors": [
+    {
+      "id": "1F|silver|銀1|上から1列目",
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "from_date": "2026-11-04",
+      "source": "on-site corridor order, not inferred from seat number"
+    },
+    {
+      "id": "1F|silver|銀2|上から2列目",
+      "numbers": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "from_date": "2026-11-04",
+      "source": "on-site corridor order, not inferred from seat number"
+    },
+    {
+      "id": "1F|silver|銀3|上から3列目",
+      "numbers": [
+        52,
+        51,
+        50,
+        49,
+        48,
+        47,
+        46,
+        45,
+        44,
+        43,
+        42,
+        41,
+        40,
+        39,
+        38,
+        37,
+        36
+      ],
+      "from_date": "2026-11-04",
+      "source": "on-site corridor order, not inferred from seat number"
+    },
+    {
+      "id": "1F|silver|銀4|上から4列目",
+      "numbers": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "from_date": "2026-11-04",
+      "source": "on-site corridor order, not inferred from seat number"
+    }
+  ],
+  "physical_neighbor_strict": {
+    "threshold": {
+      "min_games": 6000,
+      "min_diff": 1500
+    },
+    "observed_corridor_days": 104,
+    "observed_dates": 26,
+    "tested_corridors": 4,
+    "windows": {
+      "2": {
+        "windows": 1586,
+        "actual_all": 4,
+        "expected_all": 5.656,
+        "actual_majority": 4,
+        "expected_majority": 5.656,
+        "all_vs_shuffled_ratio": 0.707,
+        "majority_vs_shuffled_ratio": 0.707
+      },
+      "3": {
+        "windows": 1482,
+        "actual_all": 0,
+        "expected_all": 0.654,
+        "actual_majority": 10,
+        "expected_majority": 14.254,
+        "all_vs_shuffled_ratio": 0.0,
+        "majority_vs_shuffled_ratio": 0.702
+      },
+      "5": {
+        "windows": 1274,
+        "actual_all": 0,
+        "expected_all": 0.007,
+        "actual_majority": 1,
+        "expected_majority": 4.259,
+        "all_vs_shuffled_ratio": 0.0,
+        "majority_vs_shuffled_ratio": 0.235
+      }
+    },
+    "by_event_type": {
+      "0の日": {
+        "corridor_days": 8,
+        "actual_2run": 0,
+        "expected_2run": 0.154
+      },
+      "5の日": {
+        "corridor_days": 12,
+        "actual_2run": 0,
+        "expected_2run": 0.308
+      },
+      "6の日": {
+        "corridor_days": 12,
+        "actual_2run": 1,
+        "expected_2run": 0.615
+      },
+      "9の日": {
+        "corridor_days": 12,
+        "actual_2run": 0,
+        "expected_2run": 0.154
+      },
+      "その他": {
+        "corridor_days": 60,
+        "actual_2run": 3,
+        "expected_2run": 4.425
+      }
+    },
+    "null_model": "Shuffle labels WITHIN each verified corridor/day, preserving its number of hits. Analytic expected overlapping windows; NO significance claim.",
+    "caveat": "Only physically ordered 1F silver on-site rows are eligible; incomplete physical layout cannot be used to generalize to 451 seats. A is output proxy, not setting 6."
+  },
+  "physical_neighbor_loose": {
+    "threshold": {
+      "min_games": 4000,
+      "min_diff": 1500
+    },
+    "observed_corridor_days": 104,
+    "observed_dates": 26,
+    "tested_corridors": 4,
+    "windows": {
+      "2": {
+        "windows": 1586,
+        "actual_all": 25,
+        "expected_all": 23.096,
+        "actual_majority": 25,
+        "expected_majority": 23.096,
+        "all_vs_shuffled_ratio": 1.082,
+        "majority_vs_shuffled_ratio": 1.082
+      },
+      "3": {
+        "windows": 1482,
+        "actual_all": 3,
+        "expected_all": 2.952,
+        "actual_majority": 52,
+        "expected_majority": 58.162,
+        "all_vs_shuffled_ratio": 1.016,
+        "majority_vs_shuffled_ratio": 0.894
+      },
+      "5": {
+        "windows": 1274,
+        "actual_all": 0,
+        "expected_all": 0.018,
+        "actual_majority": 19,
+        "expected_majority": 20.542,
+        "all_vs_shuffled_ratio": 0.0,
+        "majority_vs_shuffled_ratio": 0.925
+      }
+    },
+    "by_event_type": {
+      "0の日": {
+        "corridor_days": 8,
+        "actual_2run": 3,
+        "expected_2run": 1.864
+      },
+      "5の日": {
+        "corridor_days": 12,
+        "actual_2run": 4,
+        "expected_2run": 3.394
+      },
+      "6の日": {
+        "corridor_days": 12,
+        "actual_2run": 2,
+        "expected_2run": 3.003
+      },
+      "9の日": {
+        "corridor_days": 12,
+        "actual_2run": 2,
+        "expected_2run": 1.71
+      },
+      "その他": {
+        "corridor_days": 60,
+        "actual_2run": 14,
+        "expected_2run": 13.125
+      }
+    },
+    "null_model": "Shuffle labels WITHIN each verified corridor/day, preserving its number of hits. Analytic expected overlapping windows; NO significance claim.",
+    "caveat": "Only physically ordered 1F silver on-site rows are eligible; incomplete physical layout cannot be used to generalize to 451 seats. A is output proxy, not setting 6."
+  },
+  "roundtable_reference": {
+    "source": [
+      "https://note.com/akb_sss_shisa/n/n3e70ef2c7bb4",
+      "https://note.com/akb_sss_shisa/n/na70db37e6fda",
+      "https://note.com/akb_sss_shisa/n/ne73b4776ebca",
+      "https://note.com/akb_sss_shisa/n/n41e9c59526b7"
+    ],
+    "daily_report_days": 81,
+    "metrics": {
+      "カバネリ": {
+        "n": 81,
+        "counts": {
+          "1001": 21,
+          "1002": 13,
+          "1003": 17,
+          "1004": 30
+        },
+        "adjacent_pairs": 76,
+        "repeat_pairs": 13,
+        "repeat_rate_pct": 17.11,
+        "random_repeat_pct": 25.0,
+        "first": "2026-09-01",
+        "last": "2026-11-28",
+        "walkforward": {
+          "baseline": {
+            "n": 67,
+            "hit": 16.75,
+            "accuracy_pct": 25.0,
+            "log_loss": 1.3863
+          },
+          "avoid_last": {
+            "n": 67,
+            "hit": 17,
+            "accuracy_pct": 25.37,
+            "log_loss": 1.3709
+          },
+          "recent14": {
+            "n": 67,
+            "hit": 21,
+            "accuracy_pct": 31.34,
+            "log_loss": 1.38
+          }
+        }
+      },
+      "ヴヴヴ": {
+        "n": 79,
+        "counts": {
+          "1005": 22,
+          "1006": 26,
+          "1007": 13,
+          "1008": 18
+        },
+        "adjacent_pairs": 72,
+        "repeat_pairs": 10,
+        "repeat_rate_pct": 13.89,
+        "random_repeat_pct": 25.0,
+        "first": "2026-09-01",
+        "last": "2026-11-28",
+        "walkforward": {
+          "baseline": {
+            "n": 65,
+            "hit": 16.25,
+            "accuracy_pct": 25.0,
+            "log_loss": 1.3863
+          },
+          "avoid_last": {
+            "n": 65,
+            "hit": 26,
+            "accuracy_pct": 40.0,
+            "log_loss": 1.346
+          },
+          "recent14": {
+            "n": 65,
+            "hit": 13,
+            "accuracy_pct": 20.0,
+            "log_loss": 1.4273
+          }
+        }
+      },
+      "からくり2": {
+        "n": 80,
+        "counts": {
+          "1009": 20,
+          "1010": 29,
+          "1011": 15,
+          "1012": 16
+        },
+        "adjacent_pairs": 74,
+        "repeat_pairs": 17,
+        "repeat_rate_pct": 22.97,
+        "random_repeat_pct": 25.0,
+        "first": "2026-09-01",
+        "last": "2026-11-28",
+        "walkforward": {
+          "baseline": {
+            "n": 66,
+            "hit": 16.5,
+            "accuracy_pct": 25.0,
+            "log_loss": 1.3863
+          },
+          "avoid_last": {
+            "n": 66,
+            "hit": 23,
+            "accuracy_pct": 34.85,
+            "log_loss": 1.395
+          },
+          "recent14": {
+            "n": 66,
+            "hit": 22,
+            "accuracy_pct": 33.33,
+            "log_loss": 1.4354
+          }
+        }
+      },
+      "紫バラ": {
+        "n": 80,
+        "counts": {
+          "1013": 7,
+          "1014": 18,
+          "1015": 13,
+          "1016": 26,
+          "1017": 16
+        },
+        "adjacent_pairs": 74,
+        "repeat_pairs": 11,
+        "repeat_rate_pct": 14.86,
+        "random_repeat_pct": 20.0,
+        "first": "2026-09-01",
+        "last": "2026-11-28",
+        "walkforward": {
+          "baseline": {
+            "n": 66,
+            "hit": 13.199999999999985,
+            "accuracy_pct": 20.0,
+            "log_loss": 1.6094
+          },
+          "avoid_last": {
+            "n": 66,
+            "hit": 7,
+            "accuracy_pct": 10.61,
+            "log_loss": 1.6074
+          },
+          "recent14": {
+            "n": 66,
+            "hit": 16,
+            "accuracy_pct": 24.24,
+            "log_loss": 1.6138
+          }
+        }
+      }
+    },
+    "interpretation": "Independent four small-group number selection; do not combine with same-day all-rainbow labels as confirmed settings"
+  },
+  "provenance": {
+    "suika": "public/reference/suika_rainbow_2026_11.json",
+    "arrangements": "data/placement_evidence.json",
+    "row_geometry": "data/areas.json",
+    "seat_daily": "data/records.json",
+    "sources": [
+      "https://www.sotwe.com/suicaa_melonn31",
+      "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+      "https://www.triplex777.com/detail/index.php?id=1223"
+    ]
+  },
+  "limitations": [
+    "Same-day post-event reports are NOT prospective predictions and may suffer result selection bias.",
+    "No global physical adjacency is inferred from consecutive machine numbers.",
+    "Observed strong A or 'rainbow' mention is not proof of high or maximum setting.",
+    "Need independently documented target-free candidate universe and pre-event hints for true rotation prediction backtests."
+  ]
+}
