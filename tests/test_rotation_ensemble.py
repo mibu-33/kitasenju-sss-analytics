@@ -21,6 +21,16 @@ assert "B" in v["daily"][1]["top3"], "After known date it may become eligible"
 assert m.canonical_machine("からくりサーカス2")=="からくり2"
 assert m.canonical_machine("Lからくりサーカス")=="からくり"
 assert m.canonical_machine("マイジャグラーVI")=="マイVI"
+# A compiled November archive cannot retroactively change a November backtest.
+mock={"からくり":[678,679,680,681,682],
+      "からくり2":[694,695,696,697,698],
+      "革命機ヴァルヴレイヴ":[66],
+      "革命機ヴァルヴレイヴ2":[614]}
+assert m.x_announced_rotation("2026-11-15",mock)["active"] is False
+announced=m.x_announced_rotation("2026-12-01",mock)
+assert announced["active"] is True
+assert len(announced["groups"])==6
+assert m.x_announced_rotation("2026-12-05",mock)["active"] is False
 # We cannot declare physical adjacency from the source's number arithmetic alone.
 windows=m.physical_runs()
 assert windows
@@ -41,6 +51,9 @@ for k in ("machine","column"):
     assert test["reported_targets"]==test["unseen_targets"]+test["seen_targets"]
     assert 0<=test["candidate_coverage_pct"]<=100
     assert test["test_dates"]>0
+assert report["forecast"]["x_announcement"]["active"] is True
+assert len(report["forecast"]["x_announcement"]["groups"])==6
+assert any(x["x_roster_bonus"]>0 for x in report["forecast"]["machine_top20"])
 assert report["forecast"]["machine_top20"]
 assert report["forecast"]["column_top20"]
 assert report["forecast"]["physical_run_top20"]
