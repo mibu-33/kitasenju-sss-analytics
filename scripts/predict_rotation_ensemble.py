@@ -416,6 +416,17 @@ def main():
                    "chosen_machine":machine_test[machine_choice],
                    "chosen_column":column_test[column_choice],
                    "notes":"Historical source report recall, not a prediction of actual settings. Cold-start source targets count as misses."},
+        "machine_cluster_proxy_evaluation":{
+            "available":bool(proxy_data),
+            "proxy_label":"At least 2 seats and >=40% of machine seats reach 6000G and +1500 coins; not all-rainbow",
+            "chosen":proxy_data["validation"]["chosen"] if proxy_data else None,
+            "holdout_days":proxy_data["holdout"]["selected"]["days"] if proxy_data else None,
+            "top1_pct":proxy_data["holdout"]["selected"]["ranking"]["1"]["precision_pct"] if proxy_data else None,
+            "top3_pct":proxy_data["holdout"]["selected"]["ranking"]["3"]["precision_pct"] if proxy_data else None,
+            "top5_pct":proxy_data["holdout"]["selected"]["ranking"]["5"]["precision_pct"] if proxy_data else None,
+            "random_top5_pct":proxy_data["holdout"]["selected"]["ranking"]["5"]["random_pct"] if proxy_data else None,
+            "note":"Independent output-proxy ranking test, not a validated test of the final blended rotation ranking"
+        },
         "forecast":{
             "machine_top20":stage1[:20],
             "column_top20":stage2[:20],
