@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at_jst": "2026-12-01T16:02:08+09:00",
+  "generated_at_jst": "2026-12-01T16:03:47+09:00",
   "target_date": "2026-12-01",
   "last_daily_source_date": "2026-11-29",
   "source": "public/reference/x_rotation_announcements_2026.json and same-day historical G/diff per seat",
@@ -3634,7 +3634,9 @@
   "forecast": {
     "date": "2026-12-01",
     "campaign": "週刊りみっとくん",
-    "source_is_available_before_target": true,
+    "program_calendar_reported_before_target": true,
+    "source_is_available_before_target": false,
+    "roster_integrity": "secondary_repost_unverified_original_x_timestamp",
     "groups": [
       {
         "id": "vvv2",
@@ -3679,6 +3681,7 @@
     "X candidate pool groups are not all promised winners every day.",
     "Advertised 6-group program does not prove an announced rotation winner on any given date.",
     "These historical November results are RETROSPECTIVE, not a validated pre-event announcement walk-forward.",
+    "Even the future campaign roster is presently only secondary-compiled; do not treat as time-verified until original X poster is found.",
     "Do not treat strict-A proxy, best group or model score as setting 6/456 proof.",
     "Higher slot count can yield more hits; ranking uses per-seat observed hit RATES.",
     "2F purple and 1F blue zones follow existing seat-color table, not verified November seating geometry.",
