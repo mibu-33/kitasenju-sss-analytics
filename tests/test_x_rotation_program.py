@@ -38,7 +38,7 @@ assert len(d["forecast"]["groups"])==6
 for model in d["past_only_diagnostics"].values():
     assert model["evaluated_days"]<=model["days"]
     assert len(model["daily"])==model["days"]
-    assert 0<=model["top1_successes"]<=model["eligible_days"]
+    assert 0<=model["top1_successes"]<=model["evaluated_days"]
 for day in d["historical_days"]:
     assert day["ranking_is_live_validated"] is False
     assert day["proxy_highest_strict_share"]>=0
