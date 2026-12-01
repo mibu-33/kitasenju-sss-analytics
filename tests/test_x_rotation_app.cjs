@@ -33,7 +33,7 @@ assert(novHtml.includes('reference/november_2026_report_ledger.json'));
 assert(november.days.length===30);
 assert(november.coverage.secondary_daily_sections===30);
 assert(november.coverage.manager_clue_sections===30);
-assert(november.coverage.manager_primary_x_timestamp_verified===13);
+assert(november.coverage.manager_primary_x_timestamp_verified===14);
 assert(november.days.filter(x=>x.manager.exact_pre_event_post_verified).length===13);
 assert(november.days.filter(x=>x.manager.exact_pre_event_post_verified).every(x=>x.manager.original_x_api_checked===false));
 assert(november.coverage.secondary_report_days===28);
