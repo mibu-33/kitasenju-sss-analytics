@@ -270,7 +270,9 @@ def x_announced_rotation(target,bymachine):
            if x.get("category") in ("daily_recommendations","rotation_advertisement")
            and (not x.get("published_at_jst") or x["published_at_jst"][:10]<=previous)]
     return {
-        "active":True,"campaign":selected["name"],"campaign_from":selected["start"],
+        "active":True,"primary_x_roster_verified":bool(selected.get("original_x_post_url_verified") and selected.get("six_group_roster_primary_image_verified")),
+        "roster_evidence_class":selected.get("roster_evidence_class","unclassified"),
+        "campaign":selected["name"],"campaign_from":selected["start"],
         "campaign_through":selected["end"],"available_from":selected["available_from"],
         "groups":results,
         "machine_group_ids":{k:sorted(set(v)) for k,v in machine_groups.items()},
@@ -385,7 +387,12 @@ def main():
         announced=announced_m.get(name,[])
         # Hypothesis-only prospective bonus, NOT calibrated or validated on prior data:
         # named machine is stronger evidence of eligibility than a broad area.
-        promo_bonus=18. if any(g in ("vvv","vvv2","karakuri","karakuri2") for g in announced) else 8. if announced else 0.
+        # A secondary/month-end compiled roster is displayed as a candidate
+        # but cannot receive a causal pre-event X-confirmation bonus.
+        promo_bonus=(
+            18. if any(g in ("vvv","vvv2","karakuri","karakuri2") for g in announced)
+            else 8. if announced else 0.
+        ) if announcement.get("primary_x_roster_verified") else 0.
         idx=sigmoid_rank(idx+promo_bonus)
         stage1.append({"machine_label":name,"seat_count":len(nums),"numbers":sorted(nums),
                        "score_index":round2(idx),
@@ -506,13 +513,15 @@ def main():
         "forecast":{
             "x_announcement":{
                 "active":announcement["active"],
+                "primary_x_roster_verified":announcement.get("primary_x_roster_verified",False),
+                "roster_evidence_class":announcement.get("roster_evidence_class"),
                 "campaign":announcement.get("campaign"),
                 "campaign_from":announcement.get("campaign_from"),
                 "campaign_through":announcement.get("campaign_through"),
                 "groups":announcement["groups"],
                 "photos":announcement["photos"],
                 "note":announcement["note"],
-                "ranking_bonus_policy":"Named rotation candidate group +18 index pts; broad area +8. Prospective exploratory adjustment; NOT holdout validated.",
+                "ranking_bonus_policy":"UNVERIFIED source: no bonus. If exact pre-target original X roster is independently verified in the source registry, named group +18 and area +8 exploratory points become eligible (still uncalibrated).",
             },
             "machine_top20":stage1[:20],
             "x_rotation_pool_top20_machines":x_machine_rank[:20],
@@ -540,7 +549,8 @@ def main():
             "The prospective 70/25/5 cluster/rotation/strict blend was designed after older reported holdouts and has NOT been independently evaluated.",
             "Machine and column model selection used very few validation dates. Holdout is exploratory, and independent December testing is required.",
             "X rotation pool is evidence of eligibility, not proof of per-day selection. Promo bonuses applied prospectively and have NOT been backtested.",
-            "X-roster restricted ranking is a research subset, not an independently backtested day-specific winner prediction."
+            "X-roster restricted ranking is a research subset, not an independently backtested day-specific winner prediction.",
+            "Six-group X roster is currently secondary-compiled without the exact original X image timestamp. It is displayed as context only, with ZERO prediction score bonus until verified."
         ],
         "provenance":["public/reference/suika_rainbow_2026_11.json",
                       "public/machine_cluster_results.json",
