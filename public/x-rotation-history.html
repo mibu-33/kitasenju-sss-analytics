@@ -44,6 +44,11 @@ th{color:#b0c4da;font-weight:600}.rate{text-align:right;font-variant-numeric:tab
 <p class="note">6候補の中で、前日までの強A台割合を比較した順位。これは「設定投入率」ではなく、過去の出玉と稼働に基づく探索用の指数。初期モデルでは直近重視より長期間の平均が良かった。</p>
 <div class="grid" id="forecast"></div>
 <p class="tiny" id="forecastnote"></p></section>
+<section><h2>11/30の結果画像（翌日掲載・差枚上位10台のみ）</h2>
+<p class="note">ローテ候補に実際どの台が登場したかを、事後の画像と照合。これは全台結果ではなく上位10台だけの抜粋なので、対象6グループの設定配分を示すものではありません。</p>
+<div class="grid" id="top10"></div>
+<div class="photos" id="top10photos" style="margin-top:14px"></div>
+<p class="tiny" id="top10source"></p></section>
 <section><h2>画像と根拠</h2><p class="note">事前オススメ画像・ローテ関連告知と、過去の答え合わせは混ぜない。確認済みの画像を表示。結果まとめ画像を過去日の予測に逆流させない。</p>
 <div class="photos" id="photos"></div>
 <p class="note">原文：<a href="https://note.com/akb_sss_shisa/n/n41e9c59526b7">11月のX告知・結果まとめ（転載記録）</a>、<a href="https://www.sotwe.com/Pachi_Slot_rush?lang=en">告知元の投稿アーカイブ</a>。データ：<a href="https://github.com/mibu-33/kitasenju-sss-analytics/blob/main/public/x_rotation_program_results.json">研究JSON</a>。</p></section>
@@ -69,7 +74,7 @@ function showDay(){
   '<small>強A：'+(v.strict===null?'未照合':v.strict)+' / '+v.seats+'台　割合 '+(v.strict_share===null?'―':fmt(v.strict_share*100))+'</small>'+
   '<small>平均差枚 '+(v.mean_diff===null?'―':Math.round(v.mean_diff).toLocaleString()+'枚')+' ／ 平均G '+(v.mean_games===null?'―':Math.round(v.mean_games).toLocaleString())+'</small></div>').join('');
 }
-function show(dataObj,evidence){
+function show(dataObj,evidence,outcome){
  data=dataObj;
  const days=data.historical_days;
  const wc=data.program_summary['週刊りみっとくん'], nc=data.program_summary['七珍万宝7Days'];
@@ -88,12 +93,21 @@ function show(dataObj,evidence){
  showProgram();showDay();
  $('forecast').innerHTML=data.forecast.groups.map((r,i)=>item((i+1)+'位 '+(names[r.id]||r.id),fmt(r.prior_day_strict_rate_pct),'強A実測率の平滑化値。設定投入率ではない')).join('');
  $('forecastnote').textContent=data.forecast.campaign+'：事前告知として確認できる期間が存在するか '+(data.forecast.source_is_available_before_target?'あり':'未確認')+'。モデルは実戦的中率として未検証。';
+ $('top10').innerHTML=outcome.results.map(x=>item(x.rank+'位 '+x.number+'番 '+x.machine,
+      '+'+x.diff.toLocaleString()+'枚',
+      '告知6枠：'+(x.announced_group_ids.length?x.announced_group_ids.map(k=>names[k]).join('・'):'該当なし')+
+      ' ／ 累計スタート '+x.cumulative_starts.toLocaleString())).join('');
+ $('top10photos').innerHTML=outcome.image_urls.map(url=>'<div class="photo"><a href="'+esc(url)+'" target="_blank" rel="noopener"><img src="'+esc(url)+'" alt="11/30営業後の差枚上位機種画像" loading="lazy"></a></div>').join('');
+ $('top10source').innerHTML='営業翌日（12/1）投稿の画像から確認した抜粋。累計スタートはモデルの総G数と同一視できません。'+
+      ' <a href="'+esc(outcome.source_post)+'" target="_blank" rel="noopener">元投稿</a>。';
+
  $('photos').innerHTML=evidence.photo_evidence.filter(x=>x.category!=='post_event_recap').map(x=>
   '<div class="photo"><a href="'+esc(x.image_url)+'" target="_blank" rel="noopener"><img src="'+esc(x.image_url)+'" alt="'+esc(x.description)+'" loading="lazy"></a>'+
   '<a href="'+esc(x.source_post)+'" target="_blank" rel="noopener">'+esc(x.description)+'</a></div>').join('');
 }
 Promise.all([
  fetch('x_rotation_program_results.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('研究結果 '+r.status);return r.json()}),
- fetch('reference/x_rotation_announcements_2026.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('告知元 '+r.status);return r.json()})
-]).then(([r,e])=>show(r,e)).catch(err=>{$('overview').textContent='データ公開確認中：'+err.message});
+ fetch('reference/x_rotation_announcements_2026.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('告知元 '+r.status);return r.json()}),
+ fetch('reference/x_top10_outcome_2026_11_30.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('結果画像 '+r.status);return r.json()})
+]).then(([r,e,o])=>show(r,e,o)).catch(err=>{$('overview').textContent='データ公開確認中：'+err.message});
 </script></body></html>
