@@ -39,15 +39,18 @@ SEAT_CAT_HINTS=(
  ("half_machine",("1/2機種","1/2系")),
  ("third_machine",("1/3機種","1/3系")),
  ("roundtable",("円卓チャレンジ","円卓")),
- ("daily_seats",("毎日機種","毎日🌈")),
+ ("daily_seats",("毎日機種","毎日🌈","毎日")),
  ("corners",("1/4角チャレンジ","1/4角")),
  ("vertical",("縦列","縦")),
  ("horizontal",("横列","横")),
  ("columns_other",("各列他","各列仕掛け","列仕掛け")),
  ("five_run",("5連番","5台並び","５連番")),
  ("three_run",("3連番","3台並び","３連番")),
- ("two_run",("2連番","2台並び","ペア")),
+ ("two_run",("2連番","２連番","2台並び","ペア")),
  ("single",("単品",)),
+ ("generic_machine",("その他3台以上機種","機種","固まり")),
+ ("generic_runs",("連番","並び")),
+ ("area_tail",("エリア末尾",)),
  ("tail",("末尾",)),
  ("manufacturer",("メーカー",)),
 )
@@ -295,6 +298,17 @@ def build(lines,raw,suika):
         section=src[day]
         mentions,report_present=report_lines(section["lines"])
         groups=normalize_claims(mentions,raw)
+        # Distinguish headings with no published answer check from actual reports.
+        # 11/24 and 11/30 have answer-check headings but no listed machine rows.
+        answer_details_present=bool(groups)
+        # Preserve a short list of unrecognized category labels for human QA.
+        tail=sub(section["lines"],"〖晒し屋の答え合わせ〗")
+        if "💭店長X考察" in tail:
+            tail=tail[:tail.index("💭店長X考察")]
+        unclassified_headings=[
+            line[:65] for line in tail if line.startswith("✅")
+            and category(line)=="unclassified"
+        ]
         mgr=day_manager(section)
         cmp=compare(iso,groups,raw,mapped)
         daily_rainbow=mapped.get(iso,[])
@@ -304,6 +318,8 @@ def build(lines,raw,suika):
             "source_heading_repeated":section.get("heading_repeated_in_source",False),
             "manager":mgr,
             "report_reproduced":report_present,
+            "answer_check_has_listed_items":answer_details_present,
+            "unclassified_report_headings":unclassified_headings[:20],
             "reported_categories":groups,
             "reported_all_rainbow_by_suika_publisher":daily_rainbow,
             "suika_report_available":iso in mapped,
@@ -312,7 +328,7 @@ def build(lines,raw,suika):
             "reported_high_setting_proven":False,
             "eligible_for_confirmed_setting_training":False,
             "missing":(["original_manager_x_post_and_image","publisher_timestamp"]
-                       +([] if report_present else ["report_answer_check"])
+                       +([] if answer_details_present else ["report_answer_check_items"])
                        +([] if cmp["complete_day_available"] else ["complete_daily_slot_results"]))
         })
     assert len(days)==30
@@ -320,7 +336,8 @@ def build(lines,raw,suika):
     status={
       "days":30,
       "secondary_daily_sections":sum(d["secondary_recap_section_found"] for d in days),
-      "secondary_report_days":sum(d.get("report_reproduced",False) for d in days),
+      "secondary_report_days":sum(d.get("answer_check_has_listed_items",False) for d in days),
+      "secondary_report_empty_placeholders":[d["date"] for d in days if d.get("report_reproduced") and not d.get("answer_check_has_listed_items")],
       "complete_raw_slot_days":complete,
       "manager_clue_sections":sum(d["manager"].get("manager_post_claimed",False) for d in days),
       "manager_primary_x_timestamp_verified":0,
