@@ -216,7 +216,9 @@ def compile_report():
         "past_only_diagnostics":tests,
         "forecast":{
             "date":target,"campaign":active["name"] if active else None,
-            "source_is_available_before_target":bool(active and active.get("available_from") and active["available_from"]<target),
+            "program_calendar_reported_before_target":bool(active and active.get("available_from") and active["available_from"]<target),
+            "source_is_available_before_target":bool(active and active.get("available_from") and active["available_from"]<target and active.get("original_x_post_url_verified") and active.get("six_group_roster_primary_image_verified")),
+            "roster_integrity":"secondary_repost_unverified_original_x_timestamp",
             "groups":[{"id":g,"score_index":round(100*score,3),
                        "prior_day_strict_rate_pct":round(100*score,2),
                        "kind":"expected seat-level strict A rate, no event setting calibration"}
@@ -226,6 +228,7 @@ def compile_report():
             "X candidate pool groups are not all promised winners every day.",
             "Advertised 6-group program does not prove an announced rotation winner on any given date.",
             "These historical November results are RETROSPECTIVE, not a validated pre-event announcement walk-forward.",
+            "Even the future campaign roster is presently only secondary-compiled; do not treat as time-verified until original X poster is found.",
             "Do not treat strict-A proxy, best group or model score as setting 6/456 proof.",
             "Higher slot count can yield more hits; ranking uses per-seat observed hit RATES.",
             "2F purple and 1F blue zones follow existing seat-color table, not verified November seating geometry.",
