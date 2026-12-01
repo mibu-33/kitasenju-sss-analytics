@@ -147,15 +147,69 @@ def audit_result(data,full_days):
       ],
     }
 
+def audit_rainbow_case(case,full_days):
+    """Independently corroborate a published machine claim against raw G/diff.
+
+    This verifies machine mapping and output only. Settings remain unknown.
+    """
+    day=case["result_date"]
+    daily=full_days.get(day,{})
+    expected={int(x["number"]):x for x in case["seats"]}
+    reported_numbers=set(map(int,case["claimed_numbers"]))
+    assert set(expected)==reported_numbers, "Source claim numbers do not match comparison table"
+    matched_machine=matched_payout=0
+    entries=[]
+    for number in sorted(expected):
+        source_row=expected[number]
+        internal=daily.get(number)
+        machine_ok=bool(internal and canonical_machine(internal["machine"])==
+                        canonical_machine(source_row["machine"]))
+        payout_ok=bool(internal and abs(internal["diff"]-source_row["diff"])<=100)
+        matched_machine+=int(machine_ok)
+        matched_payout+=int(payout_ok)
+        strict=source_row["games"]>=6000 and source_row["diff"]>=1500
+        entries.append({"number":number,"external_machine":source_row["machine"],
+                        "external_games":source_row["games"],"external_diff":source_row["diff"],
+                        "is_strict_A_proxy":strict,
+                        "internal_day_available":internal is not None,
+                        "machine_corresponds":machine_ok,
+                        "difference_corresponds_within_100":payout_ok,
+                        "internal_games":internal["games"] if internal else None,
+                        "internal_diff":internal["diff"] if internal else None})
+    n=len(entries)
+    return {
+      "id":day+"-reported-all-rainbow-world-dai-star",
+      "claim":"Publisher alleged all-rainbow for four World Dai Star seats 70-73",
+      "publisher_claim_url":case["claim_source"],
+      "external_daily_source_url":case["independent_data_source"],
+      "event_day":day,
+      "seats":entries,
+      "count":n,
+      "confirmed_machine_from_independent_output_site":n,
+      "internal_day_available":bool(daily),
+      "internal_machine_matches":matched_machine,
+      "internal_diff_matches":matched_payout,
+      "observed_strict_A_count":sum(x["is_strict_A_proxy"] for x in entries),
+      "observed_positive_diff_count":sum(x["external_diff"]>0 for x in entries),
+      "observed_negative_diff_count":sum(x["external_diff"]<0 for x in entries),
+      "reliability":"output_corroborated_not_setting" if matched_payout==n else "partial_corroboration",
+      "claimed_all_rainbow_verified_as_setting":False,
+      "setting_6_verified":False,
+      "rotation_winner_verified":False,
+      "notes":"Two high-output strict A seats and one negative seat among four reported. Neither positive nor negative payout establishes the actual setting."
+    }
+
 def main():
     sources=load("public/reference/x_rotation_announcements_2026.json")
     top10=load("public/reference/x_top10_outcome_2026_11_30.json")
+    rainbow_case=load("public/reference/x_rainbow_crosscheck_2026_11_25.json")
     suika=load("public/reference/suika_rainbow_2026_11.json")
     placements=load("data/placement_evidence.json")
     full_days=base.complete_daily_records()
     photos=[audit_photo(p) for p in sources["photo_evidence"]]
     programs=audit_programs(sources)
     top=audit_result(top10,full_days)
+    rainbow_crosscheck=audit_rainbow_case(rainbow_case,full_days)
     count=Counter(p["reliability"] for p in photos+programs+[top])
     report={
       "schema":1,
@@ -178,6 +232,7 @@ def main():
       "photos":photos,
       "programs":programs,
       "top10_outcome":top,
+      "rainbow_case_study":rainbow_crosscheck,
       "reported_all_rainbow_days":{
         "date_count":len(suika["reports"]),
         "latest":max(x["date"] for x in suika["reports"]),
@@ -217,7 +272,7 @@ def main():
                               "classes":report["review_counts"],
                               "date_mismatch_hours":top["hours_between_claim_and_x_id"],
                               "top10_source_class":top["reliability"],
-                              "raw_crosscheck_ready":top["full_day_source_available"]},ensure_ascii=False))
+                              "raw_crosscheck_ready":top["full_day_source_available"], "rainbow_1125_payout_matches":rainbow_crosscheck["internal_diff_matches"]},ensure_ascii=False))
 
 if __name__=="__main__":
     main()
