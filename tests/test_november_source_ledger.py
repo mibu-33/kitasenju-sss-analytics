@@ -51,4 +51,19 @@ assert d["safety"]["negative_class_from_absent_report"]=="forbidden"
 assert all(x["eligible_for_confirmed_setting_training"] is False for x in d["days"])
 assert all(x["manager"]["exact_pre_event_post_verified"] is False for x in d["days"] if x["secondary_recap_section_found"])
 assert any(x["reported_categories"].get("full_rainbow") for x in d["days"])
+assert d["coverage"]["secondary_report_days"]==28
+assert d["coverage"]["secondary_report_empty_placeholders"]==["2026-11-24","2026-11-30"]
+assert d["coverage"]["manager_clue_sections"]==30
+assert "2026-11-01" in d["coverage"]["days_with_any_conflicts"]
+assert set(d["coverage"]["days_with_duplicate_source_headings"])=={"2026-11-08","2026-11-09","2026-11-10"}
+nov1=d["days"][0]
+assert nov1["reported_categories"]["full_rainbow"]["reported_numbers"]==[32,33,34,35,680,681,682,683,684,685,686]
+assert any(x.get("type")=="two_publishers_disagree_on_full_rainbow_machine" for x in nov1["raw_comparison"]["source_conflicts"])
+nov29=d["days"][28]
+assert nov29["reported_categories"]["full_rainbow"]["reported_numbers"]==[119,120,121,122,123,124,125]
+assert nov29["reported_all_rainbow_by_suika_publisher"]==[]
+assert nov29["raw_comparison"]["complete_day_available"] is True
+assert d["days"][23]["answer_check_has_listed_items"] is False
+assert d["days"][29]["answer_check_has_listed_items"] is False
+assert d["days"][29]["manager"]["topic_from_monthly_recap_heading"]=="0付く BLACK JACK"
 print("PASS November 30-day source ledger, seat group parsing, no false original X timestamps or settings")
