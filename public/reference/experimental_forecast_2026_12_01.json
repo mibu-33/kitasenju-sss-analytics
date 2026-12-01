@@ -1,0 +1,244 @@
+{
+  "schema": 1,
+  "venue": "ピーアーク北千住SSS",
+  "forecast_day": "2026-12-01",
+  "forecast_registered": "during_2026-12-01_after_open_before_complete_final_daily_results",
+  "test_status": "prospective_from_snapshot_date_not_verified_before_open",
+  "model_last_complete_day": "2026-11-29",
+  "missing_2026_11_30_complete_daily_results": true,
+  "strict_proxy": "6000G以上、差枚+1500枚以上（設定確定ではない）",
+  "baseline_integrated_top10": [
+    {
+      "rank": 1,
+      "number": 122,
+      "machine": "ソードアート・オンラインⅡ",
+      "relative_score": 76.41,
+      "strict_A_probability": 0.27449
+    },
+    {
+      "rank": 2,
+      "number": 121,
+      "machine": "ソードアート・オンラインⅡ",
+      "relative_score": 75.25,
+      "strict_A_probability": 0.27705
+    },
+    {
+      "rank": 3,
+      "number": 124,
+      "machine": "ソードアート・オンラインⅡ",
+      "relative_score": 75.25,
+      "strict_A_probability": 0.27705
+    },
+    {
+      "rank": 4,
+      "number": 125,
+      "machine": "ソードアート・オンラインⅡ",
+      "relative_score": 70.53,
+      "strict_A_probability": 0.25326
+    },
+    {
+      "rank": 5,
+      "number": 120,
+      "machine": "ソードアート・オンラインⅡ",
+      "relative_score": 69.96,
+      "strict_A_probability": 0.25038
+    },
+    {
+      "rank": 6,
+      "number": 123,
+      "machine": "ソードアート・オンラインⅡ",
+      "relative_score": 68.98,
+      "strict_A_probability": 0.23733
+    },
+    {
+      "rank": 7,
+      "number": 119,
+      "machine": "ソードアート・オンラインⅡ",
+      "relative_score": 57.09,
+      "strict_A_probability": 0.18556
+    },
+    {
+      "rank": 8,
+      "number": 670,
+      "machine": "リコリス・リコイル",
+      "relative_score": 53.87,
+      "strict_A_probability": 0.175
+    },
+    {
+      "rank": 9,
+      "number": 672,
+      "machine": "リコリス・リコイル",
+      "relative_score": 53.57,
+      "strict_A_probability": 0.17351
+    },
+    {
+      "rank": 10,
+      "number": 70,
+      "machine": "ワールドダイスター",
+      "relative_score": 52.67,
+      "strict_A_probability": 0.14785
+    }
+  ],
+  "hypothesis_X_weekly_campaign": {
+    "name": "週刊りみっとくん",
+    "original_roster_media_and_timestamp_verified": false,
+    "groups_ranked": [
+      {
+        "group": "vvv2",
+        "observed_smooth_strict_A_seat_rate_pct": 11.35
+      },
+      {
+        "group": "vvv",
+        "observed_smooth_strict_A_seat_rate_pct": 9.06
+      },
+      {
+        "group": "blue",
+        "observed_smooth_strict_A_seat_rate_pct": 6.9
+      },
+      {
+        "group": "karakuri",
+        "observed_smooth_strict_A_seat_rate_pct": 4.2
+      },
+      {
+        "group": "purple",
+        "observed_smooth_strict_A_seat_rate_pct": 3.59
+      },
+      {
+        "group": "karakuri2",
+        "observed_smooth_strict_A_seat_rate_pct": 0.49
+      }
+    ],
+    "interpretation": "Comparative historical strict proxy, not today's winning group probabilities. No X roster bonus added."
+  },
+  "exploratory_sensitivity_picks": [
+    {
+      "kind": "machine_group",
+      "label": "ワールドダイスター",
+      "seat_numbers": [
+        70,
+        71,
+        72,
+        73
+      ],
+      "strongest_individual_number": 70,
+      "reason": "Integrated X candidate pool machine index #1 and full-machine proxy rank #4"
+    },
+    {
+      "kind": "machine_group",
+      "label": "Vivy",
+      "seat_numbers": [
+        66,
+        67,
+        68,
+        69
+      ],
+      "strongest_individual_number": 66,
+      "reason": "Machine-level strict proxy rank #2; blue area weekly candidate"
+    },
+    {
+      "kind": "machine_group",
+      "label": "防振り",
+      "seat_numbers": [
+        101,
+        102,
+        103
+      ],
+      "strongest_individual_number": null,
+      "reason": "Historical report frequency high in blue-area candidate; no calibrated individual selection"
+    },
+    {
+      "kind": "machine_group",
+      "label": "ヴヴヴ2",
+      "seat_numbers": [
+        623,
+        624,
+        625,
+        626,
+        627,
+        628,
+        629,
+        630,
+        631,
+        632,
+        633,
+        634,
+        635
+      ],
+      "strongest_individual_number": null,
+      "reason": "Largest smoothed strict A fraction among six compiled X roster groups (11.35%), not independently verified X original"
+    },
+    {
+      "kind": "machine_group",
+      "label": "ヴヴヴ",
+      "seat_numbers": [
+        695,
+        696,
+        697,
+        698,
+        699,
+        700,
+        701,
+        702,
+        703,
+        704,
+        705,
+        706,
+        707,
+        708,
+        709,
+        710,
+        711,
+        712,
+        713,
+        714,
+        715,
+        716,
+        717,
+        718,
+        719,
+        720,
+        1005,
+        1006,
+        1007,
+        1008
+      ],
+      "strongest_individual_number": 717,
+      "reason": "Second historical strict proxy rate among six groups 9.06%; older integrated score selects 717"
+    },
+    {
+      "kind": "machine_group",
+      "label": "SAOⅡ",
+      "seat_numbers": [
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125
+      ],
+      "strongest_individual_number": 122,
+      "reason": "Baseline strongly favors SAO due to Nov29 same-group output; high potential recency bias"
+    }
+  ],
+  "holdout_policy": {
+    "frozen_before_any_2026_12_01_complete_daily_outcome_used": true,
+    "selection_parameters_post_selected_on_november": false,
+    "manager_hint_bonus_used": false,
+    "source_post_after_event_2026_12_01_used": false,
+    "setting_6_claim": false
+  },
+  "assumptions": [
+    "All stored rankings come from source snapshots using complete data through Nov29. Nov30 data is missing, so forecast is handicapped.",
+    "The record was committed on Dec1 after store opening, not an authentic before-opening public forecast.",
+    "All strict proxy and relative scores are noncalibrated for actual settings.",
+    "Manager post clue on Nov30 for Dec1 could not be independently identified and was deliberately given zero bonus.",
+    "Six group program roster is a secondary compilation, not an original X event poster; not a verified daily winning roster."
+  ],
+  "source_paths": [
+    "public/rotation_model_results.json",
+    "public/strict_model_results.json",
+    "public/x_rotation_program_results.json",
+    "public/reference/november_2026_report_ledger.json"
+  ]
+}
