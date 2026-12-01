@@ -7,6 +7,7 @@ on:
       - 'tests/test_x_evidence_audit.py'
       - 'public/reference/x_rotation_announcements_2026.json'
       - 'public/reference/x_top10_outcome_2026_11_30.json'
+      - 'public/reference/x_rainbow_crosscheck_2026_11_25.json'
       - 'public/reference/suika_rainbow_2026_11.json'
       - 'data/placement_evidence.json'
       - 'data/records.json'
