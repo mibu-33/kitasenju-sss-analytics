@@ -216,6 +216,24 @@
       "clue_ground_truth": false,
       "source_class": "B_timed_author_post_via_mirror",
       "purpose": "pre-target context only, not model win label"
+    },
+    {
+      "target_date": "2026-11-30",
+      "original_account": "KITASENJYUAREA",
+      "status_id": "2126994742412025919",
+      "status_url": "https://x.com/KITASENJYUAREA/status/2126994742412025919",
+      "mirror_url": "https://www.sotwe.com/KITASENJYUAREA?lang=en",
+      "posted_at_jst": "2026-11-29T20:00:38+09:00",
+      "topic": "BLACK JACK",
+      "author_status_and_text_mirrored": true,
+      "original_x_api_checked": false,
+      "original_images_verified": false,
+      "ssS_specific": false,
+      "clue_ground_truth": false,
+      "source_class": "B_timed_author_post_via_mirror",
+      "purpose": "pre-target context only, not model win label",
+      "cross_reference": "https://www.triplex777.com/detail/index.php?id=1223&mode=kotei_on&tid=849689",
+      "note": "Direct status link in store-specific archived pre-event promotion, BLACK JACK text on author mirror; poster remains for Kita-Senju AREA, NOT confirmed SSS-only"
     }
   ],
   "unresolved_dates": [
@@ -234,8 +252,7 @@
     "2026-11-26",
     "2026-11-27",
     "2026-11-28",
-    "2026-11-29",
-    "2026-11-30"
+    "2026-11-29"
   ],
   "rules": [
     "Time from 64-bit X status ID is publish timestamp, but does not prove that the account post was a setting hint or SSS-specific.",
