@@ -55,6 +55,8 @@ jobs:
         run: |
           node --check public/sss-suika.js
           node tests/test_suika_overlay.cjs
+      - name: Validate X announcement and program research UIs
+        run: node tests/test_x_rotation_app.cjs
       - name: Validate unified Mizumoto/Kameari-style UI shell
         run: |
           node --check public/sss-peer-ui.js
