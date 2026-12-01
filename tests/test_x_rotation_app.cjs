@@ -24,4 +24,21 @@ assert(top.results.length===10);
 assert(top.results.filter(x=>x.announced_group_ids.length>0).length===4);
 assert(top.game_count_field.includes('累計スタート'));
 
+const november=JSON.parse(fs.readFileSync('public/reference/november_2026_report_ledger.json','utf8'));
+const novHtml=fs.readFileSync('public/x-rotation-history.html','utf8');
+for(const id of ['nov-coverage','nov-day','nov-status','nov-manager','nov-reports','nov-alerts']){
+ assert(novHtml.includes('id="'+id+'"'),id+' missing from manager clue UI');
+}
+assert(novHtml.includes('reference/november_2026_report_ledger.json'));
+assert(november.days.length===30);
+assert(november.coverage.secondary_daily_sections===30);
+assert(november.coverage.manager_clue_sections===30);
+assert(november.coverage.manager_primary_x_timestamp_verified===0);
+assert(november.coverage.secondary_report_days===28);
+assert(november.coverage.secondary_report_empty_placeholders.includes('2026-11-24'));
+assert(november.coverage.secondary_report_empty_placeholders.includes('2026-11-30'));
+assert(november.coverage.days_with_any_conflicts.includes('2026-11-01'));
+assert(november.days.every(x=>!x.eligible_for_confirmed_setting_training));
+assert(november.days.some(x=>x.date==='2026-11-29'&&x.reported_categories.full_rainbow.reported_numbers.includes(119)));
+assert(november.days.find(x=>x.date==='2026-11-30').manager.exact_pre_event_post_verified===false);
 console.log('PASS X announcement dashboard browser JS, date-gated source data and program research contract');
