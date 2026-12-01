@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "store": "ピーアーク北千住SSS",
+  "result_date": "2026-11-25",
+  "claim": "スイカ等の結果まとめでワールドダイスター70～73番を全🌈として掲載",
+  "claim_label": "third_party_full_rainbow_not_verified_settings",
+  "claim_source": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+  "claim_source_class": "secondary_compiled_after_event",
+  "claimed_numbers": [
+    70,
+    71,
+    72,
+    73
+  ],
+  "independent_data_source": "https://slo-navi.com/data/2026-11-25-11400/",
+  "independent_data_source_class": "independent_website_raw_slot_day_data_not_setting_certificate",
+  "collected_as_of": "2026-12-01",
+  "seats": [
+    {
+      "number": 70,
+      "machine": "ワールドダイスター",
+      "games": 8952,
+      "diff": 7911
+    },
+    {
+      "number": 71,
+      "machine": "ワールドダイスター",
+      "games": 8335,
+      "diff": 1192
+    },
+    {
+      "number": 72,
+      "machine": "ワールドダイスター",
+      "games": 8769,
+      "diff": -1047
+    },
+    {
+      "number": 73,
+      "machine": "ワールドダイスター",
+      "games": 9405,
+      "diff": 8185
+    }
+  ],
+  "reported_all_rainbow_source_verified_as_claim": true,
+  "setting_6_verified": false,
+  "high_setting_verified": false,
+  "caution": "4台とも同機種であることと日別出玉は裏付けられるが、1台がマイナスであることは高設定否定の証拠ではない。全🌈を設定6確定と扱わない。",
+  "data_game_metric": "G数 (slo-navi day table)",
+  "strict_A_rule": "games>=6000 and diff>=+1500",
+  "expected_strict_A_count": 2,
+  "expected_positive_diff_count": 3,
+  "source_conflicts_known": []
+}
