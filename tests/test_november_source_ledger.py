@@ -49,7 +49,9 @@ assert d["days"][0]["date"]=="2026-11-01"
 assert d["days"][-1]["date"]=="2026-11-30"
 assert d["coverage"]["secondary_daily_sections"]>=28
 assert d["coverage"]["secondary_report_days"]>=20
-assert d["coverage"]["manager_primary_x_timestamp_verified"]==0
+assert d["coverage"]["manager_primary_x_timestamp_verified"]==13
+assert d["coverage"]["manager_original_by_independent_mirror_not_x_api"]==13
+assert all(not x["manager"].get("original_image_verified",False) for x in d["days"])
 assert d["coverage"]["independently_confirmed_settings"]==0
 assert d["safety"]["no_training_on_posthoc_manager_interpretation"] is True
 assert d["safety"]["negative_class_from_absent_report"]=="forbidden"
