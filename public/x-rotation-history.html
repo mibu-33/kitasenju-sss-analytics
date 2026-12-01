@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a1323"><title>トリエス｜X事前告知と6ローテ候補の検証</title>
+<style>
+:root{font-family:system-ui,-apple-system,"Noto Sans JP",sans-serif;color:#e9f1ff;background:#091220;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0}header{background:#122036;padding:15px max(14px,calc((100% - 1060px)/2));border-bottom:1px solid #30445d;position:sticky;top:0;z-index:3}
+h1{font-size:18px;margin:0 0 8px}nav{display:flex;gap:7px;flex-wrap:wrap}a{color:#d8cfff}nav a{text-decoration:none;border:1px solid #4b547d;padding:5px 9px;font-size:11px;border-radius:8px}
+main{max-width:1060px;margin:16px auto 50px;padding:0 14px}section{background:#111e32;border:1px solid #334661;border-radius:14px;padding:15px;margin:13px 0}
+h2{font-size:15px;margin:0 0 9px}.note{font-size:12px;color:#b2c5dc;line-height:1.8;margin:9px 0}.tiny{color:#a1b3cd;font-size:11px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:9px}.stat{padding:12px 14px;border:1px solid #38506a;border-radius:10px;background:#1b2a40}.stat b{display:block;font-size:21px;margin:3px 0;color:#e7dcff}.stat small{font-size:11px;color:#a5bfd8}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.table{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:12px;min-width:470px}
+td,th{padding:10px 6px;text-align:left;border-bottom:1px solid #2d4159;vertical-align:middle}
+th{color:#b0c4da;font-weight:600}.rate{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:7px;max-width:120px;background:#2d4160;overflow:hidden;border-radius:6px;margin-top:4px}
+.bar i{display:block;height:100%;background:#9b89e9}
+.controls{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:12px 0}select{min-height:34px;border-radius:7px;padding:6px 8px;background:#203450;color:#fff;border:1px solid #61799e}
+.chip{border:1px solid #5d6596;background:#2b3252;border-radius:999px;padding:4px 9px;font-size:11px;display:inline-block}
+.day{padding:10px;background:#172a40;border:1px solid #374c68;border-radius:8px}
+.day b{font-size:13px}.day small{display:block;color:#a9c0dc;font-size:11px;margin-top:5px}
+.alert{border-left:3px solid #e0b86f;padding-left:10px;margin-top:10px}.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:11px}
+.photo{border:1px solid #304c6b;background:#1a2c42;border-radius:9px;overflow:hidden}
+.photo img{width:100%;height:auto;max-height:360px;object-fit:contain;display:block}.photo a{display:block;font-size:11px;padding:8px 10px;text-decoration:none}
+@media(max-width:640px){.cols{grid-template-columns:1fr}header{position:static}h1{font-size:16px}}
+</style></head>
+<body><header><h1>トリエス｜X告知ローテの答え合わせ</h1>
+<nav><a href="index.html">総合画面</a><a href="rotation-forecast.html">3段階予測</a><a href="rotation-research.html">既存研究</a></nav></header>
+<main>
+<section><h2>何を検証している？</h2>
+<p class="note">Xで「ローテ対象」として挙げられる6グループを、日付別の実データと照合した研究ページ。週刊りみっとくんと七珍万宝7Daysを**別の企画**として扱う。一方、どちらも共通する6候補枠が掲載されている。</p>
+<p class="note alert"><strong>注意：</strong>ここでの「最高グループ」は、6,000G以上かつ差枚+1,500枚以上の台の<strong>割合が最も高いグループ</strong>。設定4・5・6の証明でも、告知元の公式な当選結果でもありません。11月の告知公開時刻は完全には確認できていないため、過去の検証は事後研究です。</p>
+<div class="grid" id="overview"></div></section>
+<section><h2>28日分の過去検証</h2><p class="note">当日のデータを予測に使わず、過去の強A割合から予測。列・機種の入替を完全には捕捉できないため、あくまで代理指標の妥当性を見る。</p>
+<div class="grid" id="modelstats"></div></section>
+<section><h2>企画別：6グループの実測傾向</h2>
+<div class="controls"><label for="program">表示する企画：</label><select id="program"></select></div>
+<div class="table"><table><thead><tr><th>ローテ対象グループ</th><th>対象台・日数</th><th>強A台数</th><th class="rate">強A台割合</th><th class="rate">その日の1位</th></tr></thead><tbody id="groupstats"></tbody></table></div>
+<p class="tiny">対象台・日数は設置台数を各日合計した値。色別エリアは現在の対応表に基づき、過去の設置位置との差がある可能性がある。</p></section>
+<section><h2>日付ごとの答え合わせ</h2>
+<div class="controls"><label for="day">営業日：</label><select id="day"></select><span class="chip" id="event"></span></div>
+<p id="actualstatus" class="note"></p>
+<div class="grid" id="dayresult"></div></section>
+<section><h2>次回の6グループ事前スコア</h2>
+<p class="note">6候補の中で、前日までの強A台割合を比較した順位。これは「設定投入率」ではなく、過去の出玉と稼働に基づく探索用の指数。初期モデルでは直近重視より長期間の平均が良かった。</p>
+<div class="grid" id="forecast"></div>
+<p class="tiny" id="forecastnote"></p></section>
+<section><h2>画像と根拠</h2><p class="note">事前オススメ画像・ローテ関連告知と、過去の答え合わせは混ぜない。確認済みの画像を表示。結果まとめ画像を過去日の予測に逆流させない。</p>
+<div class="photos" id="photos"></div>
+<p class="note">原文：<a href="https://note.com/akb_sss_shisa/n/n41e9c59526b7">11月のX告知・結果まとめ（転載記録）</a>、<a href="https://www.sotwe.com/Pachi_Slot_rush?lang=en">告知元の投稿アーカイブ</a>。データ：<a href="https://github.com/mibu-33/kitasenju-sss-analytics/blob/main/public/x_rotation_program_results.json">研究JSON</a>。</p></section>
+</main><script>
+const $=n=>document.getElementById(n);
+const names={vvv:'ヴヴヴ',vvv2:'ヴヴヴ2',karakuri:'からくり',karakuri2:'からくり2',purple:'紫バラエティ',blue:'青エリア塊機種'};
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
+let data=null;
+const fmt=v=>v===null||v===undefined?'―':Number(v).toFixed(2)+'%';
+const item=(label,value,detail)=>'<div class="stat"><small>'+esc(label)+'</small><b>'+esc(value)+'</b><small>'+esc(detail)+'</small></div>';
+function showProgram(){
+ const event=$('program').value,s=data.program_summary[event];
+ $('groupstats').innerHTML=Object.entries(s.group_output).sort((a,b)=>((b[1].strict_A_seat_rate_pct??-1)-(a[1].strict_A_seat_rate_pct??-1))).map(([key,v])=>
+  '<tr><td><b>'+esc(names[key]||key)+'</b><div class="bar"><i style="width:'+Math.min(100,(v.strict_A_seat_rate_pct||0)*3)+'%"></i></div></td><td>'+v.seat_days+'</td><td>'+v.strict_A_seats+'</td><td class="rate">'+fmt(v.strict_A_seat_rate_pct)+'</td><td class="rate">'+v.proxy_best_days+'日</td></tr>').join('');
+}
+function showDay(){
+ const row=data.historical_days.find(x=>x.date===$('day').value);
+ $('event').textContent=row.event;
+ $('actualstatus').textContent='厳格A割合1位（代理指標）：'+(row.proxy_best_groups.length?row.proxy_best_groups.map(k=>names[k]).join('・'):'対象なし')+
+ ' ／ 最高割合 '+fmt(row.proxy_highest_strict_share*100);
+ $('dayresult').innerHTML=Object.entries(row.groups).map(([key,v])=>
+  '<div class="day"><b>'+esc(names[key]||key)+(row.proxy_best_groups.includes(key)?' ★':'')+'</b>'+
+  '<small>強A：'+(v.strict===null?'未照合':v.strict)+' / '+v.seats+'台　割合 '+(v.strict_share===null?'―':fmt(v.strict_share*100))+'</small>'+
+  '<small>平均差枚 '+(v.mean_diff===null?'―':Math.round(v.mean_diff).toLocaleString()+'枚')+' ／ 平均G '+(v.mean_games===null?'―':Math.round(v.mean_games).toLocaleString())+'</small></div>').join('');
+}
+function show(dataObj,evidence){
+ data=dataObj;
+ const days=data.historical_days;
+ const wc=data.program_summary['週刊りみっとくん'], nc=data.program_summary['七珍万宝7Days'];
+ $('overview').innerHTML=[
+  ['過去の照合日数',days.length+'日','11月2日～11月29日'],
+  ['週刊りみっとくん',wc.calendar_days+'日','別企画として集計'],
+  ['七珍万宝7Days',nc.calendar_days+'日','別企画として集計'],
+  ['次回予測',''+data.forecast.date,'最新出玉データ '+data.last_daily_source_date]
+ ].map(x=>item(...x)).join('');
+ const models=[['長期・出現率',data.past_only_diagnostics.frequency],['直近7日重視',data.past_only_diagnostics.recent],['前日強かった枠を減点',data.past_only_diagnostics.last_avoid]];
+ $('modelstats').innerHTML=models.map(([n,v])=>item(n,fmt(v.top1_success_rate_pct),'1位一致 '+v.top1_successes+'/'+v.evaluated_days+'日　／　Top3 '+fmt(v.top3_success_rate_pct))).join('');
+ $('program').innerHTML=Object.keys(data.program_summary).map(x=>'<option value="'+esc(x)+'">'+esc(x)+'</option>').join('');
+ $('day').innerHTML=[...days].reverse().map(x=>'<option value="'+esc(x.date)+'">'+esc(x.date)+'</option>').join('');
+ $('program').addEventListener('change',showProgram);
+ $('day').addEventListener('change',showDay);
+ showProgram();showDay();
+ $('forecast').innerHTML=data.forecast.groups.map((r,i)=>item((i+1)+'位 '+(names[r.id]||r.id),fmt(r.prior_day_strict_rate_pct),'強A実測率の平滑化値。設定投入率ではない')).join('');
+ $('forecastnote').textContent=data.forecast.campaign+'：事前告知として確認できる期間が存在するか '+(data.forecast.source_is_available_before_target?'あり':'未確認')+'。モデルは実戦的中率として未検証。';
+ $('photos').innerHTML=evidence.photo_evidence.filter(x=>x.category!=='post_event_recap').map(x=>
+  '<div class="photo"><a href="'+esc(x.image_url)+'" target="_blank" rel="noopener"><img src="'+esc(x.image_url)+'" alt="'+esc(x.description)+'" loading="lazy"></a>'+
+  '<a href="'+esc(x.source_post)+'" target="_blank" rel="noopener">'+esc(x.description)+'</a></div>').join('');
+}
+Promise.all([
+ fetch('x_rotation_program_results.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('研究結果 '+r.status);return r.json()}),
+ fetch('reference/x_rotation_announcements_2026.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('告知元 '+r.status);return r.json()})
+]).then(([r,e])=>show(r,e)).catch(err=>{$('overview').textContent='データ公開確認中：'+err.message});
+</script></body></html>
