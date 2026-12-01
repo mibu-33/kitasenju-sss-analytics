@@ -121,8 +121,19 @@
       "source_url": "https://www.sotwe.com/suicaa_melonn31",
       "crosscheck_url": "https://www.sotwe.com/slot_channel_",
       "schedule_url": "https://raiten-ex.com/%E6%9D%B1%E4%BA%AC%E9%83%BD-%E3%83%94%E3%83%BC%E3%82%A2%E3%83%BC%E3%82%AF%E5%8C%97%E5%8D%83%E4%BD%8FSSS/",
-      "note": "The 11/30–12/6 seven-day campaign range is independently visible in period event announcements. Six eligible groups are weekly roster candidates, not daily confirmed winners.",
-      "secondary_source_url": "https://triplex777.com/detail/index.php?id=1102&mode=kotei_on&tid=849370"
+      "note": "The 11/30–12/6 seven-day campaign range is independently visible in period event announcements. Six eligible groups are weekly roster candidates, not daily confirmed winners. The former cross-reference id=1102 was for P-ARK Kita-Senju, NOT P-ARK Kita-Senju SSS (id=1223); that reference has been rejected.",
+      "original_x_post_url_verified": false,
+      "six_group_roster_primary_image_verified": false,
+      "roster_evidence_class": "secondary_compiled_announcement_not_primary_image",
+      "verified_claims": [
+        "campaign calendar is listed by event schedules",
+        "six-group candidate roster is reproduced by secondary posts"
+      ],
+      "unverified_claims": [
+        "exact original X post timestamp for six-group roster",
+        "which group was selected on each day",
+        "setting 4/5/6 for a specific seat"
+      ]
     }
   ],
   "photo_evidence": [
@@ -178,5 +189,20 @@
     "Never use post-event recap as information available on the day being recapped."
   ],
   "project_mode": "programs_separated",
-  "source_quality_note": "Prior monthly note reproduces X announcement text but original publication timestamps have not been individually authenticated for historical dates. Historical group backtests are descriptive only; active campaign after its pre-target announcement may be prospective."
+  "source_quality_note": "Prior monthly note reproduces X announcement text but original publication timestamps have not been individually authenticated for historical dates. Historical group backtests are descriptive only; active campaign after its pre-target announcement may be prospective.",
+  "source_integrity_rules": {
+    "verified_store": "ピーアーク北千住SSS",
+    "verified_store_archive_id": 1223,
+    "rejected_archive_store_id": 1102,
+    "approved_x_post_status": "must match original author, target store, decoded timestamp, and image content",
+    "never_interpret_promo_as": "verified setting or specific daily winning target"
+  },
+  "rejected_sources": [
+    {
+      "url": "https://triplex777.com/detail/index.php?id=1102&mode=kotei_on&tid=849370",
+      "reason": "Store id 1102 is ピーアーク北千住 (not SSS). This is not a valid cross-reference.",
+      "rejection_date": "2026-12-01"
+    }
+  ],
+  "audit_as_of": "2026-12-01"
 }
