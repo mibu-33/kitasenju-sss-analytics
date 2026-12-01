@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "store": "ピーアーク北千住SSS（トリエス）",
+  "result_date": "2026-11-30",
+  "post_date": "2026-12-01",
+  "posted_at_jst": "2026-12-01T09:38:40+09:00",
+  "source_post": "https://x.com/next_ainavi/status/2127003646244315291",
+  "source_archive": "https://www.triplex777.com/detail/index.php?id=1223&mode=kotei_on&tid=849864",
+  "record_type": "third_party_post_event_selected_top10_positive_diff_not_full_census",
+  "image_urls": [
+    "https://pbs.twimg.com/media/HYafQyObwAAgY--.jpg",
+    "https://pbs.twimg.com/media/HYafQyZaUAABzCz.jpg"
+  ],
+  "game_count_field": "累計スタート（画像表記）",
+  "game_count_warning": "累計スタート is NOT necessarily the same definition as full daily actual games (including AT); do not directly compare it with strict-A >=6000G threshold",
+  "results": [
+    {
+      "rank": 1,
+      "number": 697,
+      "machine": "革命機ヴァルヴレイヴ",
+      "diff": 17586,
+      "cumulative_starts": 3540,
+      "announced_group_ids": [
+        "vvv"
+      ]
+    },
+    {
+      "rank": 2,
+      "number": 62,
+      "machine": "獣王",
+      "diff": 13576,
+      "cumulative_starts": 3179,
+      "announced_group_ids": []
+    },
+    {
+      "rank": 3,
+      "number": 136,
+      "machine": "スーパーブラックジャック",
+      "diff": 13118,
+      "cumulative_starts": 4181,
+      "announced_group_ids": []
+    },
+    {
+      "rank": 4,
+      "number": 610,
+      "machine": "モンスターハンターライズ:サンブレイク",
+      "diff": 13045,
+      "cumulative_starts": 3938,
+      "announced_group_ids": []
+    },
+    {
+      "rank": 5,
+      "number": 700,
+      "machine": "革命機ヴァルヴレイヴ",
+      "diff": 13023,
+      "cumulative_starts": 5577,
+      "announced_group_ids": [
+        "vvv"
+      ]
+    },
+    {
+      "rank": 6,
+      "number": 748,
+      "machine": "邪神ちゃんドロップキック",
+      "diff": 11976,
+      "cumulative_starts": 8418,
+      "announced_group_ids": [
+        "purple"
+      ]
+    },
+    {
+      "rank": 7,
+      "number": 1017,
+      "machine": "ソードアート・オンライン",
+      "diff": 11626,
+      "cumulative_starts": 3245,
+      "announced_group_ids": [
+        "purple"
+      ]
+    },
+    {
+      "rank": 8,
+      "number": 615,
+      "machine": "聖闘士星矢 黄金十二宮",
+      "diff": 10476,
+      "cumulative_starts": 3867,
+      "announced_group_ids": []
+    },
+    {
+      "rank": 9,
+      "number": 727,
+      "machine": "戦国乙女5",
+      "diff": 9845,
+      "cumulative_starts": 3628,
+      "announced_group_ids": []
+    },
+    {
+      "rank": 10,
+      "number": 640,
+      "machine": "炎炎ノ消防隊2",
+      "diff": 9441,
+      "cumulative_starts": 6419,
+      "announced_group_ids": []
+    }
+  ],
+  "notes": [
+    "Subset chosen by top diff, not an exhaustive daily outcome dataset.",
+    "Contains 4/10 displayed seats in announced groups (two vvv, two purple); cannot infer any group-wide setting share from selective top 10.",
+    "Post-event source is never permissible in same-day forecast features.",
+    "Observed largest diff is not proof of settings."
+  ],
+  "verification": "Read from two source image previews visually. Machine naming normalized for readability, diff/cumulative_starts copied from screenshot."
+}
