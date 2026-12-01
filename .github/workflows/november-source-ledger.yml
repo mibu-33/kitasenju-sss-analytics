@@ -6,6 +6,7 @@ on:
       - 'scripts/build_november_source_ledger.py'
       - 'tests/test_november_source_ledger.py'
       - 'public/reference/suika_rainbow_2026_11.json'
+      - 'public/reference/manager_x_original_links_2026_11.json'
       - 'data/records.json'
       - '.github/workflows/november-source-ledger.yml'
   workflow_dispatch:
