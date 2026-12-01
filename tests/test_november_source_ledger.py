@@ -56,7 +56,10 @@ assert d["coverage"]["independently_confirmed_settings"]==0
 assert d["safety"]["no_training_on_posthoc_manager_interpretation"] is True
 assert d["safety"]["negative_class_from_absent_report"]=="forbidden"
 assert all(x["eligible_for_confirmed_setting_training"] is False for x in d["days"])
-assert all(x["manager"]["exact_pre_event_post_verified"] is False for x in d["days"] if x["secondary_recap_section_found"])
+assert sum(x["manager"].get("exact_pre_event_post_verified",False) for x in d["days"])==13
+assert all(x["manager"].get("original_image_verified",False) is False for x in d["days"])
+assert all(x["manager"].get("original_x_api_checked",False) is False for x in d["days"])
+assert all(x["manager"].get("manager_hint_usable_as_machine_score",False) is False for x in d["days"])
 assert any(x["reported_categories"].get("full_rainbow") for x in d["days"])
 assert d["coverage"]["secondary_report_days"]==28
 assert d["coverage"]["secondary_report_empty_placeholders"]==["2026-11-24","2026-11-30"]
