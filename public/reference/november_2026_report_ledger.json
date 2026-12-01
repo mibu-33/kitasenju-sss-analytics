@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at_jst": "2026-12-01T16:23:26+09:00",
+  "generated_at_jst": "2026-12-01T16:24:22+09:00",
   "store": "ピーアーク北千住SSS",
   "source_recap": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
   "source_recap_type": "third_party_late_edited_monthly_compilation_not_original_x",
@@ -83,50 +83,6 @@
       {
         "date": "2026-11-01",
         "category": "full_rainbow"
-      },
-      {
-        "date": "2026-11-03",
-        "category": "full_machine"
-      },
-      {
-        "date": "2026-11-05",
-        "category": "full_machine"
-      },
-      {
-        "date": "2026-11-06",
-        "category": "full_machine"
-      },
-      {
-        "date": "2026-11-08",
-        "category": "full_machine"
-      },
-      {
-        "date": "2026-11-11",
-        "category": "full_machine"
-      },
-      {
-        "date": "2026-11-12",
-        "category": "full_machine"
-      },
-      {
-        "date": "2026-11-14",
-        "category": "full_machine"
-      },
-      {
-        "date": "2026-11-16",
-        "category": "full_machine"
-      },
-      {
-        "date": "2026-11-19",
-        "category": "full_rainbow"
-      },
-      {
-        "date": "2026-11-20",
-        "category": "full_machine"
-      },
-      {
-        "date": "2026-11-21",
-        "category": "full_machine"
       }
     ],
     "independently_confirmed_settings": 0
@@ -478,6 +434,7 @@
               "actual_mean_games": 6671,
               "actual_mean_diff": 4588,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -520,6 +477,7 @@
               "actual_mean_games": 6722,
               "actual_mean_diff": 3518,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -589,6 +547,7 @@
               "actual_mean_games": 5178,
               "actual_mean_diff": 3792,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -625,6 +584,7 @@
               "actual_mean_games": 6372,
               "actual_mean_diff": 2750,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -650,6 +610,7 @@
               "actual_mean_games": 3707,
               "actual_mean_diff": -723,
               "name_match_status": "contradicts_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -686,6 +647,7 @@
               "actual_mean_games": 5899,
               "actual_mean_diff": 850,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -725,6 +687,7 @@
               "actual_mean_games": 5497,
               "actual_mean_diff": -1701,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -764,6 +727,7 @@
               "actual_mean_games": 6192,
               "actual_mean_diff": 3745,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -785,6 +749,7 @@
               "actual_mean_games": 6499,
               "actual_mean_diff": 375,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -810,6 +775,7 @@
               "actual_mean_games": 3633,
               "actual_mean_diff": 2394,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -1326,6 +1292,7 @@
               "actual_mean_games": 6866,
               "actual_mean_diff": 4854,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -1368,6 +1335,7 @@
               "actual_mean_games": 5802,
               "actual_mean_diff": 1379,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -1443,6 +1411,7 @@
               "actual_mean_games": 5035,
               "actual_mean_diff": 2778,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -1479,6 +1448,7 @@
               "actual_mean_games": 5848,
               "actual_mean_diff": 3108,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -1515,6 +1485,7 @@
               "actual_mean_games": 4188,
               "actual_mean_diff": 5014,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -1549,6 +1520,7 @@
               "actual_mean_games": 4099,
               "actual_mean_diff": 5476,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -1571,6 +1543,7 @@
               "actual_mean_games": 7371,
               "actual_mean_diff": 686,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -1593,6 +1566,7 @@
               "actual_mean_games": 6291,
               "actual_mean_diff": 374,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -1615,6 +1589,7 @@
               "actual_mean_games": 3744,
               "actual_mean_diff": 160,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -1635,6 +1610,7 @@
               "actual_mean_games": 4790,
               "actual_mean_diff": 758,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -1655,6 +1631,7 @@
               "actual_mean_games": 6296,
               "actual_mean_diff": -576,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -1677,6 +1654,7 @@
               "actual_mean_games": 1668,
               "actual_mean_diff": 440,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -1690,7 +1668,7 @@
               ],
               "actual_installed_machine_labels": [
                 "からくり",
-                "ゴジラ対エヴァンゲリオン"
+                "ゴジエヴァ2"
               ],
               "checked_seats": 2,
               "missing_seats": [],
@@ -1699,6 +1677,7 @@
               "actual_mean_games": 5526,
               "actual_mean_diff": 3344,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": false,
               "setting_proven": false
             },
             {
@@ -1719,6 +1698,7 @@
               "actual_mean_games": 3297,
               "actual_mean_diff": -270,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -1739,6 +1719,7 @@
               "actual_mean_games": 5432,
               "actual_mean_diff": -2084,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -1761,6 +1742,7 @@
               "actual_mean_games": 2048,
               "actual_mean_diff": 3314,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -2213,6 +2195,7 @@
               "actual_mean_games": 5515,
               "actual_mean_diff": 8532,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -2255,6 +2238,7 @@
               "actual_mean_games": 4697,
               "actual_mean_diff": 6918,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -2330,6 +2314,7 @@
               "actual_mean_games": 5976,
               "actual_mean_diff": 2480,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -2366,6 +2351,7 @@
               "actual_mean_games": 6043,
               "actual_mean_diff": 4152,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -2393,7 +2379,7 @@
                 "ゴジエヴァ2"
               ],
               "actual_installed_machine_labels": [
-                "ゴジラ対エヴァンゲリオン"
+                "ゴジエヴァ2"
               ],
               "checked_seats": 4,
               "missing_seats": [],
@@ -2401,11 +2387,12 @@
               "negative_payout_seats": 2,
               "actual_mean_games": 6638,
               "actual_mean_diff": 856,
-              "name_match_status": "contradicts_claimed_machine",
+              "name_match_status": "edition_not_explicit_in_raw_inventory",
+              "machine_version_explicitly_confirmed": false,
               "setting_proven": false
             }
           ],
-          "contains_machine_name_conflict": true,
+          "contains_machine_name_conflict": false,
           "actual_settings_verified": false,
           "confidence": "verified_output_only"
         },
@@ -2439,6 +2426,7 @@
               "actual_mean_games": 5725,
               "actual_mean_diff": 4095,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -2462,6 +2450,7 @@
               "actual_mean_games": 4595,
               "actual_mean_diff": 4442,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -2483,6 +2472,7 @@
               "actual_mean_games": 4947,
               "actual_mean_diff": -202,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -2504,6 +2494,7 @@
               "actual_mean_games": 8672,
               "actual_mean_diff": 3357,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -2529,6 +2520,7 @@
               "actual_mean_games": 7390,
               "actual_mean_diff": 2989,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -2543,7 +2535,7 @@
               ],
               "actual_installed_machine_labels": [
                 "からくり",
-                "ゴジラ対エヴァンゲリオン"
+                "ゴジエヴァ2"
               ],
               "checked_seats": 3,
               "missing_seats": [],
@@ -2552,6 +2544,7 @@
               "actual_mean_games": 5551,
               "actual_mean_diff": 3838,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": false,
               "setting_proven": false
             },
             {
@@ -2566,7 +2559,7 @@
               ],
               "actual_installed_machine_labels": [
                 "かのかり",
-                "ゴジラ対エヴァンゲリオン"
+                "ゴジエヴァ2"
               ],
               "checked_seats": 3,
               "missing_seats": [],
@@ -2575,6 +2568,7 @@
               "actual_mean_games": 5828,
               "actual_mean_diff": -979,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": false,
               "setting_proven": false
             },
             {
@@ -2596,6 +2590,7 @@
               "actual_mean_games": 6023,
               "actual_mean_diff": 410,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -2621,6 +2616,7 @@
               "actual_mean_games": 5077,
               "actual_mean_diff": 1401,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -3089,6 +3085,7 @@
               "actual_mean_games": 4836,
               "actual_mean_diff": 7202,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -3131,6 +3128,7 @@
               "actual_mean_games": 4948,
               "actual_mean_diff": 8105,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -3203,6 +3201,7 @@
               "actual_mean_games": 4844,
               "actual_mean_diff": 2487,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -3237,7 +3236,8 @@
               "negative_payout_seats": 1,
               "actual_mean_games": 6031,
               "actual_mean_diff": 1887,
-              "name_match_status": "name_ambiguous_or_not_reported",
+              "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -3258,6 +3258,7 @@
               "actual_mean_games": 1306,
               "actual_mean_diff": -1278,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -3280,6 +3281,7 @@
               "actual_mean_games": 5834,
               "actual_mean_diff": 2035,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -3299,6 +3301,7 @@
               "actual_mean_games": 2705,
               "actual_mean_diff": -1008,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -3323,6 +3326,7 @@
               "actual_mean_games": 4528,
               "actual_mean_diff": 878,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -3342,6 +3346,7 @@
               "actual_mean_games": 864,
               "actual_mean_diff": -804,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -3363,6 +3368,7 @@
               "actual_mean_games": 4611,
               "actual_mean_diff": 6244,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -3384,6 +3390,7 @@
               "actual_mean_games": 3207,
               "actual_mean_diff": -280,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -3404,6 +3411,7 @@
               "actual_mean_games": 2764,
               "actual_mean_diff": -502,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -3424,6 +3432,7 @@
               "actual_mean_games": 3491,
               "actual_mean_diff": -2512,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -3444,6 +3453,7 @@
               "actual_mean_games": 2764,
               "actual_mean_diff": -502,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -3464,6 +3474,7 @@
               "actual_mean_games": 2954,
               "actual_mean_diff": 1084,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -3483,6 +3494,7 @@
               "actual_mean_games": 882,
               "actual_mean_diff": -859,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -3508,6 +3520,7 @@
               "actual_mean_games": 5055,
               "actual_mean_diff": 929,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -3527,6 +3540,7 @@
               "actual_mean_games": 3779,
               "actual_mean_diff": 747,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -3552,6 +3566,7 @@
               "actual_mean_games": 5619,
               "actual_mean_diff": -1716,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -3955,6 +3970,7 @@
               "actual_mean_games": 8367,
               "actual_mean_diff": 2710,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -3997,6 +4013,7 @@
               "actual_mean_games": 3986,
               "actual_mean_diff": 4988,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -4072,6 +4089,7 @@
               "actual_mean_games": 5144,
               "actual_mean_diff": 2772,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -4107,6 +4125,7 @@
               "actual_mean_games": 6101,
               "actual_mean_diff": -19,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -4134,7 +4153,7 @@
                 "ハッピージャグラーⅧ"
               ],
               "actual_installed_machine_labels": [
-                "ハッピージャグラーVⅢ"
+                "ハッピージャグラーVIII"
               ],
               "checked_seats": 4,
               "missing_seats": [],
@@ -4142,11 +4161,12 @@
               "negative_payout_seats": 2,
               "actual_mean_games": 4348,
               "actual_mean_diff": 946,
-              "name_match_status": "contradicts_claimed_machine",
+              "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
-          "contains_machine_name_conflict": true,
+          "contains_machine_name_conflict": false,
           "actual_settings_verified": false,
           "confidence": "verified_output_only"
         },
@@ -4177,6 +4197,7 @@
               "actual_mean_games": 5908,
               "actual_mean_diff": -80,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -4197,6 +4218,7 @@
               "actual_mean_games": 5888,
               "actual_mean_diff": -368,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -4217,6 +4239,7 @@
               "actual_mean_games": 4735,
               "actual_mean_diff": 1344,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -4237,6 +4260,7 @@
               "actual_mean_games": 6384,
               "actual_mean_diff": 808,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -4259,6 +4283,7 @@
               "actual_mean_games": 3076,
               "actual_mean_diff": -431,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -4279,6 +4304,7 @@
               "actual_mean_games": 4139,
               "actual_mean_diff": -3202,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -4299,6 +4325,7 @@
               "actual_mean_games": 5971,
               "actual_mean_diff": 1808,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -4319,6 +4346,7 @@
               "actual_mean_games": 5244,
               "actual_mean_diff": -1078,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -4339,6 +4367,7 @@
               "actual_mean_games": 4159,
               "actual_mean_diff": -622,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -4361,6 +4390,7 @@
               "actual_mean_games": 4154,
               "actual_mean_diff": 5191,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -4934,6 +4964,7 @@
               "actual_mean_games": 7362,
               "actual_mean_diff": 2404,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -4976,6 +5007,7 @@
               "actual_mean_games": 4096,
               "actual_mean_diff": 5017,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -5045,6 +5077,7 @@
               "actual_mean_games": 5442,
               "actual_mean_diff": 3404,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -5081,6 +5114,7 @@
               "actual_mean_games": 5164,
               "actual_mean_diff": -1702,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -5108,7 +5142,7 @@
                 "ハッピージャグVIII"
               ],
               "actual_installed_machine_labels": [
-                "ハッピージャグラーVⅢ"
+                "ハッピージャグラーVIII"
               ],
               "checked_seats": 4,
               "missing_seats": [],
@@ -5116,7 +5150,8 @@
               "negative_payout_seats": 0,
               "actual_mean_games": 6200,
               "actual_mean_diff": 1826,
-              "name_match_status": "contradicts_claimed_machine",
+              "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -5144,11 +5179,12 @@
               "negative_payout_seats": 1,
               "actual_mean_games": 9084,
               "actual_mean_diff": 3777,
-              "name_match_status": "contradicts_claimed_machine",
+              "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
-          "contains_machine_name_conflict": true,
+          "contains_machine_name_conflict": false,
           "actual_settings_verified": false,
           "confidence": "verified_output_only"
         },
@@ -5179,6 +5215,7 @@
               "actual_mean_games": 3305,
               "actual_mean_diff": 1038,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -5227,6 +5264,7 @@
               "actual_mean_games": 7964,
               "actual_mean_diff": 2211,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -5255,6 +5293,7 @@
               "actual_mean_games": 5362,
               "actual_mean_diff": 1288,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -5283,7 +5322,7 @@
               "actual_installed_machine_labels": [
                 "ゴーゴージャグラー3",
                 "ネオアイムジャグラーEX",
-                "ハッピージャグラーVⅢ",
+                "ハッピージャグラーVIII",
                 "マイV",
                 "マイVI",
                 "ミリオンゴッド‐神々の軌跡‐",
@@ -5298,6 +5337,7 @@
               "actual_mean_games": 6663,
               "actual_mean_diff": 4392,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -5323,6 +5363,7 @@
               "actual_mean_games": 4051,
               "actual_mean_diff": 1573,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -5368,6 +5409,7 @@
               "actual_mean_games": 4616,
               "actual_mean_diff": 704,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -5393,6 +5435,7 @@
               "actual_mean_games": 4051,
               "actual_mean_diff": -1048,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -5428,6 +5471,7 @@
               "actual_mean_games": 5650,
               "actual_mean_diff": 979,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -5453,6 +5497,7 @@
               "actual_mean_games": 4898,
               "actual_mean_diff": 2306,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -5898,6 +5943,7 @@
               "actual_mean_games": 7327,
               "actual_mean_diff": 10326,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -5940,6 +5986,7 @@
               "actual_mean_games": 5678,
               "actual_mean_diff": 421,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -6009,6 +6056,7 @@
               "actual_mean_games": 5116,
               "actual_mean_diff": 5408,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -6044,6 +6092,7 @@
               "actual_mean_games": 6805,
               "actual_mean_diff": 3141,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -6066,6 +6115,7 @@
               "actual_mean_games": 3220,
               "actual_mean_diff": 757,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -6107,6 +6157,7 @@
               "actual_mean_games": 3441,
               "actual_mean_diff": -218,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -6144,6 +6195,7 @@
               "actual_mean_games": 6014,
               "actual_mean_diff": 848,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -6175,6 +6227,7 @@
               "actual_mean_games": 5386,
               "actual_mean_diff": 3044,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -6212,6 +6265,7 @@
               "actual_mean_games": 4361,
               "actual_mean_diff": 4401,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -6237,6 +6291,7 @@
               "actual_mean_games": 5763,
               "actual_mean_diff": 2825,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -6260,6 +6315,7 @@
               "actual_mean_games": 6335,
               "actual_mean_diff": 1850,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -6764,6 +6820,7 @@
               "actual_mean_games": 5640,
               "actual_mean_diff": 895,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -6806,6 +6863,7 @@
               "actual_mean_games": 6412,
               "actual_mean_diff": 2053,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -6878,6 +6936,7 @@
               "actual_mean_games": 5769,
               "actual_mean_diff": 3660,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -6914,6 +6973,7 @@
               "actual_mean_games": 2662,
               "actual_mean_diff": -1156,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -6949,11 +7009,12 @@
               "negative_payout_seats": 3,
               "actual_mean_games": 4798,
               "actual_mean_diff": -379,
-              "name_match_status": "contradicts_claimed_machine",
+              "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
-          "contains_machine_name_conflict": true,
+          "contains_machine_name_conflict": false,
           "actual_settings_verified": false,
           "confidence": "verified_output_only"
         },
@@ -6984,6 +7045,7 @@
               "actual_mean_games": 3396,
               "actual_mean_diff": 408,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -7029,6 +7091,7 @@
               "actual_mean_games": 6534,
               "actual_mean_diff": 2571,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -7066,6 +7129,7 @@
               "actual_mean_games": 5745,
               "actual_mean_diff": 1407,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -7089,6 +7153,7 @@
               "actual_mean_games": 7404,
               "actual_mean_diff": 895,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -7110,6 +7175,7 @@
               "actual_mean_games": 5092,
               "actual_mean_diff": 856,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -7135,6 +7201,7 @@
               "actual_mean_games": 4093,
               "actual_mean_diff": -395,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -7177,6 +7244,7 @@
               "actual_mean_games": 4971,
               "actual_mean_diff": -697,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -7601,6 +7669,7 @@
               "actual_mean_games": 4788,
               "actual_mean_diff": 5981,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -7643,6 +7712,7 @@
               "actual_mean_games": 5816,
               "actual_mean_diff": 5719,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -7712,6 +7782,7 @@
               "actual_mean_games": 4507,
               "actual_mean_diff": 4003,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -7746,6 +7817,7 @@
               "actual_mean_games": 3822,
               "actual_mean_diff": -416,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -7766,6 +7838,7 @@
               "actual_mean_games": 99,
               "actual_mean_diff": -33,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -7786,6 +7859,7 @@
               "actual_mean_games": 5269,
               "actual_mean_diff": -480,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -7807,6 +7881,7 @@
               "actual_mean_games": 6314,
               "actual_mean_diff": 7817,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -7826,6 +7901,7 @@
               "actual_mean_games": 5860,
               "actual_mean_diff": 230,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -7849,6 +7925,7 @@
               "actual_mean_games": 5732,
               "actual_mean_diff": -129,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -7869,6 +7946,7 @@
               "actual_mean_games": 3822,
               "actual_mean_diff": -416,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -7889,6 +7967,7 @@
               "actual_mean_games": 5463,
               "actual_mean_diff": -4068,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -7912,6 +7991,7 @@
               "actual_mean_games": 1935,
               "actual_mean_diff": 3921,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -7931,6 +8011,7 @@
               "actual_mean_games": 4678,
               "actual_mean_diff": -1190,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -7956,6 +8037,7 @@
               "actual_mean_games": 4339,
               "actual_mean_diff": -150,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -7975,6 +8057,7 @@
               "actual_mean_games": 5860,
               "actual_mean_diff": 230,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -8000,6 +8083,7 @@
               "actual_mean_games": 4059,
               "actual_mean_diff": 5308,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -8643,6 +8727,7 @@
               "actual_mean_games": 5022,
               "actual_mean_diff": -4013,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -8685,6 +8770,7 @@
               "actual_mean_games": 4383,
               "actual_mean_diff": -526,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -8760,6 +8846,7 @@
               "actual_mean_games": 5429,
               "actual_mean_diff": 1934,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -8796,6 +8883,7 @@
               "actual_mean_games": 7157,
               "actual_mean_diff": 5535,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -8832,6 +8920,7 @@
               "actual_mean_games": 5810,
               "actual_mean_diff": -3620,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -8853,6 +8942,7 @@
               "actual_mean_games": 7053,
               "actual_mean_diff": 2697,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -8895,6 +8985,7 @@
               "actual_mean_games": 4614,
               "actual_mean_diff": 558,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -8915,6 +9006,7 @@
               "actual_mean_games": 3174,
               "actual_mean_diff": -1275,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -8935,6 +9027,7 @@
               "actual_mean_games": 3589,
               "actual_mean_diff": 12764,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -8955,6 +9048,7 @@
               "actual_mean_games": 2190,
               "actual_mean_diff": -130,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -8966,7 +9060,7 @@
                 "ゴジエヴァ2"
               ],
               "actual_installed_machine_labels": [
-                "ゴジラ対エヴァンゲリオン"
+                "ゴジエヴァ2"
               ],
               "checked_seats": 2,
               "missing_seats": [],
@@ -8974,7 +9068,8 @@
               "negative_payout_seats": 2,
               "actual_mean_games": 7100,
               "actual_mean_diff": -3442,
-              "name_match_status": "name_ambiguous_or_not_reported",
+              "name_match_status": "edition_not_explicit_in_raw_inventory",
+              "machine_version_explicitly_confirmed": false,
               "setting_proven": false
             }
           ],
@@ -9023,6 +9118,7 @@
               "actual_mean_games": 6639,
               "actual_mean_diff": 1432,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -9052,6 +9148,7 @@
               "actual_mean_games": 4614,
               "actual_mean_diff": 558,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -9092,6 +9189,7 @@
               "actual_mean_games": 4584,
               "actual_mean_diff": 4841,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -9118,6 +9216,7 @@
               "actual_mean_games": 4883,
               "actual_mean_diff": 2429,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -9157,6 +9256,7 @@
               "actual_mean_games": 2770,
               "actual_mean_diff": -775,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -9182,6 +9282,7 @@
               "actual_mean_games": 4222,
               "actual_mean_diff": 4699,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -9228,6 +9329,7 @@
               "actual_mean_games": 6348,
               "actual_mean_diff": 3601,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -9251,6 +9353,7 @@
               "actual_mean_games": 3360,
               "actual_mean_diff": 7321,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -9302,6 +9405,7 @@
               "actual_mean_games": 5516,
               "actual_mean_diff": 393,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -9927,6 +10031,7 @@
               "actual_mean_games": 5861,
               "actual_mean_diff": 3361,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -9969,6 +10074,7 @@
               "actual_mean_games": 3910,
               "actual_mean_diff": 1156,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -10038,6 +10144,7 @@
               "actual_mean_games": 5023,
               "actual_mean_diff": 1311,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -10074,6 +10181,7 @@
               "actual_mean_games": 2922,
               "actual_mean_diff": 1600,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -10096,6 +10204,7 @@
               "actual_mean_games": 4142,
               "actual_mean_diff": 2452,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -10130,11 +10239,12 @@
               "negative_payout_seats": 3,
               "actual_mean_games": 3356,
               "actual_mean_diff": -1884,
-              "name_match_status": "contradicts_claimed_machine",
+              "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
-          "contains_machine_name_conflict": true,
+          "contains_machine_name_conflict": false,
           "actual_settings_verified": false,
           "confidence": "verified_output_only"
         },
@@ -10180,6 +10290,7 @@
               "actual_mean_games": 5473,
               "actual_mean_diff": 420,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -10236,6 +10347,7 @@
               "actual_mean_games": 7275,
               "actual_mean_diff": 1426,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -10266,6 +10378,7 @@
               "actual_mean_games": 3503,
               "actual_mean_diff": -470,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -10304,6 +10417,7 @@
               "actual_mean_games": 3691,
               "actual_mean_diff": -303,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -10328,6 +10442,7 @@
               "actual_mean_games": 7691,
               "actual_mean_diff": 1476,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -10350,6 +10465,7 @@
               "actual_mean_games": 5492,
               "actual_mean_diff": 1739,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -10372,6 +10488,7 @@
               "actual_mean_games": 6826,
               "actual_mean_diff": 621,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -10403,6 +10520,7 @@
               "actual_mean_games": 4968,
               "actual_mean_diff": -1107,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -10494,6 +10612,7 @@
               "actual_mean_games": 7321,
               "actual_mean_diff": 2080,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -10969,6 +11088,7 @@
               "actual_mean_games": 4588,
               "actual_mean_diff": 3874,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -11011,6 +11131,7 @@
               "actual_mean_games": 4169,
               "actual_mean_diff": -248,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -11083,6 +11204,7 @@
               "actual_mean_games": 4760,
               "actual_mean_diff": 909,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -11118,6 +11240,7 @@
               "actual_mean_games": 4305,
               "actual_mean_diff": 4988,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -11152,11 +11275,12 @@
               "negative_payout_seats": 0,
               "actual_mean_games": 4640,
               "actual_mean_diff": 7515,
-              "name_match_status": "contradicts_claimed_machine",
+              "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
-          "contains_machine_name_conflict": true,
+          "contains_machine_name_conflict": false,
           "actual_settings_verified": false,
           "confidence": "verified_output_only"
         },
@@ -11187,6 +11311,7 @@
               "actual_mean_games": 4553,
               "actual_mean_diff": 6151,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -11209,6 +11334,7 @@
               "actual_mean_games": 906,
               "actual_mean_diff": 122,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -11229,6 +11355,7 @@
               "actual_mean_games": 7779,
               "actual_mean_diff": 1597,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -11251,6 +11378,7 @@
               "actual_mean_games": 7001,
               "actual_mean_diff": 1954,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -11273,6 +11401,7 @@
               "actual_mean_games": 6949,
               "actual_mean_diff": 3920,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -11293,6 +11422,7 @@
               "actual_mean_games": 2851,
               "actual_mean_diff": -566,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -11315,6 +11445,7 @@
               "actual_mean_games": 3130,
               "actual_mean_diff": 1973,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -11335,6 +11466,7 @@
               "actual_mean_games": 3872,
               "actual_mean_diff": -2312,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -11355,6 +11487,7 @@
               "actual_mean_games": 7376,
               "actual_mean_diff": -1502,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -11375,6 +11508,7 @@
               "actual_mean_games": 1910,
               "actual_mean_diff": 2697,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -11397,6 +11531,7 @@
               "actual_mean_games": 5108,
               "actual_mean_diff": -839,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -11799,6 +11934,7 @@
               "actual_mean_games": 3347,
               "actual_mean_diff": 11230,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -11841,6 +11977,7 @@
               "actual_mean_games": 5463,
               "actual_mean_diff": 5974,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -11913,6 +12050,7 @@
               "actual_mean_games": 5200,
               "actual_mean_diff": 2560,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -11950,6 +12088,7 @@
               "actual_mean_games": 3263,
               "actual_mean_diff": 2310,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -11987,6 +12126,7 @@
               "actual_mean_games": 5877,
               "actual_mean_diff": 1952,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -12010,6 +12150,7 @@
               "actual_mean_games": 2803,
               "actual_mean_diff": -837,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -12031,6 +12172,7 @@
               "actual_mean_games": 5951,
               "actual_mean_diff": 112,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -12056,6 +12198,7 @@
               "actual_mean_games": 6022,
               "actual_mean_diff": 2314,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -12077,6 +12220,7 @@
               "actual_mean_games": 3957,
               "actual_mean_diff": 1481,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -12098,6 +12242,7 @@
               "actual_mean_games": 3698,
               "actual_mean_diff": -1466,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -12121,6 +12266,7 @@
               "actual_mean_games": 5372,
               "actual_mean_diff": 315,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -12146,6 +12292,7 @@
               "actual_mean_games": 4436,
               "actual_mean_diff": 5361,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -12651,6 +12798,7 @@
               "actual_mean_games": 7654,
               "actual_mean_diff": -961,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -12693,6 +12841,7 @@
               "actual_mean_games": 5614,
               "actual_mean_diff": 4118,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -12762,6 +12911,7 @@
               "actual_mean_games": 6151,
               "actual_mean_diff": 2338,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -12797,6 +12947,7 @@
               "actual_mean_games": 6898,
               "actual_mean_diff": 4414,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -12833,7 +12984,8 @@
               "negative_payout_seats": 4,
               "actual_mean_games": 6639,
               "actual_mean_diff": -809,
-              "name_match_status": "contradicts_claimed_machine",
+              "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -12855,7 +13007,8 @@
               "negative_payout_seats": 0,
               "actual_mean_games": 8994,
               "actual_mean_diff": 5116,
-              "name_match_status": "contradicts_claimed_machine",
+              "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -12878,6 +13031,7 @@
               "actual_mean_games": 3894,
               "actual_mean_diff": 5398,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -12898,7 +13052,8 @@
               "negative_payout_seats": 1,
               "actual_mean_games": 5876,
               "actual_mean_diff": -473,
-              "name_match_status": "contradicts_claimed_machine",
+              "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -12912,7 +13067,7 @@
                 "ゴジエヴァ2"
               ],
               "actual_installed_machine_labels": [
-                "ゴジラ対エヴァンゲリオン"
+                "ゴジエヴァ2"
               ],
               "checked_seats": 4,
               "missing_seats": [],
@@ -12920,11 +13075,12 @@
               "negative_payout_seats": 2,
               "actual_mean_games": 6571,
               "actual_mean_diff": 700,
-              "name_match_status": "contradicts_claimed_machine",
+              "name_match_status": "edition_not_explicit_in_raw_inventory",
+              "machine_version_explicitly_confirmed": false,
               "setting_proven": false
             }
           ],
-          "contains_machine_name_conflict": true,
+          "contains_machine_name_conflict": false,
           "actual_settings_verified": false,
           "confidence": "verified_output_only"
         },
@@ -12973,6 +13129,7 @@
               "actual_mean_games": 7488,
               "actual_mean_diff": 1734,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -13065,6 +13222,7 @@
               "actual_mean_games": 4872,
               "actual_mean_diff": 1993,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -13527,6 +13685,7 @@
               "actual_mean_games": 5728,
               "actual_mean_diff": 4060,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -13569,6 +13728,7 @@
               "actual_mean_games": 5039,
               "actual_mean_diff": 2373,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -13641,6 +13801,7 @@
               "actual_mean_games": 5272,
               "actual_mean_diff": 2521,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -13677,6 +13838,7 @@
               "actual_mean_games": 6026,
               "actual_mean_diff": 2901,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -13711,6 +13873,7 @@
               "actual_mean_games": 8192,
               "actual_mean_diff": 2320,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -13749,6 +13912,7 @@
               "actual_mean_games": 6296,
               "actual_mean_diff": 1909,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -13772,6 +13936,7 @@
               "actual_mean_games": 5891,
               "actual_mean_diff": 2249,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -13814,6 +13979,7 @@
               "actual_mean_games": 5957,
               "actual_mean_diff": 1225,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -13849,6 +14015,7 @@
               "actual_mean_games": 5431,
               "actual_mean_diff": 1754,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -13872,6 +14039,7 @@
               "actual_mean_games": 8139,
               "actual_mean_diff": 1783,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -13893,6 +14061,7 @@
               "actual_mean_games": 5956,
               "actual_mean_diff": 1385,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -13918,6 +14087,7 @@
               "actual_mean_games": 7127,
               "actual_mean_diff": 1431,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -13943,6 +14113,7 @@
               "actual_mean_games": 5368,
               "actual_mean_diff": -348,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -14663,6 +14834,7 @@
               "actual_mean_games": 6430,
               "actual_mean_diff": 2763,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -14705,6 +14877,7 @@
               "actual_mean_games": 4888,
               "actual_mean_diff": 3780,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -14771,6 +14944,7 @@
               "actual_mean_games": 5266,
               "actual_mean_diff": 1638,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -14807,6 +14981,7 @@
               "actual_mean_games": 4802,
               "actual_mean_diff": 5353,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -14849,11 +15024,12 @@
               "negative_payout_seats": 5,
               "actual_mean_games": 3462,
               "actual_mean_diff": 1970,
-              "name_match_status": "contradicts_claimed_machine",
+              "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
-          "contains_machine_name_conflict": true,
+          "contains_machine_name_conflict": false,
           "actual_settings_verified": false,
           "confidence": "verified_output_only"
         },
@@ -14883,6 +15059,7 @@
               "actual_mean_games": 3768,
               "actual_mean_diff": 3090,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -14963,6 +15140,7 @@
               "actual_mean_games": 4945,
               "actual_mean_diff": 1516,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -15007,6 +15185,7 @@
               "actual_mean_games": 3462,
               "actual_mean_diff": 1970,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -15028,6 +15207,7 @@
               "actual_mean_games": 729,
               "actual_mean_diff": -707,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -15056,6 +15236,7 @@
               "actual_mean_games": 5222,
               "actual_mean_diff": -384,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -15077,6 +15258,7 @@
               "actual_mean_games": 3768,
               "actual_mean_diff": 3090,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -15118,6 +15300,7 @@
               "actual_mean_games": 5871,
               "actual_mean_diff": 1781,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -15140,6 +15323,7 @@
               "actual_mean_games": 2677,
               "actual_mean_diff": 1990,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -15165,6 +15349,7 @@
               "actual_mean_games": 6826,
               "actual_mean_diff": -1624,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -15207,6 +15392,7 @@
               "actual_mean_games": 5166,
               "actual_mean_diff": 2204,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -15235,6 +15421,7 @@
               "actual_mean_games": 4893,
               "actual_mean_diff": -711,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -15272,6 +15459,7 @@
               "actual_mean_games": 6337,
               "actual_mean_diff": 2168,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -15293,6 +15481,7 @@
               "actual_mean_games": 4387,
               "actual_mean_diff": -2458,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -15328,6 +15517,7 @@
               "actual_mean_games": 4387,
               "actual_mean_diff": -2458,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -15353,6 +15543,7 @@
               "actual_mean_games": 5281,
               "actual_mean_diff": -282,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -15817,6 +16008,7 @@
               "actual_mean_games": 6018,
               "actual_mean_diff": 4908,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -15859,6 +16051,7 @@
               "actual_mean_games": 4230,
               "actual_mean_diff": 2163,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -15931,6 +16124,7 @@
               "actual_mean_games": 4499,
               "actual_mean_diff": 812,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -15967,6 +16161,7 @@
               "actual_mean_games": 7446,
               "actual_mean_diff": 3618,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -16001,6 +16196,7 @@
               "actual_mean_games": 4826,
               "actual_mean_diff": 3388,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -16021,6 +16217,7 @@
               "actual_mean_games": 6835,
               "actual_mean_diff": 1724,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -16060,6 +16257,7 @@
               "actual_mean_games": 6341,
               "actual_mean_diff": 2799,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -16097,6 +16295,7 @@
               "actual_mean_games": 2523,
               "actual_mean_diff": 1413,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -16118,6 +16317,7 @@
               "actual_mean_games": 8218,
               "actual_mean_diff": 2158,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -16143,6 +16343,7 @@
               "actual_mean_games": 4210,
               "actual_mean_diff": 899,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -16166,6 +16367,7 @@
               "actual_mean_games": 5382,
               "actual_mean_diff": -2361,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -16189,6 +16391,7 @@
               "actual_mean_games": 3649,
               "actual_mean_diff": 2781,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -16210,6 +16413,7 @@
               "actual_mean_games": 2531,
               "actual_mean_diff": 1000,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -16235,6 +16439,7 @@
               "actual_mean_games": 2342,
               "actual_mean_diff": -541,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -16752,6 +16957,7 @@
               "actual_mean_games": 3277,
               "actual_mean_diff": 14488,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -16794,6 +17000,7 @@
               "actual_mean_games": 5314,
               "actual_mean_diff": 6879,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -16869,6 +17076,7 @@
               "actual_mean_games": 4398,
               "actual_mean_diff": 1826,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -16905,6 +17113,7 @@
               "actual_mean_games": 8024,
               "actual_mean_diff": -1128,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -16931,6 +17140,7 @@
               "actual_mean_games": 4731,
               "actual_mean_diff": -793,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -16959,6 +17169,7 @@
               "actual_mean_games": 4906,
               "actual_mean_diff": 567,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -16981,6 +17192,7 @@
               "actual_mean_games": 728,
               "actual_mean_diff": -319,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -17001,6 +17213,7 @@
               "actual_mean_games": 3708,
               "actual_mean_diff": -338,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -17020,7 +17233,8 @@
               "negative_payout_seats": 0,
               "actual_mean_games": 6140,
               "actual_mean_diff": 4170,
-              "name_match_status": "name_ambiguous_or_not_reported",
+              "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -17041,6 +17255,7 @@
               "actual_mean_games": 2001,
               "actual_mean_diff": -390,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -17061,6 +17276,7 @@
               "actual_mean_games": 6255,
               "actual_mean_diff": 3593,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -17087,6 +17303,7 @@
               "actual_mean_games": 5916,
               "actual_mean_diff": 4118,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -17115,6 +17332,7 @@
               "actual_mean_games": 3135,
               "actual_mean_diff": 1196,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -17138,6 +17356,7 @@
               "actual_mean_games": 3119,
               "actual_mean_diff": 886,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -17209,6 +17428,7 @@
               "actual_mean_games": 5188,
               "actual_mean_diff": 2877,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -17633,6 +17853,7 @@
               "actual_mean_games": 7090,
               "actual_mean_diff": 3666,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -17675,6 +17896,7 @@
               "actual_mean_games": 5643,
               "actual_mean_diff": 6632,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -17747,6 +17969,7 @@
               "actual_mean_games": 5075,
               "actual_mean_diff": 1152,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -17781,11 +18004,12 @@
               "negative_payout_seats": 1,
               "actual_mean_games": 4343,
               "actual_mean_diff": 4086,
-              "name_match_status": "contradicts_claimed_machine",
+              "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
-          "contains_machine_name_conflict": true,
+          "contains_machine_name_conflict": false,
           "actual_settings_verified": false,
           "confidence": "verified_output_only"
         },
@@ -17816,6 +18040,7 @@
               "actual_mean_games": 3192,
               "actual_mean_diff": 3592,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -17836,6 +18061,7 @@
               "actual_mean_games": 4292,
               "actual_mean_diff": 332,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -17856,6 +18082,7 @@
               "actual_mean_games": 2876,
               "actual_mean_diff": 320,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -17876,6 +18103,7 @@
               "actual_mean_games": 4834,
               "actual_mean_diff": 6498,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -17898,6 +18126,7 @@
               "actual_mean_games": 3052,
               "actual_mean_diff": 3710,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -17918,6 +18147,7 @@
               "actual_mean_games": 6444,
               "actual_mean_diff": 172,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -17938,6 +18168,7 @@
               "actual_mean_games": 6450,
               "actual_mean_diff": 312,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -17960,6 +18191,7 @@
               "actual_mean_games": 2368,
               "actual_mean_diff": 129,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -17980,6 +18212,7 @@
               "actual_mean_games": 5556,
               "actual_mean_diff": 1252,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -18002,6 +18235,7 @@
               "actual_mean_games": 3162,
               "actual_mean_diff": 18,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -18022,6 +18256,7 @@
               "actual_mean_games": 3637,
               "actual_mean_diff": 4228,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -18042,6 +18277,7 @@
               "actual_mean_games": 4308,
               "actual_mean_diff": -1716,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -18062,6 +18298,7 @@
               "actual_mean_games": 4545,
               "actual_mean_diff": -446,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -18084,6 +18321,7 @@
               "actual_mean_games": 3856,
               "actual_mean_diff": 4733,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -18623,6 +18861,7 @@
               "actual_mean_games": 5141,
               "actual_mean_diff": 3906,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -18665,6 +18904,7 @@
               "actual_mean_games": 5745,
               "actual_mean_diff": 2906,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -18731,6 +18971,7 @@
               "actual_mean_games": 4625,
               "actual_mean_diff": 2950,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -18767,6 +19008,7 @@
               "actual_mean_games": 1167,
               "actual_mean_diff": 741,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -18809,11 +19051,12 @@
               "negative_payout_seats": 7,
               "actual_mean_games": 5145,
               "actual_mean_diff": 879,
-              "name_match_status": "contradicts_claimed_machine",
+              "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
-          "contains_machine_name_conflict": true,
+          "contains_machine_name_conflict": false,
           "actual_settings_verified": false,
           "confidence": "verified_output_only"
         },
@@ -18846,6 +19089,7 @@
               "actual_mean_games": 7349,
               "actual_mean_diff": -144,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -18890,6 +19134,7 @@
               "actual_mean_games": 5145,
               "actual_mean_diff": 879,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -18913,6 +19158,7 @@
               "actual_mean_games": 7349,
               "actual_mean_diff": -144,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -18951,6 +19197,7 @@
               "actual_mean_games": 5939,
               "actual_mean_diff": 1080,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -18977,6 +19224,7 @@
               "actual_mean_games": 2766,
               "actual_mean_diff": 2549,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -19010,6 +19258,7 @@
               "actual_mean_games": 2063,
               "actual_mean_diff": -1293,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -19038,6 +19287,7 @@
               "actual_mean_games": 6812,
               "actual_mean_diff": 1126,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -19063,6 +19313,7 @@
               "actual_mean_games": 4061,
               "actual_mean_diff": -527,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -19098,6 +19349,7 @@
               "actual_mean_games": 6365,
               "actual_mean_diff": 226,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -19119,6 +19371,7 @@
               "actual_mean_games": 3777,
               "actual_mean_diff": -2681,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -19918,6 +20171,7 @@
               "actual_mean_games": 6610,
               "actual_mean_diff": 3535,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -19957,6 +20211,7 @@
               "actual_mean_games": 5596,
               "actual_mean_diff": -441,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -20023,6 +20278,7 @@
               "actual_mean_games": 5169,
               "actual_mean_diff": 2340,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -20059,6 +20315,7 @@
               "actual_mean_games": 4908,
               "actual_mean_diff": -230,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -20080,6 +20337,7 @@
               "actual_mean_games": 6057,
               "actual_mean_diff": 6221,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -20107,6 +20365,7 @@
               "actual_mean_games": 5462,
               "actual_mean_diff": 1780,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -20130,6 +20389,7 @@
               "actual_mean_games": 4833,
               "actual_mean_diff": 8576,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -20157,7 +20417,7 @@
                 "ゴジエヴァ2"
               ],
               "actual_installed_machine_labels": [
-                "ゴジラ対エヴァンゲリオン"
+                "ゴジエヴァ2"
               ],
               "checked_seats": 4,
               "missing_seats": [],
@@ -20165,11 +20425,12 @@
               "negative_payout_seats": 1,
               "actual_mean_games": 6320,
               "actual_mean_diff": 2116,
-              "name_match_status": "contradicts_claimed_machine",
+              "name_match_status": "edition_not_explicit_in_raw_inventory",
+              "machine_version_explicitly_confirmed": false,
               "setting_proven": false
             }
           ],
-          "contains_machine_name_conflict": true,
+          "contains_machine_name_conflict": false,
           "actual_settings_verified": false,
           "confidence": "verified_output_only"
         },
@@ -20243,7 +20504,7 @@
                 "とんスキ",
                 "アニマルスロットドッチ",
                 "アバサー",
-                "ゴジラ対エヴァンゲリオン",
+                "ゴジエヴァ2",
                 "ゴッドイーター リザレクション",
                 "ゴーゴージャグラー3",
                 "ゾンサガ",
@@ -20273,6 +20534,7 @@
               "actual_mean_games": 5508,
               "actual_mean_diff": 2759,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": false,
               "setting_proven": false
             }
           ],
@@ -20314,7 +20576,7 @@
               "actual_installed_machine_labels": [
                 "からくり",
                 "からくり2",
-                "ゴジラ対エヴァンゲリオン"
+                "ゴジエヴァ2"
               ],
               "checked_seats": 14,
               "missing_seats": [],
@@ -20323,6 +20585,7 @@
               "actual_mean_games": 5310,
               "actual_mean_diff": 5086,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": false,
               "setting_proven": false
             },
             {
@@ -20351,6 +20614,7 @@
               "actual_mean_games": 5071,
               "actual_mean_diff": 4686,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -20392,6 +20656,7 @@
               "actual_mean_games": 6338,
               "actual_mean_diff": 3305,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -20418,6 +20683,7 @@
               "actual_mean_games": 5729,
               "actual_mean_diff": 2801,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -20451,6 +20717,7 @@
               "actual_mean_games": 3343,
               "actual_mean_diff": 6513,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -20479,6 +20746,7 @@
               "actual_mean_games": 5615,
               "actual_mean_diff": 2588,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -20498,6 +20766,7 @@
               "actual_mean_games": 2723,
               "actual_mean_diff": 1315,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -20523,6 +20792,7 @@
               "actual_mean_games": 5758,
               "actual_mean_diff": 576,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -20563,6 +20833,7 @@
               "actual_mean_games": 5143,
               "actual_mean_diff": -380,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -20661,6 +20932,7 @@
               "actual_mean_games": 5741,
               "actual_mean_diff": 809,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -21416,6 +21688,7 @@
               "actual_mean_games": 5531,
               "actual_mean_diff": 9657,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -21458,6 +21731,7 @@
               "actual_mean_games": 4227,
               "actual_mean_diff": 6740,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -21530,6 +21804,7 @@
               "actual_mean_games": 5631,
               "actual_mean_diff": 5391,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -21568,6 +21843,7 @@
               "actual_mean_games": 5612,
               "actual_mean_diff": 4372,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -21610,6 +21886,7 @@
               "actual_mean_games": 4352,
               "actual_mean_diff": 284,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -21661,6 +21938,7 @@
               "actual_mean_games": 6919,
               "actual_mean_diff": 1885,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -21728,6 +22006,7 @@
               "actual_mean_games": 6530,
               "actual_mean_diff": 2194,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -21763,6 +22042,7 @@
               "actual_mean_games": 7642,
               "actual_mean_diff": 1653,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -21784,6 +22064,7 @@
               "actual_mean_games": 8085,
               "actual_mean_diff": 1076,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -21805,6 +22086,7 @@
               "actual_mean_games": 8084,
               "actual_mean_diff": 294,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -21828,6 +22110,7 @@
               "actual_mean_games": 4846,
               "actual_mean_diff": 1453,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -21848,7 +22131,8 @@
               "negative_payout_seats": 0,
               "actual_mean_games": 8824,
               "actual_mean_diff": 6670,
-              "name_match_status": "name_ambiguous_or_not_reported",
+              "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -21872,6 +22156,7 @@
               "actual_mean_games": 6150,
               "actual_mean_diff": 5203,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -21905,6 +22190,7 @@
               "actual_mean_games": 1658,
               "actual_mean_diff": -474,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -21936,6 +22222,7 @@
               "actual_mean_games": 6228,
               "actual_mean_diff": 2453,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -21955,6 +22242,7 @@
               "actual_mean_games": 3825,
               "actual_mean_diff": 3827,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -21980,6 +22268,7 @@
               "actual_mean_games": 4428,
               "actual_mean_diff": 5147,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -22022,6 +22311,7 @@
               "actual_mean_games": 5340,
               "actual_mean_diff": 6812,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -22457,6 +22747,7 @@
               "actual_mean_games": 8641,
               "actual_mean_diff": -7153,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -22499,6 +22790,7 @@
               "actual_mean_games": 5852,
               "actual_mean_diff": 3590,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -22574,6 +22866,7 @@
               "actual_mean_games": 5665,
               "actual_mean_diff": 3025,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -22613,6 +22906,7 @@
               "actual_mean_games": 7674,
               "actual_mean_diff": -1888,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -22635,6 +22929,7 @@
               "actual_mean_games": 5936,
               "actual_mean_diff": 3177,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -22672,6 +22967,7 @@
               "actual_mean_games": 6814,
               "actual_mean_diff": 1768,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -22695,6 +22991,7 @@
               "actual_mean_games": 6445,
               "actual_mean_diff": 329,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -22718,6 +23015,7 @@
               "actual_mean_games": 6920,
               "actual_mean_diff": 2196,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -22743,6 +23041,7 @@
               "actual_mean_games": 6705,
               "actual_mean_diff": 2013,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -22764,6 +23063,7 @@
               "actual_mean_games": 3809,
               "actual_mean_diff": -2162,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -22785,6 +23085,7 @@
               "actual_mean_games": 4371,
               "actual_mean_diff": 1453,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -22810,6 +23111,7 @@
               "actual_mean_games": 4573,
               "actual_mean_diff": 651,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -23380,6 +23682,7 @@
               "actual_mean_games": 6986,
               "actual_mean_diff": 3275,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -23422,6 +23725,7 @@
               "actual_mean_games": 4886,
               "actual_mean_diff": 8345,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -23494,6 +23798,7 @@
               "actual_mean_games": 4665,
               "actual_mean_diff": 2757,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -23530,6 +23835,7 @@
               "actual_mean_games": 8865,
               "actual_mean_diff": 4060,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -23564,6 +23870,7 @@
               "actual_mean_games": 6364,
               "actual_mean_diff": 5677,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -23584,6 +23891,7 @@
               "actual_mean_games": 6137,
               "actual_mean_diff": 3696,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -23595,7 +23903,7 @@
                 "ハッピージャグVIII"
               ],
               "actual_installed_machine_labels": [
-                "ハッピージャグラーVⅢ"
+                "ハッピージャグラーVIII"
               ],
               "checked_seats": 2,
               "missing_seats": [],
@@ -23603,7 +23911,8 @@
               "negative_payout_seats": 1,
               "actual_mean_games": 3846,
               "actual_mean_diff": 1138,
-              "name_match_status": "name_ambiguous_or_not_reported",
+              "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -23624,6 +23933,7 @@
               "actual_mean_games": 7343,
               "actual_mean_diff": 1377,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -23646,6 +23956,7 @@
               "actual_mean_games": 7152,
               "actual_mean_diff": 765,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -23668,6 +23979,7 @@
               "actual_mean_games": 2232,
               "actual_mean_diff": -1006,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -23688,6 +24000,7 @@
               "actual_mean_games": 5444,
               "actual_mean_diff": -2773,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -23710,6 +24023,7 @@
               "actual_mean_games": 3642,
               "actual_mean_diff": -250,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -23732,6 +24046,7 @@
               "actual_mean_games": 3290,
               "actual_mean_diff": 1358,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -23745,7 +24060,7 @@
               ],
               "actual_installed_machine_labels": [
                 "かのかり",
-                "ゴジラ対エヴァンゲリオン"
+                "ゴジエヴァ2"
               ],
               "checked_seats": 2,
               "missing_seats": [],
@@ -23754,6 +24069,7 @@
               "actual_mean_games": 3930,
               "actual_mean_diff": 109,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": false,
               "setting_proven": false
             },
             {
@@ -23774,6 +24090,7 @@
               "actual_mean_games": 3763,
               "actual_mean_diff": -430,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -23794,6 +24111,7 @@
               "actual_mean_games": 2306,
               "actual_mean_diff": -170,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -23816,6 +24134,7 @@
               "actual_mean_games": 3208,
               "actual_mean_diff": 1788,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -23836,6 +24155,7 @@
               "actual_mean_games": 5599,
               "actual_mean_diff": 150,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -24535,6 +24855,7 @@
               "actual_mean_games": 7139,
               "actual_mean_diff": -1027,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -24577,6 +24898,7 @@
               "actual_mean_games": 5590,
               "actual_mean_diff": 5658,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -24652,6 +24974,7 @@
               "actual_mean_games": 4843,
               "actual_mean_diff": 2559,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -24687,6 +25010,7 @@
               "actual_mean_games": 8716,
               "actual_mean_diff": 4668,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -24708,6 +25032,7 @@
               "actual_mean_games": 3364,
               "actual_mean_diff": 1409,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -24744,6 +25069,7 @@
               "actual_mean_games": 6747,
               "actual_mean_diff": 3596,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -24766,6 +25092,7 @@
               "actual_mean_games": 4572,
               "actual_mean_diff": -328,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -24808,6 +25135,7 @@
               "actual_mean_games": 5728,
               "actual_mean_diff": 1477,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -24855,6 +25183,7 @@
               "actual_mean_games": 6493,
               "actual_mean_diff": 2462,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -24877,6 +25206,7 @@
               "actual_mean_games": 3064,
               "actual_mean_diff": 11170,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -24905,6 +25235,7 @@
               "actual_mean_games": 4866,
               "actual_mean_diff": 9514,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -24926,6 +25257,7 @@
               "actual_mean_games": 4990,
               "actual_mean_diff": -906,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -24954,7 +25286,7 @@
               "actual_installed_machine_labels": [
                 "ゴーゴージャグラー3",
                 "ネオアイムジャグラーEX",
-                "ハッピージャグラーVⅢ",
+                "ハッピージャグラーVIII",
                 "マイV",
                 "マイVI",
                 "ミリオンゴッド‐神々の軌跡‐",
@@ -24969,6 +25301,7 @@
               "actual_mean_games": 7205,
               "actual_mean_diff": 972,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -24991,6 +25324,7 @@
               "actual_mean_games": 1449,
               "actual_mean_diff": 1911,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -25016,6 +25350,7 @@
               "actual_mean_games": 3551,
               "actual_mean_diff": -2036,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -25054,6 +25389,7 @@
               "actual_mean_games": 4524,
               "actual_mean_diff": 6472,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -25078,6 +25414,7 @@
               "actual_mean_games": 7018,
               "actual_mean_diff": 3652,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -25106,6 +25443,7 @@
               "actual_mean_games": 8124,
               "actual_mean_diff": 1802,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -25130,6 +25468,7 @@
               "actual_mean_games": 4426,
               "actual_mean_diff": -421,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -25154,6 +25493,7 @@
               "actual_mean_games": 3876,
               "actual_mean_diff": 1042,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -25182,6 +25522,7 @@
               "actual_mean_games": 5296,
               "actual_mean_diff": 1852,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -25227,6 +25568,7 @@
               "actual_mean_games": 6055,
               "actual_mean_diff": 6064,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -25682,6 +26024,7 @@
               "actual_mean_games": 5729,
               "actual_mean_diff": 132,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -25724,6 +26067,7 @@
               "actual_mean_games": 4807,
               "actual_mean_diff": 2772,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -25796,6 +26140,7 @@
               "actual_mean_games": 4345,
               "actual_mean_diff": 1486,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -25831,6 +26176,7 @@
               "actual_mean_games": 3679,
               "actual_mean_diff": 1152,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -25874,6 +26220,7 @@
               "actual_mean_games": 3667,
               "actual_mean_diff": 930,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -25908,6 +26255,7 @@
               "actual_mean_games": 4126,
               "actual_mean_diff": -1386,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -25947,6 +26295,7 @@
               "actual_mean_games": 4589,
               "actual_mean_diff": 2516,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -25982,6 +26331,7 @@
               "actual_mean_games": 4761,
               "actual_mean_diff": 1853,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -26005,6 +26355,7 @@
               "actual_mean_games": 5870,
               "actual_mean_diff": 3459,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -26030,6 +26381,7 @@
               "actual_mean_games": 3484,
               "actual_mean_diff": -403,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -26055,6 +26407,7 @@
               "actual_mean_games": 5588,
               "actual_mean_diff": 6570,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -26618,6 +26971,7 @@
               "actual_mean_games": 6528,
               "actual_mean_diff": 1884,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -26660,6 +27014,7 @@
               "actual_mean_games": 5218,
               "actual_mean_diff": 4384,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -26732,6 +27087,7 @@
               "actual_mean_games": 5713,
               "actual_mean_diff": 2250,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -26767,6 +27123,7 @@
               "actual_mean_games": 5244,
               "actual_mean_diff": -106,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -26804,6 +27161,7 @@
               "actual_mean_games": 4349,
               "actual_mean_diff": 1267,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -26827,6 +27185,7 @@
               "actual_mean_games": 6808,
               "actual_mean_diff": 2646,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -26850,6 +27209,7 @@
               "actual_mean_games": 6788,
               "actual_mean_diff": 301,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -26871,6 +27231,7 @@
               "actual_mean_games": 6926,
               "actual_mean_diff": 3205,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -26896,6 +27257,7 @@
               "actual_mean_games": 4419,
               "actual_mean_diff": 416,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -26935,6 +27297,7 @@
               "actual_mean_games": 7435,
               "actual_mean_diff": 1584,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -26955,6 +27318,7 @@
               "actual_mean_games": 8800,
               "actual_mean_diff": 3776,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -26980,6 +27344,7 @@
               "actual_mean_games": 6108,
               "actual_mean_diff": 1361,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -27003,6 +27368,7 @@
               "actual_mean_games": 7197,
               "actual_mean_diff": -943,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -27025,6 +27391,7 @@
               "actual_mean_games": 5832,
               "actual_mean_diff": 7215,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -27058,6 +27425,7 @@
               "actual_mean_games": 5090,
               "actual_mean_diff": -1571,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -27077,6 +27445,7 @@
               "actual_mean_games": 4796,
               "actual_mean_diff": 11610,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -27096,6 +27465,7 @@
               "actual_mean_games": 9067,
               "actual_mean_diff": -3699,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -27115,6 +27485,7 @@
               "actual_mean_games": 7615,
               "actual_mean_diff": -806,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -27134,6 +27505,7 @@
               "actual_mean_games": 504,
               "actual_mean_diff": 133,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -27153,6 +27525,7 @@
               "actual_mean_games": 4008,
               "actual_mean_diff": 2992,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -27172,6 +27545,7 @@
               "actual_mean_games": 2034,
               "actual_mean_diff": -49,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -27191,6 +27565,7 @@
               "actual_mean_games": 5626,
               "actual_mean_diff": 6443,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -27220,6 +27595,7 @@
               "actual_mean_games": 6020,
               "actual_mean_diff": 1675,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -27662,6 +28038,7 @@
               "actual_mean_games": 3867,
               "actual_mean_diff": 7534,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -27704,6 +28081,7 @@
               "actual_mean_games": 5732,
               "actual_mean_diff": -1152,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -27776,6 +28154,7 @@
               "actual_mean_games": 5249,
               "actual_mean_diff": 1791,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -27815,6 +28194,7 @@
               "actual_mean_games": 9499,
               "actual_mean_diff": 3808,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -27849,6 +28229,7 @@
               "actual_mean_games": 7498,
               "actual_mean_diff": 2130,
               "name_match_status": "matching_claimed_machine",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -27894,6 +28275,7 @@
               "actual_mean_games": 6165,
               "actual_mean_diff": 2340,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -27931,6 +28313,7 @@
               "actual_mean_games": 5863,
               "actual_mean_diff": 2025,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -27952,6 +28335,7 @@
               "actual_mean_games": 4378,
               "actual_mean_diff": 1101,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -27973,6 +28357,7 @@
               "actual_mean_games": 4784,
               "actual_mean_diff": 2105,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             },
             {
@@ -27998,6 +28383,7 @@
               "actual_mean_games": 4612,
               "actual_mean_diff": 1833,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
@@ -28040,6 +28426,7 @@
               "actual_mean_games": 5214,
               "actual_mean_diff": -1220,
               "name_match_status": "name_ambiguous_or_not_reported",
+              "machine_version_explicitly_confirmed": true,
               "setting_proven": false
             }
           ],
