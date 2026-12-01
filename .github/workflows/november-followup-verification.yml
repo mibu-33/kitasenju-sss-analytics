@@ -1,0 +1,51 @@
+name: Verify November manager X posts and all-rainbow followups
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/verify_november_followups.py'
+      - 'tests/test_november_followups.py'
+      - 'public/reference/november_2026_followup_sources.json'
+      - 'public/reference/manager_x_original_links_2026_11.json'
+      - 'data/records.json'
+      - '.github/workflows/november-followup-verification.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sss-november-followup-verification
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Cross-check 11/1 and 11/24 machine and slot outcomes and 13 dated manager posts
+        run: python -m scripts.verify_november_followups
+      - name: Test no-setting-proof policy and status timing
+        run: python tests/test_november_followups.py
+      - name: Commit verified output report from fresh latest repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python -m scripts.verify_november_followups
+            python tests/test_november_followups.py
+            git add public/november_followup_results.json
+            if git diff --cached --quiet; then
+              echo "No changed verified report"
+              exit 0
+            fi
+            git commit -m "research: publish checked Nov1 Nov24 Nov30 results and manager X status links"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+          done
+          echo "Failed to publish verification" >&2
+          exit 1
