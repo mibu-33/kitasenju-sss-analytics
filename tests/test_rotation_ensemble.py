@@ -60,7 +60,8 @@ assert report["forecast"]["x_rotation_pool_seats_total"]==len(advertised)
 assert all(row["number"] in advertised for row in report["forecast"]["x_rotation_pool_top20_seats"])
 assert all(row["x_announced_rotation_group_ids"] for row in report["forecast"]["x_rotation_pool_top20_machines"])
 
-assert any(x["x_roster_bonus"]>0 for x in report["forecast"]["machine_top20"])
+assert report["forecast"]["x_announcement"]["primary_x_roster_verified"] is False
+assert all(x["x_roster_bonus"]==0 for x in report["forecast"]["machine_top20"]), "Unverified X roster must never boost prediction rankings"
 assert report["forecast"]["machine_top20"]
 assert report["forecast"]["column_top20"]
 assert report["forecast"]["physical_run_top20"]
