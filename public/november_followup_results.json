@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at_jst": "2026-12-01T16:48:02+09:00",
+  "generated_at_jst": "2026-12-01T16:48:54+09:00",
   "venue": "ピーアーク北千住SSS",
   "source_references": [
     "public/reference/november_2026_followup_sources.json",
@@ -691,7 +691,8 @@
   "summary": {
     "machine_name_conflicts_confirmed": 1,
     "post_event_report_groups_payout_correlated": 3,
-    "post_event_report_groups_checked": 18,
+    "post_event_report_groups_checked": 3,
+    "additional_unverified_publisher_category_groups": 15,
     "manager_author_status_mirrors_with_precise_pregame_time": 14,
     "manager_media_images_verified": 0,
     "nov30_aggregate_conflicts": 1,
