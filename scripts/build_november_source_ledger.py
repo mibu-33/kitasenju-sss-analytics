@@ -83,6 +83,9 @@ def fetch_recap():
     soup=BeautifulSoup(resp.text,"html.parser")
     article=soup.find("article") or soup
     lines=[re.sub(r"\s+"," ",l).strip() for l in article.get_text("\n",strip=True).splitlines()]
+    # note.com renders the corner-bracket markers in HTML as 【...】 rather
+    # than the note editor's 〖...〗, unlike search-engine markdown output.
+    lines=[l.replace("【","〖").replace("】","〗") for l in lines]
     return [l for l in lines if l]
 
 def sections(lines):
