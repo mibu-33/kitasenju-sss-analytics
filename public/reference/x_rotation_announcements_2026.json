@@ -54,6 +54,23 @@
       "note": "Original posting timestamp for each day's image not independently confirmed"
     },
     {
+      "start": "2026-11-09",
+      "end": "2026-11-15",
+      "name": "七珍万宝7Days",
+      "group_ids": [
+        "vvv",
+        "vvv2",
+        "karakuri",
+        "karakuri2",
+        "purple",
+        "blue"
+      ],
+      "availability_for_historical_backtest": "not_verified",
+      "source_type": "November after-the-fact archive reproducing daily X posts",
+      "source_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+      "note": "November 9 first day and November 15 seventh day confirmed in retrospective compilation; posting timestamps for each daily card not confirmed, do not leak into historical forecasts"
+    },
+    {
       "start": "2026-11-16",
       "end": "2026-11-22",
       "name": "週刊りみっとくん",
@@ -88,7 +105,7 @@
     },
     {
       "start": "2026-11-30",
-      "end": "2026-12-04",
+      "end": "2026-12-06",
       "name": "週刊りみっとくん",
       "group_ids": [
         "vvv",
@@ -104,7 +121,8 @@
       "source_url": "https://www.sotwe.com/suicaa_melonn31",
       "crosscheck_url": "https://www.sotwe.com/slot_channel_",
       "schedule_url": "https://raiten-ex.com/%E6%9D%B1%E4%BA%AC%E9%83%BD-%E3%83%94%E3%83%BC%E3%82%A2%E3%83%BC%E3%82%AF%E5%8C%97%E5%8D%83%E4%BD%8FSSS/",
-      "note": "Dates known as of Nov 30 from published event calendar. Each listed group is a rotation POOL candidate, not a promise each one wins on every date."
+      "note": "The 11/30–12/6 seven-day campaign range is independently visible in period event announcements. Six eligible groups are weekly roster candidates, not daily confirmed winners.",
+      "secondary_source_url": "https://triplex777.com/detail/index.php?id=1102&mode=kotei_on&tid=849370"
     }
   ],
   "photo_evidence": [
@@ -158,5 +176,7 @@
     "Promoter recommendation images are not independent proofs of settings or promised same-day winners.",
     "Blue and purple are area pools, not identified individual winner machines or physically verified adjacent seats.",
     "Never use post-event recap as information available on the day being recapped."
-  ]
+  ],
+  "project_mode": "programs_separated",
+  "source_quality_note": "Prior monthly note reproduces X announcement text but original publication timestamps have not been individually authenticated for historical dates. Historical group backtests are descriptive only; active campaign after its pre-target announcement may be prospective."
 }
