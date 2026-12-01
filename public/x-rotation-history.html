@@ -35,6 +35,12 @@ th{color:#b0c4da;font-weight:600}.rate{text-align:right;font-variant-numeric:tab
 <div class="grid" id="audit-summary"></div><div id="audit-details" class="note"></div>
 <p class="tiny"><a href="https://github.com/mibu-33/kitasenju-sss-analytics/blob/main/public/x_evidence_audit.json" target="_blank" rel="noopener">監査結果JSONと個々の検査項目を見る</a></p>
 </section>
+<section><h2>実例：11/25 ワールドダイスター「全🌈」報告の検証</h2>
+<p class="note">Xの結果まとめでは70〜73番を全🌈と報告。独立した日別台データとアプリの実データを照合しても、設定6を直接確認したことにはならない。</p>
+<div class="grid" id="rainbow-audit-summary"></div>
+<div class="table"><table><thead><tr><th>台番号</th><th>G数</th><th class="rate">差枚</th><th class="rate">強A代理</th><th>出玉照合</th></tr></thead><tbody id="rainbow-audit-rows"></tbody></table></div>
+<p class="note"><a href="https://slo-navi.com/data/2026-11-25-11400/" target="_blank" rel="noopener">11/25の台別実データ</a>と<a href="https://note.com/akb_sss_shisa/n/n41e9c59526b7" target="_blank" rel="noopener">全🌈の掲載元（二次まとめ）</a>を分けて確認。</p>
+</section>
 <section><h2>28日分の過去検証</h2><p class="note">当日のデータを予測に使わず、過去の強A割合から予測。列・機種の入替を完全には捕捉できないため、あくまで代理指標の妥当性を見る。</p>
 <div class="grid" id="modelstats"></div></section>
 <section><h2>企画別：6グループの実測傾向</h2>
@@ -113,6 +119,16 @@ function show(dataObj,evidence,outcome,audit){
   ['矛盾で隔離',audit.review_counts.quarantine||0,'予測の正解に不使用'],
   ['設定確定の根拠',0,'現時点で独立確認できた件数']
  ].map(row=>item(...row)).join('');
+ const rc=audit.rainbow_case_study;
+ $('rainbow-audit-summary').innerHTML=[
+   ['日別実測の一致',rc.internal_diff_matches+'/'+rc.count+'台','台番号・機種・差枚の実データ照合'],
+   ['強A代理に該当',rc.observed_strict_A_count+'/'+rc.count+'台','6,000Gかつ差枚+1,500枚以上'],
+   ['設定6の確認',rc.setting_6_verified?'あり':'なし','出玉や第三者🌈報告は設定の証明ではない']
+ ].map(x=>item(...x)).join('');
+ $('rainbow-audit-rows').innerHTML=rc.seats.map(x=>'<tr><td>'+x.number+'</td><td>'+x.external_games.toLocaleString()+'</td>'+
+  '<td class="rate">'+(x.external_diff>0?'+':'')+x.external_diff.toLocaleString()+'</td>'+
+  '<td class="rate">'+(x.is_strict_A_proxy?'該当':'非該当')+'</td>'+
+  '<td>'+(x.difference_corresponds_within_100?'一致':'未確認')+'</td></tr>').join('');
  $('audit-details').innerHTML='<p><strong>店舗の混同を修正：</strong>正しい店はピーアーク北千住SSS（千住旭町3-5）。ピーアーク北千住（別店舗）のURLは除外済み。</p>'+
    '<p>6グループ告知は月間転載の記載で、元のX告知画像と投稿時刻を確認できていない。候補として表示するだけで、予測加点には使わない。</p>'+
    '<p>スイカの全🌈掲載 '+audit.reported_all_rainbow_days.date_count+'日分も、元の投稿日が揃うまでは報告扱い。設定6の確定ラベルは0件。</p>';
