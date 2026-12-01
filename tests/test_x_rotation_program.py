@@ -28,7 +28,9 @@ assert x.history_score([],"2026-11-03","recent")==0.
 d=json.loads((ROOT/"public"/"x_rotation_program_results.json").read_text(encoding="utf-8"))
 assert d["schema"]==1
 assert d["target_date"]>d["last_daily_source_date"]
-assert d["forecast"]["source_is_available_before_target"] is True
+assert d["forecast"]["program_calendar_reported_before_target"] is True
+assert d["forecast"]["source_is_available_before_target"] is False
+assert d["forecast"]["roster_integrity"]=="secondary_repost_unverified_original_x_timestamp"
 assert d["campaign_calendar"][-1]["end"]=="2026-12-06"
 assert len(d["campaign_calendar"])==5
 assert len(d["historical_days"])>=25
