@@ -83,7 +83,10 @@ function render(d){
  if(a?.active){
    $('x-roster').innerHTML='<p class="note">'+esc(a.campaign)+'：'+esc(a.campaign_from)+'〜'+esc(a.campaign_through)+' ／ 対象候補の掲載リスト（当日設定の確約ではない）</p><div class="roster">'+
      a.groups.map(g=>'<span>'+esc(g.name)+' <small>('+g.seat_count+'台)</small></span>').join('')+
-     '</div><p class="note">予測では機種名の明示を強めに、色別エリアの広い対象範囲を弱めに補正。補正値そのものはまだ未検証です。</p>';
+     '</div><p class="note">'+(a.primary_x_roster_verified?
+       '原本の投稿日時を確認済み。ただし告知対象を当日の高設定と扱わず、加点は探索的です。':
+       '【要検証】6候補枠はX告知の転載情報。元投稿の画像・公開時刻が確認できていないため、機種・エリアの表示だけに使用し、予測スコアには加点しません。')+
+       ' <a href="x-rotation-history.html">情報源と監査を見る</a></p>';
    const scopedM=d.forecast.x_rotation_pool_top20_machines||[];
    const scopedS=d.forecast.x_rotation_pool_top20_seats||[];
    const total=d.forecast.x_rotation_pool_seats_total||0;
