@@ -42,7 +42,8 @@ assert(november.coverage.secondary_report_empty_placeholders.includes('2026-11-3
 assert(november.coverage.days_with_any_conflicts.includes('2026-11-01'));
 assert(november.days.every(x=>!x.eligible_for_confirmed_setting_training));
 assert(november.days.some(x=>x.date==='2026-11-29'&&x.reported_categories.full_rainbow.reported_numbers.includes(119)));
-assert(november.days.find(x=>x.date==='2026-11-30').manager.exact_pre_event_post_verified===false);
+assert(november.days.find(x=>x.date==='2026-11-30').manager.exact_pre_event_post_verified===true);
+assert(november.days.find(x=>x.date==='2026-11-30').manager.original_image_verified===false);
 const followup=JSON.parse(fs.readFileSync('public/november_followup_results.json','utf8'));
 assert(novHtml.includes('november_followup_results.json'),'follow-up verification must render in date UI');
 assert(novHtml.includes('id="nov-followup"'),'individual November follow-up section missing');
