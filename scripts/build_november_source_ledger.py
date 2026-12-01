@@ -192,6 +192,13 @@ def normalize_claims(mentioned,raw_days):
                                   "factual_number_groups":[],
                                   "numbered_mentions":0,"unnumbered_mentions":0})
         nums=numbers_of_line(text)
+        # 末尾⑦ / 青エリア末尾⑦ denotes a terminal DIGIT, not seat 7.
+        # With no explicit "7番台" wording, ignore one-digit suffixes in
+        # numbered seat verification. Keep the digit as a non-seat clue.
+        if typ in ("tail","area_tail"):
+            g.setdefault("excluded_terminal_digits",[])
+            g["excluded_terminal_digits"].extend(n for n in nums if n<10)
+            nums=[n for n in nums if n>=10]
         tokens=machine_tokens(text)
         g["reported_numbers"].extend(nums)
         g["reported_machine_tokens"].extend(tokens)
@@ -200,6 +207,8 @@ def normalize_claims(mentioned,raw_days):
     for g in grouped.values():
         g["reported_numbers"]=sorted(set(g["reported_numbers"]))
         g["reported_machine_tokens"]=list(dict.fromkeys(g["reported_machine_tokens"]))
+        if "excluded_terminal_digits" in g:
+            g["excluded_terminal_digits"]=sorted(set(g["excluded_terminal_digits"]))
     return grouped
 
 def day_manager(section):
