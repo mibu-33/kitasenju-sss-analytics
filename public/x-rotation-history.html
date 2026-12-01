@@ -37,9 +37,10 @@ th{color:#b0c4da;font-weight:600}.rate{text-align:right;font-variant-numeric:tab
 <div id="nov-manager" class="day"></div>
 <p class="note" id="nov-alerts"></p>
 <div class="grid" id="nov-reports"></div>
-<p class="tiny">機種名は記事記載の短い名詞のみ、台番号は掲載されている数字のみを表示。元の投稿画像と正確な公開時刻は別途確認が必要。<a href="https://github.com/mibu-33/kitasenju-sss-analytics/blob/main/public/reference/november_2026_report_ledger.json" target="_blank" rel="noopener">30日全件の照合JSONを見る</a></p></section>
+<div class="day" id="nov-followup" style="margin-top:14px"></div>
+<p class="tiny">機種名は記事記載の短い名詞のみ、台番号は掲載されている数字のみを表示。一部は元ポストIDを確認できたが、画像の原本と、SSS向けの特定機種示唆かどうかは未確認。<a href="https://github.com/mibu-33/kitasenju-sss-analytics/blob/main/public/reference/november_2026_report_ledger.json" target="_blank" rel="noopener">30日全件の照合JSONを見る</a></p></section>
 <section><h2>店長ポストの示唆はどこまで使えるか</h2>
-<p class="note">元投稿未確認の11月まとめに基づき、定型ハッシュタグと機種を特定しそうな表現を分離して調べる。店長は北千住エリア2店舗の担当なので、「両店で探せ」などの記述をSSS専用の示唆とは解釈しない。</p>
+<p class="note">11月のまとめ記事に加え、確認できた投稿者本人のXポストIDと前夜の投稿時刻を分けて保存。定型ハッシュタグと機種を特定しそうな表現は別々に調べる。店長は北千住エリア2店舗の担当なので、「両店で探せ」などの記述をSSS専用の示唆とは解釈しない。</p>
 <div class="grid" id="manager-patterns"></div>
 <p class="note" id="manager-method"></p>
 <p class="tiny">判定順は「原X投稿と公開時刻」→「対象店舗」→「投稿前に定義した機種への対応」→「翌日の完全な実測データ」。食べ物・語呂・画像から後付けで連想した機種名は的中率に数えない。</p>
@@ -82,7 +83,7 @@ th{color:#b0c4da;font-weight:600}.rate{text-align:right;font-variant-numeric:tab
 const $=n=>document.getElementById(n);
 const names={vvv:'ヴヴヴ',vvv2:'ヴヴヴ2',karakuri:'からくり',karakuri2:'からくり2',purple:'紫バラエティ',blue:'青エリア塊機種'};
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
-let data=null;
+let data=null,followupData=null;
 const fmt=v=>v===null||v===undefined?'―':Number(v).toFixed(2)+'%';
 const item=(label,value,detail)=>'<div class="stat"><small>'+esc(label)+'</small><b>'+esc(value)+'</b><small>'+esc(detail)+'</small></div>';
 function showProgram(){
@@ -113,11 +114,33 @@ function novRender(dayData){
  if(conflicts.length)flags.push('出典間の機種名・台配置に食い違い '+conflicts.length+'件。元画像を確認するまで正解採用しない');
  $('nov-alerts').textContent=flags.length?'要確認：'+flags.join('／'):'報告された番号の存在を確認。ただし投入設定の裏付けにはならない';
  $('nov-manager').innerHTML='<b>🐻マーク店長の掲載テーマ：'+esc(m.topic_from_monthly_recap_heading||'未収集')+'</b>'+
-  '<small>投稿者：'+esc(m.account||'未確認')+' ／ もとのX投稿URL・公開日時・画像：'+(m.exact_pre_event_post_verified?'原本照合済み':'未確認')+
-  ' ／ 2店舗のうちSSS向けかは未判定</small>'+
+  '<small>投稿者：'+esc(m.account||'未確認')+' ／ XポストID・公開時刻：'+(m.exact_pre_event_post_verified?'投稿者ミラーから時刻確認':'未確認')+
+  ' ／ 元画像：未確認 ／ 2店舗のうちSSS向けかは未判定</small>'+
+  (m.original_x_url?'<small><a href="'+esc(m.original_x_url)+'" target="_blank" rel="noopener">元のX投稿を開く</a>　'+esc(m.original_posted_at_jst||'')+
+     ' ／ <a href="'+esc(m.original_status_source||'')+'" target="_blank" rel="noopener">投稿者ミラーの原文</a></small>':'')+
   '<small>記録されたタグ：'+(m.post_hashtag_tokens||[]).map(esc).join('　')+'</small>'+
   '<small>第三者による連想（結果を知った後に書かれた可能性あり）：'+(m.third_party_hypotheses_retrospective||[]).slice(0,6).map(esc).join(' ／ ')+'</small>'+
   '<small>※連想した機種名は予測学習に使っていません</small>';
+ const check=(followupData?.checks||[]).find(x=>x.date===dayData.date);
+ if(check){
+   const sourceLink=(check.source_page||check.source||check.original_raw_source||'');
+   let detail='';
+   if(check.kind==='reported_all_rainbow_after_event'){
+     detail=check.reported_groups.map(x=>'<small>'+esc(x.name)+'：'+x.seat_numbers.length+'台／合計差枚 '+(x.observed_total_diff>=0?'+':'')+x.observed_total_diff.toLocaleString()+
+         '枚／プラス '+x.observed_positives+'台／強A代理 '+x.observed_strict_A_proxy+'台'+
+         (x.outcome_corroborated?'（出玉照合一致）':'（確認保留）')+'</small>').join('');
+   }else if(check.kind==='partial_daily_outcome'){
+     detail='<small>2Fだけの報告：'+check.reported_floor_seats+'台／合計差枚 +'+check.reported_floor_sum_diff.toLocaleString()+
+       '枚。1F・全451台のデータは未取得。高設定の対象機種は不明。</small>';
+   }else{
+     detail='<small>原記事：'+esc(check.original_monthly_report_name)+' ／ 同日データ：'+esc(check.observed?.observed_machines?.join('、'))+
+        '（'+check.observed?.observed_number_count+'台）。全🌈・高設定の真偽は未判定。</small>';
+   }
+   $('nov-followup').innerHTML='<b>追跡調査：'+esc(dayData.date)+'／'+esc(check.status)+'</b>'+detail+
+      (sourceLink?'<small><a href="'+esc(sourceLink)+'" target="_blank" rel="noopener">根拠の資料を見る</a></small>':'')+
+      '<small>※差枚や「全🌈」投稿だけから、設定6と確定しません</small>';
+   $('nov-followup').style.display='block';
+ }else{$('nov-followup').style.display='none';}
  const entries=Object.entries(cats);
  const obs=dayData.per_category_observed_output_checks||{};
  $('nov-reports').innerHTML=entries.length?entries.map(([k,v])=>{
@@ -155,9 +178,9 @@ function novInit(ledger){
    ['定型タグ：毎日にシゲキを',(tagCounts['#毎日にシゲキを']||0)+'/30日','ほぼ毎日の定型文。個別機種を区別しづらい'],
    ['定型タグ：だけじゃない',(tagCounts['#だけじゃない']||0)+'/30日','頻出につき示唆としての識別力は低い'],
    ['東口西口両店で探せ',dual+'/30日','SSS単独の示唆とは判定しない'],
-   ['元X投稿時刻確認',c.manager_primary_x_timestamp_verified+'/30日','現在のまとめは原投稿の日時証拠にならない']
+   ['元X投稿の時刻照合',c.manager_primary_x_timestamp_verified+'/30日','投稿者ミラーの元IDで照合。X原画像は未確認']
  ].map(x=>item(...x)).join('');
- $('manager-method').textContent='公開された見出しの中で機種名を直接連想させる語は'+named+'日分に留まる。ただし店長本人の正確な文章を未確認のため、11月の示唆的中率は算出しない。';
+ $('manager-method').textContent='月間見出しに機種を連想させる語は'+named+'日分。本人のポストIDを特定できた'+c.manager_primary_x_timestamp_verified+'件でも、店長がSSSのどの機種を意図したかは特定できない。事後の語呂合わせは的中率に算入しない。';
  $('nov-coverage').innerHTML=[
   ['店長テーマの日付',c.manager_clue_sections+'/30日','月間転載。元の投稿日は未確定'],
   ['結果明細掲載',c.secondary_report_days+'/30日','未掲載日は対象なしと扱わない'],
@@ -169,8 +192,8 @@ function novInit(ledger){
  $('nov-day').addEventListener('change',()=>novRender(ds.find(x=>x.date===$('nov-day').value)));
  novRender(ds[ds.length-1]);
 }
-function show(dataObj,evidence,outcome,audit,ledger){
- data=dataObj;
+function show(dataObj,evidence,outcome,audit,ledger,followup){
+ data=dataObj;followupData=followup;
  novInit(ledger);
  const days=data.historical_days;
  const wc=data.program_summary['週刊りみっとくん'], nc=data.program_summary['七珍万宝7Days'];
@@ -227,6 +250,7 @@ Promise.all([
  fetch('reference/x_rotation_announcements_2026.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('告知元 '+r.status);return r.json()}),
  fetch('reference/x_top10_outcome_2026_11_30.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('結果画像 '+r.status);return r.json()}),
  fetch('x_evidence_audit.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('証拠監査 '+r.status);return r.json()}),
- fetch('reference/november_2026_report_ledger.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('全30日データ '+r.status);return r.json()})
-]).then(([r,e,o,a,n])=>show(r,e,o,a,n)).catch(err=>{$('overview').textContent='データ公開確認中：'+err.message});
+ fetch('reference/november_2026_report_ledger.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('全30日データ '+r.status);return r.json()}),
+ fetch('november_followup_results.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('追加調査 '+r.status);return r.json()})
+]).then(([r,e,o,a,n,f])=>show(r,e,o,a,n,f)).catch(err=>{$('overview').textContent='データ公開確認中：'+err.message});
 </script></body></html>
