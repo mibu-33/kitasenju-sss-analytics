@@ -128,6 +128,7 @@ function novRender(dayData){
        (v.reported_numbers.length>55?' 他'+(v.reported_numbers.length-55)+'台':''):'個別台番号未掲載')+'</small>'+
    '<small>掲載機種・区画：'+(v.reported_machine_tokens?.length?esc(v.reported_machine_tokens.slice(0,16).join('／')):'明示なし')+'</small>'+
    '<small>掲載情報：'+v.numbered_mentions+'件の台番号あり、'+v.unnumbered_mentions+'件の名称のみ</small>'+
+   ((v.excluded_terminal_digits||[]).length?'<small>末尾の数字（台番号ではない）：'+esc(v.excluded_terminal_digits.join('・'))+'</small>':'')+
    (o?.same_day_full_record_available?'<small>台別実データと照合：'+o.independently_located_seats+'/'+o.source_cited_unique_seats+'台 / 強A代理 '+o.strict_A_observed_seats+'台 / 差枚マイナス '+o.negative_diff_observed_seats+'台（設定の証明ではない）</small>':
       '<small>当日の全台別データがなく、差枚・G数は照合保留</small>')+
    caution.map(g=>'<small>⚠️機種名要確認：記事「'+esc(g.reported_machine_tokens.join('／'))+'」／台別「'+esc(g.actual_installed_machine_labels.join('／'))+'」'+
