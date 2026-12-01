@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at_jst": "2026-12-01T16:03:11+09:00",
+  "generated_at_jst": "2026-12-01T16:05:12+09:00",
   "approved_store": {
     "name": "ピーアーク北千住SSS",
     "archive_id": 1223,
@@ -301,6 +301,76 @@
       "累計スタート is not directly comparable to total-G for strict-A",
       "No independent seat-day comparison yet"
     ]
+  },
+  "rainbow_case_study": {
+    "id": "2026-11-25-reported-all-rainbow-world-dai-star",
+    "claim": "Publisher alleged all-rainbow for four World Dai Star seats 70-73",
+    "publisher_claim_url": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+    "external_daily_source_url": "https://slo-navi.com/data/2026-11-25-11400/",
+    "event_day": "2026-11-25",
+    "seats": [
+      {
+        "number": 70,
+        "external_machine": "ワールドダイスター",
+        "external_games": 8952,
+        "external_diff": 7911,
+        "is_strict_A_proxy": true,
+        "internal_day_available": true,
+        "machine_corresponds": true,
+        "difference_corresponds_within_100": true,
+        "internal_games": 8952.0,
+        "internal_diff": 7911.0
+      },
+      {
+        "number": 71,
+        "external_machine": "ワールドダイスター",
+        "external_games": 8335,
+        "external_diff": 1192,
+        "is_strict_A_proxy": false,
+        "internal_day_available": true,
+        "machine_corresponds": true,
+        "difference_corresponds_within_100": true,
+        "internal_games": 8335.0,
+        "internal_diff": 1192.0
+      },
+      {
+        "number": 72,
+        "external_machine": "ワールドダイスター",
+        "external_games": 8769,
+        "external_diff": -1047,
+        "is_strict_A_proxy": false,
+        "internal_day_available": true,
+        "machine_corresponds": true,
+        "difference_corresponds_within_100": true,
+        "internal_games": 8769.0,
+        "internal_diff": -1047.0
+      },
+      {
+        "number": 73,
+        "external_machine": "ワールドダイスター",
+        "external_games": 9405,
+        "external_diff": 8185,
+        "is_strict_A_proxy": true,
+        "internal_day_available": true,
+        "machine_corresponds": true,
+        "difference_corresponds_within_100": true,
+        "internal_games": 9405.0,
+        "internal_diff": 8185.0
+      }
+    ],
+    "count": 4,
+    "confirmed_machine_from_independent_output_site": 4,
+    "internal_day_available": true,
+    "internal_machine_matches": 4,
+    "internal_diff_matches": 4,
+    "observed_strict_A_count": 2,
+    "observed_positive_diff_count": 3,
+    "observed_negative_diff_count": 1,
+    "reliability": "output_corroborated_not_setting",
+    "claimed_all_rainbow_verified_as_setting": false,
+    "setting_6_verified": false,
+    "rotation_winner_verified": false,
+    "notes": "Two high-output strict A seats and one negative seat among four reported. Neither positive nor negative payout establishes the actual setting."
   },
   "reported_all_rainbow_days": {
     "date_count": 28,
