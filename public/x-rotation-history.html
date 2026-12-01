@@ -38,6 +38,12 @@ th{color:#b0c4da;font-weight:600}.rate{text-align:right;font-variant-numeric:tab
 <p class="note" id="nov-alerts"></p>
 <div class="grid" id="nov-reports"></div>
 <p class="tiny">機種名は記事記載の短い名詞のみ、台番号は掲載されている数字のみを表示。元の投稿画像と正確な公開時刻は別途確認が必要。<a href="https://github.com/mibu-33/kitasenju-sss-analytics/blob/main/public/reference/november_2026_report_ledger.json" target="_blank" rel="noopener">30日全件の照合JSONを見る</a></p></section>
+<section><h2>店長ポストの示唆はどこまで使えるか</h2>
+<p class="note">元投稿未確認の11月まとめに基づき、定型ハッシュタグと機種を特定しそうな表現を分離して調べる。店長は北千住エリア2店舗の担当なので、「両店で探せ」などの記述をSSS専用の示唆とは解釈しない。</p>
+<div class="grid" id="manager-patterns"></div>
+<p class="note" id="manager-method"></p>
+<p class="tiny">判定順は「原X投稿と公開時刻」→「対象店舗」→「投稿前に定義した機種への対応」→「翌日の完全な実測データ」。食べ物・語呂・画像から後付けで連想した機種名は的中率に数えない。</p>
+</section>
 <section><h2>投稿・データの信頼性チェック</h2>
 <p class="note">①店舗名・住所、②Xリンクの投稿IDと日時、③投稿された営業日、④台番号と出玉の独立した照合、の4点を別々に判定する。「未確認」は高設定の不在を意味しない。</p>
 <div class="grid" id="audit-summary"></div><div id="audit-details" class="note"></div>
@@ -140,6 +146,17 @@ function novRender(dayData){
 function novInit(ledger){
  const ds=ledger.days||[];
  const c=ledger.coverage;
+ const tagCounts={};
+ for(const day of ds)for(const tag of day.manager?.post_hashtag_tokens||[])tagCounts[tag]=(tagCounts[tag]||0)+1;
+ const dual=ds.filter(d=>(d.manager?.post_hashtag_tokens||[]).some(tag=>tag.includes('両店'))).length;
+ const named=ds.filter(d=>/BLACK JACK|ブラックジャック|SAO|ヴヴヴ|からくり|防振り|化物語|鬼武者/.test(d.manager?.topic_from_monthly_recap_heading||'')).length;
+ $('manager-patterns').innerHTML=[
+   ['定型タグ：毎日にシゲキを',(tagCounts['#毎日にシゲキを']||0)+'/30日','ほぼ毎日の定型文。個別機種を区別しづらい'],
+   ['定型タグ：だけじゃない',(tagCounts['#だけじゃない']||0)+'/30日','頻出につき示唆としての識別力は低い'],
+   ['東口西口両店で探せ',dual+'/30日','SSS単独の示唆とは判定しない'],
+   ['元X投稿時刻確認',c.manager_primary_x_timestamp_verified+'/30日','現在のまとめは原投稿の日時証拠にならない']
+ ].map(x=>item(...x)).join('');
+ $('manager-method').textContent='公開された見出しの中で機種名を直接連想させる語は'+named+'日分に留まる。ただし店長本人の正確な文章を未確認のため、11月の示唆的中率は算出しない。';
  $('nov-coverage').innerHTML=[
   ['店長テーマの日付',c.manager_clue_sections+'/30日','月間転載。元の投稿日は未確定'],
   ['結果明細掲載',c.secondary_report_days+'/30日','未掲載日は対象なしと扱わない'],
