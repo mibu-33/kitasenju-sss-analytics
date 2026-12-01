@@ -194,8 +194,7 @@ def compile_report():
     if target<=top_prev:
         target=(date.fromisoformat(top_prev)+timedelta(days=1)).isoformat()
     active=roster_for(target,periods)
-    future={name:[{"date":x["date"],"metrics":x["metrics"]}
-                  for x in history] for name,history in histories.items()}
+    future=histories  # Preserve historical event type for prospective same-program prior.
     scores={}
     if active:
         scores={g:history_score(future[g],target,"frequency",active["name"]) for g in GROUPS}
