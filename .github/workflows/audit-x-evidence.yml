@@ -1,0 +1,53 @@
+name: Audit X promo and result evidence
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/audit_x_evidence.py'
+      - 'tests/test_x_evidence_audit.py'
+      - 'public/reference/x_rotation_announcements_2026.json'
+      - 'public/reference/x_top10_outcome_2026_11_30.json'
+      - 'public/reference/suika_rainbow_2026_11.json'
+      - 'data/placement_evidence.json'
+      - 'data/records.json'
+      - '.github/workflows/audit-x-evidence.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sss-x-source-audit
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Audit source reliability and contradicting X ID timestamps
+        run: python -m scripts.audit_x_evidence
+      - name: Assert provenance protections
+        run: python tests/test_x_evidence_audit.py
+      - name: Publish audited status with concurrent GitHub Actions retry
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python -m scripts.audit_x_evidence
+            python tests/test_x_evidence_audit.py
+            git add public/x_evidence_audit.json
+            if git diff --cached --quiet; then
+              echo "Audit already up to date"
+              exit 0
+            fi
+            git commit -m "research: publish source and tweet timestamp reliability audit"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+          done
+          echo "Could not publish source audit after 3 attempts" >&2
+          exit 1
