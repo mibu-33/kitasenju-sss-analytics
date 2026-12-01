@@ -30,6 +30,14 @@ th{color:#b0c4da;font-weight:600}.rate{text-align:right;font-variant-numeric:tab
 <p class="note">X告知の転載資料に「ローテ候補」として挙がる6グループを、日付別の実データと照合した研究ページ。週刊りみっとくんと七珍万宝7Daysを別の企画として扱う。一方、どちらも共通する6候補枠が掲載されている。</p>
 <p class="note alert"><strong>注意：</strong>ここでの「最高グループ」は、6,000G以上かつ差枚+1,500枚以上の台の<strong>割合が最も高いグループ</strong>。設定4・5・6の証明でも、告知元の公式な当選結果でもありません。11月の告知公開時刻は完全には確認できていないため、過去の検証は事後研究です。</p>
 <div class="grid" id="overview"></div></section>
+<section><h2>11月全30日：機種・列・並び・店長示唆</h2>
+<p class="note">月間まとめ記事に記載された対象を、<strong>全🌈・全台系・1/2・1/3・毎日機種・縦/横列・2/3/5台並び・角・円卓・末尾</strong>で整理。事後に書き足された記事なので、掲載された情報を当日朝から知っていたとは扱わない。</p>
+<div class="grid" id="nov-coverage"></div>
+<div class="controls"><label for="nov-day">確認する営業日：</label><select id="nov-day"></select><span class="chip" id="nov-status"></span></div>
+<div id="nov-manager" class="day"></div>
+<p class="note" id="nov-alerts"></p>
+<div class="grid" id="nov-reports"></div>
+<p class="tiny">機種名は記事記載の短い名詞のみ、台番号は掲載されている数字のみを表示。元の投稿画像と正確な公開時刻は別途確認が必要。<a href="https://github.com/mibu-33/kitasenju-sss-analytics/blob/main/public/reference/november_2026_report_ledger.json" target="_blank" rel="noopener">30日全件の照合JSONを見る</a></p></section>
 <section><h2>投稿・データの信頼性チェック</h2>
 <p class="note">①店舗名・住所、②Xリンクの投稿IDと日時、③投稿された営業日、④台番号と出玉の独立した照合、の4点を別々に判定する。「未確認」は高設定の不在を意味しない。</p>
 <div class="grid" id="audit-summary"></div><div id="audit-details" class="note"></div>
@@ -86,8 +94,58 @@ function showDay(){
   '<small>強A：'+(v.strict===null?'未照合':v.strict)+' / '+v.seats+'台　割合 '+(v.strict_share===null?'―':fmt(v.strict_share*100))+'</small>'+
   '<small>平均差枚 '+(v.mean_diff===null?'―':Math.round(v.mean_diff).toLocaleString()+'枚')+' ／ 平均G '+(v.mean_games===null?'―':Math.round(v.mean_games).toLocaleString())+'</small></div>').join('');
 }
-function show(dataObj,evidence,outcome,audit){
+const catNames={corners:'1/4角',roundtable:'円卓',daily_seats:'毎日機種',full_rainbow:'全🌈機種',full_machine:'全台系',half_machine:'1/2機種',third_machine:'1/3機種',two_run:'2台並び',three_run:'3台並び',five_run:'5台並び',vertical:'縦列',horizontal:'横列',columns_other:'列仕掛け',tail:'末尾',area_tail:'エリア末尾',generic_machine:'その他の機種',generic_runs:'連番',single:'単品',manufacturer:'メーカー',unclassified:'分類保留'};
+function novRender(dayData){
+ const m=dayData.manager||{};
+ const cats=dayData.reported_categories||{};
+ $('nov-status').textContent=dayData.answer_check_has_listed_items?'対象の掲載あり':'結果明細は未掲載';
+ const flags=[];
+ if(dayData.raw_comparison?.complete_day_available===false)flags.push('独立した全台別G数・差枚のデータなし');
+ if(!dayData.answer_check_has_listed_items)flags.push('まとめ記事の答え合わせ欄に対象台明細なし');
+ if(dayData.source_heading_repeated)flags.push('月間まとめに同じ日付の見出しが複数あり、照合が必要');
+ const conflicts=dayData.raw_comparison?.source_conflicts||[];
+ if(conflicts.length)flags.push('出典間の機種名・台配置に食い違い '+conflicts.length+'件。元画像を確認するまで正解採用しない');
+ $('nov-alerts').textContent=flags.length?'要確認：'+flags.join('／'):'報告された番号の存在を確認。ただし投入設定の裏付けにはならない';
+ $('nov-manager').innerHTML='<b>🐻マーク店長の掲載テーマ：'+esc(m.topic_from_monthly_recap_heading||'未収集')+'</b>'+
+  '<small>投稿者：'+esc(m.account||'未確認')+' ／ もとのX投稿URL・公開日時・画像：'+(m.exact_pre_event_post_verified?'原本照合済み':'未確認')+
+  ' ／ 2店舗のうちSSS向けかは未判定</small>'+
+  '<small>記録されたタグ：'+(m.post_hashtag_tokens||[]).map(esc).join('　')+'</small>'+
+  '<small>第三者による連想（結果を知った後に書かれた可能性あり）：'+(m.third_party_hypotheses_retrospective||[]).slice(0,6).map(esc).join(' ／ ')+'</small>'+
+  '<small>※連想した機種名は予測学習に使っていません</small>';
+ const entries=Object.entries(cats);
+ $('nov-reports').innerHTML=entries.length?entries.map(([k,v])=>
+   '<div class="day"><b>'+esc(catNames[k]||k)+'</b>'+
+   '<small>記事掲載の台番号：'+(v.reported_numbers?.length?esc(v.reported_numbers.slice(0,55).join('、'))+
+       (v.reported_numbers.length>55?' 他'+(v.reported_numbers.length-55)+'台':''):'個別台番号未掲載')+'</small>'+
+   '<small>掲載機種・区画：'+(v.reported_machine_tokens?.length?esc(v.reported_machine_tokens.slice(0,16).join('／')):'明示なし')+'</small>'+
+   '<small>掲載情報：'+v.numbered_mentions+'件の台番号あり、'+v.unnumbered_mentions+'件の名称のみ</small></div>'
+ ).join(''):'<p class="note">この日付の答え合わせ詳細は月間まとめに記入されていない。該当機種が無かったという意味ではない。</p>';
+ if(dayData.reported_all_rainbow_by_suika_publisher?.length){
+   $('nov-reports').innerHTML+='<div class="day"><b>🍉別投稿の全🌈機種</b><small>'+esc(dayData.reported_all_rainbow_by_suika_publisher.join('／'))+'</small>'+
+       '<small>別の取材者の掲載内容。設定6が実証されたわけではない</small></div>';
+ }
+ if(conflicts.length){
+   $('nov-reports').innerHTML+=conflicts.map(c=>'<div class="day"><b>⚠️資料の食い違い</b>'+
+     '<small>原記事機種：'+esc(c.source_token||c.source_machine_tokens?.join('／')||'')+'</small>'+
+     '<small>台別実データ：'+esc(c.actual_machines?.join('／')||c.other_publisher_labels?.join('／')||'')+'</small></div>').join('');
+ }
+}
+function novInit(ledger){
+ const ds=ledger.days||[];
+ const c=ledger.coverage;
+ $('nov-coverage').innerHTML=[
+  ['店長テーマの日付',c.manager_clue_sections+'/30日','月間転載。元の投稿日は未確定'],
+  ['結果明細掲載',c.secondary_report_days+'/30日','未掲載日は対象なしと扱わない'],
+  ['台別データ取得',c.complete_raw_slot_days+'/30日','独立した営業日別G数・差枚'],
+  ['出典の食い違い',c.days_with_any_conflicts.length+'日','要原画像・機種名照合']
+ ].map(x=>item(...x)).join('');
+ $('nov-day').innerHTML=[...ds].reverse().map(x=>'<option value="'+esc(x.date)+'">'+esc(x.date)+'／'+esc(x.manager?.topic_from_monthly_recap_heading||'')+'</option>').join('');
+ $('nov-day').addEventListener('change',()=>novRender(ds.find(x=>x.date===$('nov-day').value)));
+ novRender(ds[ds.length-1]);
+}
+function show(dataObj,evidence,outcome,audit,ledger){
  data=dataObj;
+ novInit(ledger);
  const days=data.historical_days;
  const wc=data.program_summary['週刊りみっとくん'], nc=data.program_summary['七珍万宝7Days'];
  $('overview').innerHTML=[
@@ -142,6 +200,7 @@ Promise.all([
  fetch('x_rotation_program_results.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('研究結果 '+r.status);return r.json()}),
  fetch('reference/x_rotation_announcements_2026.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('告知元 '+r.status);return r.json()}),
  fetch('reference/x_top10_outcome_2026_11_30.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('結果画像 '+r.status);return r.json()}),
- fetch('x_evidence_audit.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('証拠監査 '+r.status);return r.json()})
-]).then(([r,e,o,a])=>show(r,e,o,a)).catch(err=>{$('overview').textContent='データ公開確認中：'+err.message});
+ fetch('x_evidence_audit.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('証拠監査 '+r.status);return r.json()}),
+ fetch('reference/november_2026_report_ledger.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('全30日データ '+r.status);return r.json()})
+]).then(([r,e,o,a,n])=>show(r,e,o,a,n)).catch(err=>{$('overview').textContent='データ公開確認中：'+err.message});
 </script></body></html>
