@@ -249,14 +249,33 @@ SOURCE_NAME_ALIASES={
     "七つの魔剣":"七つま",
     "彼女お借りします":"かのかり",
     "モンハンライズ":"ライズ",
+    "ハッピージャグラーⅧ":"ハッピージャグラーVIII",
+    "ハッピージャグVIII":"ハッピージャグラーVIII",
+    "ハッピージャグラーVⅢ":"ハッピージャグラーVIII",
+    "リコリコ":"リコリス・リコイル",
+    "ジャグガ":"ジャグラーガールズSS",
+    "バイオRE":"バイオハザードRE:3",
+    "いざ番長":"いざ！番長",
+    "GGO":"ソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
+    "Vivy":"Vivy ‐Fluorite Eye's Song‐",
+    "星矢":"聖闘士星矢 黄金十二宮",
+    "ミリゴ神々":"ミリオンゴッド‐神々の軌跡‐",
+    "ななつま":"七つま",
+    "ゴジエヴァ2":"ゴジエヴァ2",
+    "ゴジラ対エヴァンゲリオン":"ゴジエヴァ2",
 }
+# The raw table omits the edition numeral, so preserve this as uncertainty,
+# not a proven machine-version match (especially important for new releases).
+VERSION_UNVERIFIED_ALIASES={"ゴジエヴァ2","ゴジラ対エヴァンゲリオン"}
 def check_reported_group_machine(category,group,today):
     """Never use payouts or manager interpretations to resolve an ambiguous label."""
     numbers=group["numbers"]
     items=[today[n] for n in numbers if n in today]
-    installed=sorted(set(canonical_machine(r["machine"]) for r in items))
+    installed=sorted(set(SOURCE_NAME_ALIASES.get(canonical_machine(r["machine"]),canonical_machine(r["machine"])) for r in items))
     source=group["machine_tokens"]
     normalized=[SOURCE_NAME_ALIASES.get(x,canonical_machine(x)) for x in source]
+    edition_ambiguous=any(x in VERSION_UNVERIFIED_ALIASES for x in source) or any(
+        canonical_machine(r["machine"]) in VERSION_UNVERIFIED_ALIASES for r in items)
     # A full-rainbow or full-machine number group should normally be a single
     # installed machine. Mixed-machine consecutive or daily lists need not.
     exact_label=(len(normalized)==1 and len(installed)==1)
@@ -272,11 +291,13 @@ def check_reported_group_machine(category,group,today):
       "actual_mean_games":round(sum(r["games"] for r in items)/len(items)) if items else None,
       "actual_mean_diff":round(sum(r["diff"] for r in items)/len(items)) if items else None,
       "name_match_status":(
+        "edition_not_explicit_in_raw_inventory" if exact_label and machine_match and edition_ambiguous else
         "matching_claimed_machine" if exact_label and machine_match else
         "contradicts_claimed_machine" if exact_label and category in ("full_rainbow","full_machine") else
         "multiple_actual_machines" if len(installed)>1 and category in ("full_rainbow","full_machine") else
         "name_ambiguous_or_not_reported"
       ) if items else "raw_data_missing",
+      "machine_version_explicitly_confirmed":not edition_ambiguous,
       "setting_proven":False,
     }
 
