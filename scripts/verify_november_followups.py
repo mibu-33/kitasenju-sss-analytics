@@ -195,5 +195,8 @@ def verify():
     print("REPORTS",[(x["id"],x["status"]) for x in results])
     for c in results:
         for g in c.get("reported_groups",[]):
-            print("MACHINE",g["name"],g["outcome_corroborated"],g["observed_total_diff"],g["claimed_total_diff"])
+            if "outcome_corroborated" in g:
+                print("MACHINE",g["name"],g["outcome_corroborated"],g["observed_total_diff"],g["claimed_total_diff"])
+            else:
+                print("REPORTED_GROUP_UNVERIFIED",g["category"],len(g["seat_numbers"]))
 if __name__=="__main__":verify()
