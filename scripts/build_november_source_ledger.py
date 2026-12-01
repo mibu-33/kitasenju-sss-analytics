@@ -97,11 +97,23 @@ def sections(lines):
             heads.append((day,i,m.group(2)))
     distinct={}
     for i,(day,start,topic) in enumerate(heads):
-        if day in distinct:
-            raise ValueError("Duplicate November daily heading "+str(day))
         next_start=heads[i+1][1] if i+1<len(heads) else len(lines)
-        distinct[day]={"date":"2026-11-%02d"%day,"topic":topic,
-                       "lines":lines[start+1:next_start]}
+        block=lines[start+1:next_start]
+        # Sometimes the article includes a second pasted heading for the same
+        # day. Prefer the block whose own answer check says 11/<day>.
+        # Never merge guesses across duplicated secondary sections.
+        expected="11/"+str(day)
+        selected={"date":"2026-11-%02d"%day,"topic":topic,
+                  "lines":block,
+                  "heading_repeated_in_source":False,
+                  "internal_answer_day_mentioned":expected in block}
+        if day in distinct:
+            prior=distinct[day]
+            selected["heading_repeated_in_source"]=True
+            prior["heading_repeated_in_source"]=True
+            if (int(selected["internal_answer_day_mentioned"]),len(block)) <= (int(prior["internal_answer_day_mentioned"]),len(prior["lines"])):
+                continue
+        distinct[day]=selected
     return distinct
 
 def sub(lines,after,before=None):
@@ -277,6 +289,7 @@ def build(lines,raw,suika):
         days.append({
             "date":iso,
             "secondary_recap_section_found":True,
+            "source_heading_repeated":section.get("heading_repeated_in_source",False),
             "manager":mgr,
             "report_reproduced":report_present,
             "reported_categories":groups,
@@ -302,6 +315,7 @@ def build(lines,raw,suika):
       "reported_suika_rainbow_days":sum(d.get("suika_report_available",False) for d in days),
       "category_days":dict(Counter(g for d in days for g in d["reported_categories"])),
       "days_with_any_conflicts":[d["date"] for d in days if d["raw_comparison"].get("source_conflicts")],
+      "days_with_duplicate_source_headings":[d["date"] for d in days if d.get("source_heading_repeated")],
       "days_with_any_report_numbers":[d["date"] for d in days if any(
              x["reported_numbers"] for x in d["reported_categories"].values())],
       "independently_confirmed_settings":0
