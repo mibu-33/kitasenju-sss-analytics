@@ -34,7 +34,7 @@ assert(november.days.length===30);
 assert(november.coverage.secondary_daily_sections===30);
 assert(november.coverage.manager_clue_sections===30);
 assert(november.coverage.manager_primary_x_timestamp_verified===14);
-assert(november.days.filter(x=>x.manager.exact_pre_event_post_verified).length===13);
+assert(november.days.filter(x=>x.manager.exact_pre_event_post_verified).length===14);
 assert(november.days.filter(x=>x.manager.exact_pre_event_post_verified).every(x=>x.manager.original_x_api_checked===false));
 assert(november.coverage.secondary_report_days===28);
 assert(november.coverage.secondary_report_empty_placeholders.includes('2026-11-24'));
@@ -48,7 +48,7 @@ assert(novHtml.includes('november_followup_results.json'),'follow-up verificatio
 assert(novHtml.includes('id="nov-followup"'),'individual November follow-up section missing');
 assert(followup.summary.machine_name_conflicts_confirmed===1);
 assert(followup.summary.post_event_report_groups_payout_correlated===3);
-assert(followup.summary.manager_author_status_mirrors_with_precise_pregame_time===13);
+assert(followup.summary.manager_author_status_mirrors_with_precise_pregame_time===14);
 assert(followup.summary.new_setting_labels_confirmed===0);
 assert(followup.checks.find(x=>x.date==='2026-11-30').complete_full_venue_day===false);
 console.log('PASS X announcement dashboard browser JS, date-gated source data and program research contract');
