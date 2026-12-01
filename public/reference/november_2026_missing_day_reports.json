@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "store": "ピーアーク北千住SSS",
+  "scope": "third-party after-event reports not independently verified high settings",
+  "as_of_date": "2026-12-01",
+  "sources": [
+    {
+      "id": "suika1130",
+      "event_date": "2026-11-30",
+      "publisher": "スイカのスロット屋🍉 @suicaa_melonn31",
+      "source_url": "https://www.sotwe.com/suicaa_melonn31",
+      "archive_url": "https://www.triplex777.com/detail/index.php?id=1223&mode=kotei_on&tid=849864",
+      "classification": "C_post_event_republished_partial_post_without_individual_x_status",
+      "original_post_timestamp_verified": false,
+      "store_name_explicit": true,
+      "setting_6_verified": false,
+      "report_excerpt_type": "Full third-party category list visible on author mirror; only factual category and seat numbers transcribed",
+      "groups": [
+        {
+          "category": "corners",
+          "numbers": [
+            53
+          ],
+          "machine_tokens": [
+            "スマスロ北斗"
+          ],
+          "note": ""
+        },
+        {
+          "category": "roundtable",
+          "numbers": [
+            1004,
+            1006,
+            1010,
+            1017
+          ],
+          "machine_tokens": [
+            "カバネリ海門",
+            "ヴヴヴ",
+            "からくり2",
+            "SAO"
+          ],
+          "note": ""
+        },
+        {
+          "category": "daily_seats",
+          "numbers": [
+            6,
+            21,
+            46,
+            128,
+            155,
+            612,
+            626,
+            640,
+            665,
+            673,
+            680,
+            697,
+            729,
+            2012
+          ],
+          "machine_tokens": [
+            "マギレコ",
+            "ゴッドイーターR",
+            "カバネリ海門",
+            "モンキーV",
+            "ミリゴ神々",
+            "モンハンサンブレイク",
+            "ヴヴヴ2",
+            "炎炎2",
+            "リコリコ",
+            "からくり2",
+            "からくり",
+            "ヴヴヴ",
+            "乙女5",
+            "東京喰種"
+          ],
+          "note": ""
+        },
+        {
+          "category": "full_rainbow",
+          "numbers": [
+            136,
+            137,
+            138,
+            139,
+            140
+          ],
+          "machine_tokens": [
+            "スーパーブラックジャック"
+          ],
+          "note": ""
+        },
+        {
+          "category": "full_machine",
+          "numbers": [
+            234,
+            235,
+            236
+          ],
+          "machine_tokens": [
+            "沖ドキゴージャス"
+          ],
+          "note": ""
+        },
+        {
+          "category": "full_machine",
+          "numbers": [
+            237,
+            238,
+            239
+          ],
+          "machine_tokens": [
+            "沖ドキDUO"
+          ],
+          "note": ""
+        },
+        {
+          "category": "full_machine",
+          "numbers": [
+            692,
+            693,
+            694
+          ],
+          "machine_tokens": [
+            "かぐや様"
+          ],
+          "note": ""
+        },
+        {
+          "category": "third_machine",
+          "numbers": [
+            695,
+            696,
+            697,
+            698,
+            699,
+            700,
+            701,
+            702,
+            708,
+            714,
+            717,
+            1006
+          ],
+          "machine_tokens": [
+            "ヴヴヴ"
+          ],
+          "note": ""
+        },
+        {
+          "category": "horizontal",
+          "numbers": [
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240
+          ],
+          "machine_tokens": [
+            "沖ドキゴージャス",
+            "沖ドキDUO",
+            "南国育ち"
+          ],
+          "note": ""
+        },
+        {
+          "category": "horizontal",
+          "numbers": [
+            695,
+            696,
+            697,
+            698,
+            699,
+            700,
+            701,
+            702
+          ],
+          "machine_tokens": [
+            "ヴヴヴ"
+          ],
+          "note": ""
+        },
+        {
+          "category": "vertical",
+          "numbers": [
+            6,
+            31,
+            40,
+            62
+          ],
+          "machine_tokens": [
+            "マギレコ",
+            "GGO",
+            "北斗転生2",
+            "獣王"
+          ],
+          "note": "銀エリア出入口側6列目：物理順の独立照合は未確認"
+        },
+        {
+          "category": "area_tail",
+          "numbers": [
+            74,
+            84,
+            94,
+            104
+          ],
+          "machine_tokens": [
+            "ゾンサガ",
+            "バイオRE3",
+            "スト6",
+            "とんスキ"
+          ],
+          "note": "青エリア末尾4"
+        },
+        {
+          "category": "area_tail",
+          "numbers": [
+            747,
+            757,
+            1017
+          ],
+          "machine_tokens": [
+            "虚構推理",
+            "番長4",
+            "SAO"
+          ],
+          "note": "紫エリア末尾7"
+        },
+        {
+          "category": "run_12",
+          "numbers": [
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241
+          ],
+          "machine_tokens": [
+            "マイジャグV",
+            "沖ドキゴージャス",
+            "沖ドキDUO",
+            "南国育ち",
+            "シェイクBT"
+          ],
+          "note": ""
+        },
+        {
+          "category": "run_12",
+          "numbers": [
+            690,
+            691,
+            692,
+            693,
+            694,
+            695,
+            696,
+            697,
+            698,
+            699,
+            700,
+            701,
+            702
+          ],
+          "machine_tokens": [
+            "かのかり",
+            "かぐや様",
+            "ヴヴヴ"
+          ],
+          "note": "投稿は12連と呼んでいるが690～702は13台。原画像で境界再確認が必要"
+        }
+      ]
+    },
+    {
+      "id": "analyst1130",
+      "event_date": "2026-11-30",
+      "publisher": "マトめん大統領🫵 @matomen_31_16",
+      "source_url": "https://www.triplex777.com/detail/index.php?id=1223&mode=kotei_on&tid=849689",
+      "classification": "C_post_event_truncated_aggregate_excerpt",
+      "original_post_timestamp_verified": false,
+      "store_name_explicit": true,
+      "setting_6_verified": false,
+      "claim_summary": [
+        {
+          "category": "full_rainbow",
+          "machine": "スーパーブラックジャック",
+          "average_diff": 4221,
+          "positive": 3,
+          "total": 5
+        },
+        {
+          "category": "full_machine",
+          "machine": "沖ドキDUO",
+          "average_diff": 726,
+          "positive": 1,
+          "total": 3
+        },
+        {
+          "category": "full_machine",
+          "machine": "かぐや様",
+          "average_diff": 137,
+          "positive": 1,
+          "total": 3
+        },
+        {
+          "category": "full_machine",
+          "machine": "沖ドキゴージャス"
+        },
+        {
+          "category": "third_machine",
+          "machine": "ヴヴヴ"
+        }
+      ],
+      "notes": [
+        "Only first part of third-party public excerpt is readable, not a full table or verified setting"
+      ]
+    },
+    {
+      "id": "nov24partial",
+      "event_date": "2026-11-24",
+      "publisher": "分析スロにゃん🐱 @slonyan_kanto",
+      "source_url": "https://www.triplex777.com/detail/index.php?id=1223&mode=kotei_on&tid=843998",
+      "classification": "C_post_event_aggregate_not_source_suika_complete",
+      "original_post_timestamp_verified": false,
+      "store_name_explicit": true,
+      "setting_6_verified": false,
+      "claim_summary": [
+        {
+          "category": "favorable_machine",
+          "machine": "パリピ孔明",
+          "positive": 2,
+          "total": 3,
+          "average_diff": 5337
+        },
+        {
+          "category": "favorable_run",
+          "machine": "マイジャグラーVI",
+          "reported_run_length": 8,
+          "average_diff": 2539
+        },
+        {
+          "category": "favorable_run",
+          "machine": "マイジャグラーV",
+          "reported_run_length": 8,
+          "average_diff": 2434
+        }
+      ],
+      "notes": [
+        "Third party high-output labels are not full daily answer checks, machine settings or complete negative reports.",
+        "Original group seat start/end numbers not available from excerpt. Do not generate."
+      ]
+    }
+  ],
+  "rules": [
+    "Do not treat reported all-rainbow as confirmed setting.",
+    "Do not classify unreported categories as negative.",
+    "No after-event report can be used to predict the same target day.",
+    "Source author and date independently confirmed where possible, otherwise provenance remains C.",
+    "An interval of 690-702 is 13 numeric seats although the report calls it 12: keep as discrepancy."
+  ]
+}
