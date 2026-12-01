@@ -175,7 +175,8 @@ def verify():
       "summary":{
         "machine_name_conflicts_confirmed":sum(c["status"]=="conflict_independently_confirmed" for c in results),
         "post_event_report_groups_payout_correlated":sum(g.get("outcome_corroborated",False) for c in results for g in c.get("reported_groups",[])),
-        "post_event_report_groups_checked":sum(len(c.get("reported_groups",[])) for c in results),
+        "post_event_report_groups_checked":sum(len([g for g in c.get("reported_groups",[]) if "outcome_corroborated" in g]) for c in results),
+        "additional_unverified_publisher_category_groups":sum(len([g for g in c.get("reported_groups",[]) if "outcome_corroborated" not in g]) for c in results),
         "manager_author_status_mirrors_with_precise_pregame_time":sum(x["before_target_day"] and x["timestamp_exact_id_consistent"] and x["author_status_text_mirror_verified"] for x in managers),
         "manager_media_images_verified":0,
         "nov30_aggregate_conflicts":sum(x.get("aggregates_conflict",False) for x in results),
