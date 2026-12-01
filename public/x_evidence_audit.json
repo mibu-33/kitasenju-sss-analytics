@@ -1,0 +1,341 @@
+{
+  "schema": 1,
+  "generated_at_jst": "2026-12-01T16:03:11+09:00",
+  "approved_store": {
+    "name": "ピーアーク北千住SSS",
+    "archive_id": 1223,
+    "address": "東京都足立区千住旭町3-5"
+  },
+  "rejected_store": {
+    "name": "ピーアーク北千住",
+    "archive_id": 1102,
+    "address": "東京都足立区千住3丁目92 ミルディスI番館1階"
+  },
+  "source_hierarchy": {
+    "A": "An original time-verifiable pre-event X post and original screenshot plus independently matched same-store dates/numbers",
+    "B": "Traceable third-party source image/post and independent daily seat-level corroboration; still not confirmed settings",
+    "C": "Secondhand monthly recap, inferred rotation pool, or single uncorroborated photo; analysis context only",
+    "D": "Wrong store, mismatched dates/IDs, or conflicts; quarantined/rejected"
+  },
+  "reliability_classes": {
+    "dated_promotion_repost": "An exact social post URL has consistent approximate archive timestamp; this only supports promotion context, never setting results",
+    "context_only": "Partial evidence such as monthly summary or generic campaign without exact pre-event X timestamp",
+    "unverified": "Original post details or independently sourced seat-day data are unavailable",
+    "quarantine": "Contradiction in link/time or independent outcomes; do not use for target labels",
+    "reject": "Wrong store or plainly invalid identity"
+  },
+  "photos": [
+    {
+      "id": "2026-11-30-recommend",
+      "kind": "x_poster",
+      "event_day": "2026-11-30",
+      "claim_type": "daily_recommendations",
+      "source": "https://x.com/slot_channel_/status/2127021583814553676",
+      "image": "https://pbs.twimg.com/media/HYSzXg2aUAAoN9M.jpg",
+      "archive": "https://www.triplex777.com/detail/index.php?id=1223&mode=kotei_on&tid=849871",
+      "account": "@slot_channel_",
+      "archive_or_claimed_time": "2026-11-29T21:49:33+09:00",
+      "x_id_time": "2026-11-29T21:47:18+09:00",
+      "timestamp_offset_hours": 0.037,
+      "reliability": "dated_promotion_repost",
+      "image_content_independently_verified": false,
+      "settings_verified": false,
+      "forecast_input_allowed": true,
+      "warnings": [],
+      "note": "X link time consistency does NOT verify settings, poster visual or machine eligibility."
+    },
+    {
+      "id": "2026-11-30-always",
+      "kind": "x_poster",
+      "event_day": "2026-11-30",
+      "claim_type": "daily_recommendations",
+      "source": "https://x.com/slot_channel_/status/2127021583814553676",
+      "image": "https://pbs.twimg.com/media/HYSzXg8bsAAGHa4.jpg",
+      "archive": "https://www.triplex777.com/detail/index.php?id=1223&mode=kotei_on&tid=849871",
+      "account": "@slot_channel_",
+      "archive_or_claimed_time": "2026-11-29T21:49:33+09:00",
+      "x_id_time": "2026-11-29T21:47:18+09:00",
+      "timestamp_offset_hours": 0.037,
+      "reliability": "dated_promotion_repost",
+      "image_content_independently_verified": false,
+      "settings_verified": false,
+      "forecast_input_allowed": true,
+      "warnings": [],
+      "note": "X link time consistency does NOT verify settings, poster visual or machine eligibility."
+    },
+    {
+      "id": "2026-11-30-rotation-banner",
+      "kind": "x_poster",
+      "event_day": "2026-11-30",
+      "claim_type": "rotation_advertisement",
+      "source": "https://www.sotwe.com/Kitasenjusss",
+      "image": "https://pbs.twimg.com/media/HYShC9uaEAAXGqf.jpg",
+      "archive": null,
+      "account": "@Kitasenjusss",
+      "archive_or_claimed_time": null,
+      "x_id_time": null,
+      "timestamp_offset_hours": null,
+      "reliability": "context_only",
+      "image_content_independently_verified": false,
+      "settings_verified": false,
+      "forecast_input_allowed": false,
+      "warnings": [
+        "post_is_not_exact_url"
+      ],
+      "note": "X link time consistency does NOT verify settings, poster visual or machine eligibility."
+    },
+    {
+      "id": "2026-11-30-recap",
+      "kind": "x_poster",
+      "event_day": "2026-11-30",
+      "claim_type": "post_event_recap",
+      "source": "https://x.com/slot_channel_/status/2127021583814553676",
+      "image": "https://pbs.twimg.com/media/HYSzXgpa8AAtcJ0.jpg",
+      "archive": "https://www.triplex777.com/detail/index.php?id=1223&mode=kotei_on&tid=849871",
+      "account": "@slot_channel_",
+      "archive_or_claimed_time": "2026-11-29T21:49:33+09:00",
+      "x_id_time": "2026-11-29T21:47:18+09:00",
+      "timestamp_offset_hours": 0.037,
+      "reliability": "context_only",
+      "image_content_independently_verified": false,
+      "settings_verified": false,
+      "forecast_input_allowed": false,
+      "warnings": [
+        "month_end_recaps_cannot_be_used_before_original_publication"
+      ],
+      "note": "X link time consistency does NOT verify settings, poster visual or machine eligibility."
+    }
+  ],
+  "programs": [
+    {
+      "id": "2026-11-02:週刊りみっとくん",
+      "kind": "rotation_roster",
+      "start": "2026-11-02",
+      "end": "2026-11-08",
+      "program": "週刊りみっとくん",
+      "roster_group_count": 6,
+      "original_x_post_verified": false,
+      "reported_before_target": false,
+      "trusted_pre_target_features_allowed": false,
+      "reliability": "context_only",
+      "warnings": [
+        "original_per_day_x_roster_not_verified",
+        "historical_publication_time_unknown"
+      ],
+      "source": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+      "schedule": null,
+      "note": "Promotion schedule and a six-group pool are NOT confirmation of a daily target."
+    },
+    {
+      "id": "2026-11-09:七珍万宝7Days",
+      "kind": "rotation_roster",
+      "start": "2026-11-09",
+      "end": "2026-11-15",
+      "program": "七珍万宝7Days",
+      "roster_group_count": 6,
+      "original_x_post_verified": false,
+      "reported_before_target": false,
+      "trusted_pre_target_features_allowed": false,
+      "reliability": "context_only",
+      "warnings": [
+        "original_per_day_x_roster_not_verified",
+        "historical_publication_time_unknown"
+      ],
+      "source": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+      "schedule": null,
+      "note": "Promotion schedule and a six-group pool are NOT confirmation of a daily target."
+    },
+    {
+      "id": "2026-11-16:週刊りみっとくん",
+      "kind": "rotation_roster",
+      "start": "2026-11-16",
+      "end": "2026-11-22",
+      "program": "週刊りみっとくん",
+      "roster_group_count": 6,
+      "original_x_post_verified": false,
+      "reported_before_target": false,
+      "trusted_pre_target_features_allowed": false,
+      "reliability": "context_only",
+      "warnings": [
+        "original_per_day_x_roster_not_verified",
+        "historical_publication_time_unknown"
+      ],
+      "source": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+      "schedule": null,
+      "note": "Promotion schedule and a six-group pool are NOT confirmation of a daily target."
+    },
+    {
+      "id": "2026-11-23:七珍万宝7Days",
+      "kind": "rotation_roster",
+      "start": "2026-11-23",
+      "end": "2026-11-29",
+      "program": "七珍万宝7Days",
+      "roster_group_count": 6,
+      "original_x_post_verified": false,
+      "reported_before_target": false,
+      "trusted_pre_target_features_allowed": false,
+      "reliability": "context_only",
+      "warnings": [
+        "original_per_day_x_roster_not_verified",
+        "historical_publication_time_unknown"
+      ],
+      "source": "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+      "schedule": null,
+      "note": "Promotion schedule and a six-group pool are NOT confirmation of a daily target."
+    },
+    {
+      "id": "2026-11-30:週刊りみっとくん",
+      "kind": "rotation_roster",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "program": "週刊りみっとくん",
+      "roster_group_count": 6,
+      "original_x_post_verified": false,
+      "reported_before_target": true,
+      "trusted_pre_target_features_allowed": false,
+      "reliability": "context_only",
+      "warnings": [
+        "original_per_day_x_roster_not_verified"
+      ],
+      "source": "https://www.sotwe.com/suicaa_melonn31",
+      "schedule": "https://raiten-ex.com/%E6%9D%B1%E4%BA%AC%E9%83%BD-%E3%83%94%E3%83%BC%E3%82%A2%E3%83%BC%E3%82%AF%E5%8C%97%E5%8D%83%E4%BD%8FSSS/",
+      "note": "Promotion schedule and a six-group pool are NOT confirmation of a daily target."
+    }
+  ],
+  "top10_outcome": {
+    "id": "2026-11-30-top10",
+    "kind": "after_event_selected_top10",
+    "event_day": "2026-11-30",
+    "alleged_posted_at": "2026-12-01T09:38:40+09:00",
+    "linked_x_status_timestamp": "2026-11-29T20:36:01+09:00",
+    "hours_between_claim_and_x_id": 37.044,
+    "source": "https://x.com/next_ainavi/status/2127003646244315291",
+    "archive": "https://www.triplex777.com/detail/index.php?id=1223&mode=kotei_on&tid=849864",
+    "images": [
+      "https://pbs.twimg.com/media/HYafQyObwAAgY--.jpg",
+      "https://pbs.twimg.com/media/HYafQyZaUAABzCz.jpg"
+    ],
+    "observed_rows": 10,
+    "full_day_source_available": false,
+    "full_day_row_matches": 0,
+    "full_day_row_conflicts": 0,
+    "rows": [
+      {
+        "rank": 1,
+        "number": 697,
+        "claimed_diff": 17586,
+        "claimed_machine": "革命機ヴァルヴレイヴ",
+        "full_day_match": "unavailable"
+      },
+      {
+        "rank": 2,
+        "number": 62,
+        "claimed_diff": 13576,
+        "claimed_machine": "獣王",
+        "full_day_match": "unavailable"
+      },
+      {
+        "rank": 3,
+        "number": 136,
+        "claimed_diff": 13118,
+        "claimed_machine": "スーパーブラックジャック",
+        "full_day_match": "unavailable"
+      },
+      {
+        "rank": 4,
+        "number": 610,
+        "claimed_diff": 13045,
+        "claimed_machine": "モンスターハンターライズ:サンブレイク",
+        "full_day_match": "unavailable"
+      },
+      {
+        "rank": 5,
+        "number": 700,
+        "claimed_diff": 13023,
+        "claimed_machine": "革命機ヴァルヴレイヴ",
+        "full_day_match": "unavailable"
+      },
+      {
+        "rank": 6,
+        "number": 748,
+        "claimed_diff": 11976,
+        "claimed_machine": "邪神ちゃんドロップキック",
+        "full_day_match": "unavailable"
+      },
+      {
+        "rank": 7,
+        "number": 1017,
+        "claimed_diff": 11626,
+        "claimed_machine": "ソードアート・オンライン",
+        "full_day_match": "unavailable"
+      },
+      {
+        "rank": 8,
+        "number": 615,
+        "claimed_diff": 10476,
+        "claimed_machine": "聖闘士星矢 黄金十二宮",
+        "full_day_match": "unavailable"
+      },
+      {
+        "rank": 9,
+        "number": 727,
+        "claimed_diff": 9845,
+        "claimed_machine": "戦国乙女5",
+        "full_day_match": "unavailable"
+      },
+      {
+        "rank": 10,
+        "number": 640,
+        "claimed_diff": 9441,
+        "claimed_machine": "炎炎ノ消防隊2",
+        "full_day_match": "unavailable"
+      }
+    ],
+    "reliability": "quarantine",
+    "setting_label_usable": false,
+    "rotation_winner_label_usable": false,
+    "usable_for_day_of_forecast": false,
+    "warnings": [
+      "Linked X status Snowflake timestamp does not match the archive's alleged post time",
+      "Only a selected top10; unreported other machines are not negatives",
+      "累計スタート is not directly comparable to total-G for strict-A",
+      "No independent seat-day comparison yet"
+    ]
+  },
+  "reported_all_rainbow_days": {
+    "date_count": 28,
+    "latest": "2026-11-28",
+    "source": "monthly repost / publisher attribution, without all original timestamps",
+    "settings_verified_days": 0,
+    "eligible_as_confirmed_settings": false,
+    "note": "Disclose as third-party reports only, no inverse inference that unmentioned dates lacked targets."
+  },
+  "reported_columns": {
+    "record_count": 45,
+    "after_event_compiled": true,
+    "independent_original_post_verified_count": 0,
+    "setting_verified_group_count": 0,
+    "note": "A row listed after a result is not itself a verified physically adjacent machine block."
+  },
+  "review_counts": {
+    "dated_promotion_repost": 2,
+    "context_only": 7,
+    "quarantine": 1
+  },
+  "allowed_training_targets": [
+    "fully sourced, complete date/seat payout outcomes as observed proxies; not settings",
+    "a specifically confirmed event winner only when independently corroborated by an exact dated source"
+  ],
+  "excluded_from_confirmed_rotation_winner_training": [
+    "all 28 monthly reported-all-rainbow source labels with unverified original timestamps",
+    "reported arrangements from 13 partly selected dates without complete negative reporting",
+    "11/30 after-event selected top10 with contradictory linked X ID timestamp",
+    "same-day program six-roster lists: these enumerate candidates, not winners"
+  ],
+  "automation_policy": "Recompute this audit after each source amendment or new complete daily source. Do not automatically verify unknown social posts without trustworthy primary links.",
+  "direct_source_urls": [
+    "https://www.triplex777.com/detail/1223",
+    "https://note.com/akb_sss_shisa/n/n41e9c59526b7",
+    "https://note.com/cozy_fowl8277/n/na874d5c4a382"
+  ]
+}
