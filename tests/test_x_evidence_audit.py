@@ -33,4 +33,14 @@ assert report["reported_all_rainbow_days"]["settings_verified_days"]==0
 assert all(not x["settings_verified"] for x in report["photos"])
 assert all(not x["forecast_input_allowed"] for x in report["photos"] if x["claim_type"]=="post_event_recap")
 assert report["reported_columns"]["setting_verified_group_count"]==0
+case=report["rainbow_case_study"]
+assert case["count"]==4
+assert case["internal_day_available"] is True
+assert case["internal_machine_matches"]==4
+assert case["internal_diff_matches"]==4
+assert case["observed_strict_A_count"]==2
+assert case["observed_negative_diff_count"]==1
+assert case["setting_6_verified"] is False
+assert case["rotation_winner_verified"] is False
+
 print("PASS post ID time mismatch quarantined, wrong-store rejected, X reports excluded from true setting labels")
