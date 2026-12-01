@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at_jst": "2026-12-01T16:34:03+09:00",
+  "generated_at_jst": "2026-12-01T16:48:02+09:00",
   "venue": "ピーアーク北千住SSS",
   "source_references": [
     "public/reference/november_2026_followup_sources.json",
@@ -160,6 +160,320 @@
       "full_venue_raw_seat_count": 0,
       "setting_6_proven": false,
       "note": "Cannot compare the 2F report with a 451-seat daily total; 1F not sourced."
+    },
+    {
+      "id": "nov30-suika-detailed-category-report",
+      "date": "2026-11-30",
+      "kind": "reported_after_event_category_groups_no_complete_raw",
+      "status": "third_party_outcome_uncorroborated_aggregate_conflict",
+      "source_page": "https://www.sotwe.com/suicaa_melonn31",
+      "source_class": "C_compiled_author_mirror_post_event",
+      "original_post_x_id_verified": false,
+      "reported_full_rainbow_numbers": [
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "reported_full_rainbow_machine": "スーパーブラックジャック",
+      "reported_group_count": 15,
+      "reported_groups": [
+        {
+          "category": "corners",
+          "seat_numbers": [
+            53
+          ],
+          "machine_tokens": [
+            "スマスロ北斗"
+          ],
+          "setting_verified": false
+        },
+        {
+          "category": "roundtable",
+          "seat_numbers": [
+            1004,
+            1006,
+            1010,
+            1017
+          ],
+          "machine_tokens": [
+            "カバネリ海門",
+            "ヴヴヴ",
+            "からくり2",
+            "SAO"
+          ],
+          "setting_verified": false
+        },
+        {
+          "category": "daily_seats",
+          "seat_numbers": [
+            6,
+            21,
+            46,
+            128,
+            155,
+            612,
+            626,
+            640,
+            665,
+            673,
+            680,
+            697,
+            729,
+            2012
+          ],
+          "machine_tokens": [
+            "マギレコ",
+            "ゴッドイーターR",
+            "カバネリ海門",
+            "モンキーV",
+            "ミリゴ神々",
+            "モンハンサンブレイク",
+            "ヴヴヴ2",
+            "炎炎2",
+            "リコリコ",
+            "からくり2",
+            "からくり",
+            "ヴヴヴ",
+            "乙女5",
+            "東京喰種"
+          ],
+          "setting_verified": false
+        },
+        {
+          "category": "full_rainbow",
+          "seat_numbers": [
+            136,
+            137,
+            138,
+            139,
+            140
+          ],
+          "machine_tokens": [
+            "スーパーブラックジャック"
+          ],
+          "setting_verified": false
+        },
+        {
+          "category": "full_machine",
+          "seat_numbers": [
+            234,
+            235,
+            236
+          ],
+          "machine_tokens": [
+            "沖ドキゴージャス"
+          ],
+          "setting_verified": false
+        },
+        {
+          "category": "full_machine",
+          "seat_numbers": [
+            237,
+            238,
+            239
+          ],
+          "machine_tokens": [
+            "沖ドキDUO"
+          ],
+          "setting_verified": false
+        },
+        {
+          "category": "full_machine",
+          "seat_numbers": [
+            692,
+            693,
+            694
+          ],
+          "machine_tokens": [
+            "かぐや様"
+          ],
+          "setting_verified": false
+        },
+        {
+          "category": "third_machine",
+          "seat_numbers": [
+            695,
+            696,
+            697,
+            698,
+            699,
+            700,
+            701,
+            702,
+            708,
+            714,
+            717,
+            1006
+          ],
+          "machine_tokens": [
+            "ヴヴヴ"
+          ],
+          "setting_verified": false
+        },
+        {
+          "category": "horizontal",
+          "seat_numbers": [
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240
+          ],
+          "machine_tokens": [
+            "沖ドキゴージャス",
+            "沖ドキDUO",
+            "南国育ち"
+          ],
+          "setting_verified": false
+        },
+        {
+          "category": "horizontal",
+          "seat_numbers": [
+            695,
+            696,
+            697,
+            698,
+            699,
+            700,
+            701,
+            702
+          ],
+          "machine_tokens": [
+            "ヴヴヴ"
+          ],
+          "setting_verified": false
+        },
+        {
+          "category": "vertical",
+          "seat_numbers": [
+            6,
+            31,
+            40,
+            62
+          ],
+          "machine_tokens": [
+            "マギレコ",
+            "GGO",
+            "北斗転生2",
+            "獣王"
+          ],
+          "setting_verified": false
+        },
+        {
+          "category": "area_tail",
+          "seat_numbers": [
+            74,
+            84,
+            94,
+            104
+          ],
+          "machine_tokens": [
+            "ゾンサガ",
+            "バイオRE3",
+            "スト6",
+            "とんスキ"
+          ],
+          "setting_verified": false
+        },
+        {
+          "category": "area_tail",
+          "seat_numbers": [
+            747,
+            757,
+            1017
+          ],
+          "machine_tokens": [
+            "虚構推理",
+            "番長4",
+            "SAO"
+          ],
+          "setting_verified": false
+        },
+        {
+          "category": "run_12",
+          "seat_numbers": [
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241
+          ],
+          "machine_tokens": [
+            "マイジャグV",
+            "沖ドキゴージャス",
+            "沖ドキDUO",
+            "南国育ち",
+            "シェイクBT"
+          ],
+          "setting_verified": false
+        },
+        {
+          "category": "run_12",
+          "seat_numbers": [
+            690,
+            691,
+            692,
+            693,
+            694,
+            695,
+            696,
+            697,
+            698,
+            699,
+            700,
+            701,
+            702
+          ],
+          "machine_tokens": [
+            "かのかり",
+            "かぐや様",
+            "ヴヴヴ"
+          ],
+          "setting_verified": false
+        }
+      ],
+      "reported_store_total_diff": 50605,
+      "alternate_site_reported_total_diff": -284081,
+      "aggregate_difference_coins": 334686,
+      "aggregates_conflict": true,
+      "full_venue_raw_data_available": false,
+      "raw_seat_count": 0,
+      "count_errors": [
+        {
+          "category": "claimed_run_size_mismatch",
+          "numbers": [
+            690,
+            691,
+            692,
+            693,
+            694,
+            695,
+            696,
+            697,
+            698,
+            699,
+            700,
+            701,
+            702
+          ],
+          "publisher_label": "12連番",
+          "actual_numeric_count": 13
+        }
+      ],
+      "rainbow_setting_verified": false,
+      "eligible_for_verified_setting_training": false,
+      "note": "Same venue/date two incompatible aggregate claims. Neither verified setting nor complete independently audited total."
     }
   ],
   "manager_posts": [
@@ -357,14 +671,30 @@
       "ssS_only": false,
       "hint_machine_verified": false,
       "time_evidence_class": "B"
+    },
+    {
+      "target_date": "2026-11-30",
+      "original_x_status_url": "https://x.com/KITASENJYUAREA/status/2126994742412025919",
+      "mirror": "https://www.sotwe.com/KITASENJYUAREA?lang=en",
+      "source_text_topic": "BLACK JACK",
+      "decoded_published_at_jst": "2026-11-29T20:00:38+09:00",
+      "source_time_claimed_jst": "2026-11-29T20:00:38+09:00",
+      "timestamp_exact_id_consistent": true,
+      "before_target_day": true,
+      "author_status_text_mirror_verified": true,
+      "original_media_verified": false,
+      "ssS_only": false,
+      "hint_machine_verified": false,
+      "time_evidence_class": "B"
     }
   ],
   "summary": {
     "machine_name_conflicts_confirmed": 1,
     "post_event_report_groups_payout_correlated": 3,
-    "post_event_report_groups_checked": 3,
-    "manager_author_status_mirrors_with_precise_pregame_time": 13,
+    "post_event_report_groups_checked": 18,
+    "manager_author_status_mirrors_with_precise_pregame_time": 14,
     "manager_media_images_verified": 0,
+    "nov30_aggregate_conflicts": 1,
     "new_setting_labels_confirmed": 0
   },
   "rules": {
