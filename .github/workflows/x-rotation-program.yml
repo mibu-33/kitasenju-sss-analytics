@@ -1,0 +1,41 @@
+name: X announced rotation six-group research
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/research_x_rotation_program.py'
+      - 'tests/test_x_rotation_program.py'
+      - 'public/reference/x_rotation_announcements_2026.json'
+      - 'data/records.json'
+      - 'data/areas.json'
+      - 'public/rotation_model_results.json'
+      - '.github/workflows/x-rotation-program.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sss-x-rotation-program
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Research 6 announced groups by historically observed output
+        run: python -m scripts.research_x_rotation_program
+      - name: Assert causal group histories and explicit provenance limits
+        run: python tests/test_x_rotation_program.py
+      - name: Commit static research output for SSS dashboard
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/x_rotation_program_results.json
+          if ! git diff --cached --quiet; then
+            git commit -m "research: publish X weekly program group proxies"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
