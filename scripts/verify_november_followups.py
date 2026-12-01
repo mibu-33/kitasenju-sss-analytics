@@ -94,6 +94,41 @@ def verify():
                "complete_daily_raw_seats":len(today) if today else 0,
                "note":"Publisher's full-rainbow report has independent payout corroboration, not verified high settings."
             })
+        elif item["kind"]=="reported_after_event_category_groups_no_complete_raw":
+            pool=load(item["supplemental_source_file"])
+            original=next((x for x in pool["sources"] if x["id"]=="suika1130"),None)
+            assert original and original["event_date"]==day
+            groups=original["groups"]
+            alerts=[]
+            for g in groups:
+                if g["category"]=="run_12" and len(g["numbers"])!=12:
+                    alerts.append({"category":"claimed_run_size_mismatch","numbers":g["numbers"],
+                                   "publisher_label":"12連番","actual_numeric_count":len(g["numbers"])})
+            reported=next(g for g in groups if g["category"]=="full_rainbow")
+            raw_available=bool(today and len(today)>=400)
+            results.append({
+              "id":item["id"],"date":day,"kind":item["kind"],
+              "status":"third_party_outcome_uncorroborated_aggregate_conflict",
+              "source_page":item["source_page"],
+              "source_class":item["source_class"],
+              "original_post_x_id_verified":False,
+              "reported_full_rainbow_numbers":reported["numbers"],
+              "reported_full_rainbow_machine":reported["machine_tokens"][0],
+              "reported_group_count":len(groups),
+              "reported_groups":[{"category":g["category"],"seat_numbers":g["numbers"],
+                                   "machine_tokens":g["machine_tokens"],
+                                   "setting_verified":False} for g in groups],
+              "reported_store_total_diff":item["reported_store_sum_diff"],
+              "alternate_site_reported_total_diff":item["independent_aggregate_claim_sum_diff"],
+              "aggregate_difference_coins":item["reported_store_sum_diff"]-item["independent_aggregate_claim_sum_diff"],
+              "aggregates_conflict":True,
+              "full_venue_raw_data_available":raw_available,
+              "raw_seat_count":len(today) if today else 0,
+              "count_errors":alerts,
+              "rainbow_setting_verified":False,
+              "eligible_for_verified_setting_training":False,
+              "note":"Same venue/date two incompatible aggregate claims. Neither verified setting nor complete independently audited total."
+            })
         elif item["kind"]=="partial_daily_outcome":
             results.append({
               "id":item["id"],"date":day,"kind":item["kind"],
@@ -139,10 +174,11 @@ def verify():
       "manager_posts":managers,
       "summary":{
         "machine_name_conflicts_confirmed":sum(c["status"]=="conflict_independently_confirmed" for c in results),
-        "post_event_report_groups_payout_correlated":sum(g["outcome_corroborated"] for c in results for g in c.get("reported_groups",[])),
+        "post_event_report_groups_payout_correlated":sum(g.get("outcome_corroborated",False) for c in results for g in c.get("reported_groups",[])),
         "post_event_report_groups_checked":sum(len(c.get("reported_groups",[])) for c in results),
         "manager_author_status_mirrors_with_precise_pregame_time":sum(x["before_target_day"] and x["timestamp_exact_id_consistent"] and x["author_status_text_mirror_verified"] for x in managers),
         "manager_media_images_verified":0,
+        "nov30_aggregate_conflicts":sum(x.get("aggregates_conflict",False) for x in results),
         "new_setting_labels_confirmed":0,
       },
       "rules":{
