@@ -121,11 +121,20 @@ function novRender(dayData){
   '<small>記録されたタグ：'+(m.post_hashtag_tokens||[]).map(esc).join('　')+'</small>'+
   '<small>第三者による連想（結果を知った後に書かれた可能性あり）：'+(m.third_party_hypotheses_retrospective||[]).slice(0,6).map(esc).join(' ／ ')+'</small>'+
   '<small>※連想した機種名は予測学習に使っていません</small>';
- const check=(followupData?.checks||[]).find(x=>x.date===dayData.date);
+ const followups=(followupData?.checks||[]).filter(x=>x.date===dayData.date);
+ const check=followups.find(x=>x.kind==='reported_after_event_category_groups_no_complete_raw')||followups[0];
  if(check){
    const sourceLink=(check.source_page||check.source||check.original_raw_source||'');
    let detail='';
-   if(check.kind==='reported_all_rainbow_after_event'){
+   if(check.kind==='reported_after_event_category_groups_no_complete_raw'){
+     detail='<small>🍉投稿された全🌈候補：'+esc(check.reported_full_rainbow_machine)+' '+esc(check.reported_full_rainbow_numbers.join('・'))+'番。その他の全台系や列・末尾も別の資料に記録。</small>'+
+       '<small>⚠️店舗総差枚の集計が矛盾：投稿 '+(check.reported_store_total_diff>=0?'+':'')+check.reported_store_total_diff.toLocaleString()+
+       '枚 ／ 別集計 '+(check.alternate_site_reported_total_diff>=0?'+':'')+check.alternate_site_reported_total_diff.toLocaleString()+
+       '枚（差 '+check.aggregate_difference_coins.toLocaleString()+'枚）。原因未解明のため正解採用はしない。</small>'+
+       '<small>全台別データ：'+(check.full_venue_raw_data_available?'あり':'未取得')+' ／ X元投稿ID：未確認 ／ 設定確定：なし</small>'+
+       check.count_errors.map(x=>'<small>⚠️12連番と表記された'+x.numbers[0]+'〜'+x.numbers.at(-1)+'番は実際には'+x.actual_numeric_count+'台。原資料の範囲を再確認</small>').join('')+
+       '<small>2Fについては独立の部分集計で+68,356枚／185台が掲載。1Fの台別結果と店舗全体の差枚は未照合。</small>';
+   }else if(check.kind==='reported_all_rainbow_after_event'){
      detail=check.reported_groups.map(x=>'<small>'+esc(x.name)+'：'+x.seat_numbers.length+'台／合計差枚 '+(x.observed_total_diff>=0?'+':'')+x.observed_total_diff.toLocaleString()+
          '枚／プラス '+x.observed_positives+'台／強A代理 '+x.observed_strict_A_proxy+'台'+
          (x.outcome_corroborated?'（出玉照合一致）':'（確認保留）')+'</small>').join('');
