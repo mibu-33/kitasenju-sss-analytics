@@ -30,7 +30,7 @@ UA="SSS-Analytics/1.6 (low-frequency source validation; robots-aware)"
 HEAD=re.compile(r"^([1-9]|[12]\d|30)日[ \t　]+(.+)$")
 DAY=re.compile(r"^11\s*/\s*(\d{1,2})$")
 SEAT_RANGE=re.compile(r"(?<!\d)(\d{1,4})\s*[-〜~－–]\s*(\d{1,4})(?!\d)")
-SEAT_NUMBER=re.compile(r"(?<!\d)(\d{1,4})(?!\d)")
+SEAT_NUMBER=re.compile(r"(?<![0-9A-Za-z一-龥ぁ-ゔァ-ヴー])([0-9]{1,4})(?![0-9])")
 MARKS=("〖示唆ポスト〗","〖示唆画像〗","〖その日のイベ〗",
        "〖晒し屋ポスト〗","〖晒し屋の答え合わせ〗")
 SEAT_CAT_HINTS=(
@@ -186,10 +186,13 @@ def normalize_claims(mentioned,raw_days):
     grouped={}
     for typ,text in mentioned:
         g=grouped.setdefault(typ,{"reported_numbers":[],"reported_machine_tokens":[],
+                                  "factual_number_groups":[],
                                   "numbered_mentions":0,"unnumbered_mentions":0})
         nums=numbers_of_line(text)
+        tokens=machine_tokens(text)
         g["reported_numbers"].extend(nums)
-        g["reported_machine_tokens"].extend(machine_tokens(text))
+        g["reported_machine_tokens"].extend(tokens)
+        if nums:g["factual_number_groups"].append({"numbers":nums,"machine_tokens":tokens})
         g["numbered_mentions" if nums else "unnumbered_mentions"]+=1
     for g in grouped.values():
         g["reported_numbers"]=sorted(set(g["reported_numbers"]))
@@ -256,10 +259,19 @@ def compare(day,claims,raw_days,external_suika):
             machine_alias_checks.append({"seat":n,"actual_machine":canonical_machine(item["machine"]),
                                           "games":item["games"],"diff":item["diff"]})
     machines=sorted(set(x["actual_machine"] for x in machine_alias_checks))
-    if len(machines)>1 and len(machine_alias_checks)>=2:
-        conflicts.append({"type":"claimed_full_rainbow_number_set_contains_multiple_actual_machine_names",
-                          "actual_machines":machines,
-                          "note":"Could be a list of several target machines or a transcription error; review original image."})
+    # A day can legitimately have multiple reported full-machine targets.
+    # Only flag a single *printed number set* that spans two different
+    # observed installed machines, never a category containing two targets.
+    for group in rainbow.get("factual_number_groups",[]):
+        nums=group["numbers"]
+        installed=sorted(set(canonical_machine(today[n]["machine"]) for n in nums if n in today))
+        if len(installed)>1 and len(nums)>=2:
+            conflicts.append({
+                "type":"one_claimed_full_rainbow_group_spans_multiple_actual_machines",
+                "numbers":nums,"source_machine_tokens":group["machine_tokens"],
+                "actual_machines":installed,
+                "note":"Single reported group spans different actual names on the same date: check original source, range and layout."
+            })
     return {"complete_day_available":True,
             "numbered_claims":len(claimed),"matches":matched,
             "unmatched_claimed_numbers":sorted(n for n in claimed if n not in today),
