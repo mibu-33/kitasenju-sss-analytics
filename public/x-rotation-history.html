@@ -113,13 +113,20 @@ function novRender(dayData){
   '<small>第三者による連想（結果を知った後に書かれた可能性あり）：'+(m.third_party_hypotheses_retrospective||[]).slice(0,6).map(esc).join(' ／ ')+'</small>'+
   '<small>※連想した機種名は予測学習に使っていません</small>';
  const entries=Object.entries(cats);
- $('nov-reports').innerHTML=entries.length?entries.map(([k,v])=>
-   '<div class="day"><b>'+esc(catNames[k]||k)+'</b>'+
+ const obs=dayData.per_category_observed_output_checks||{};
+ $('nov-reports').innerHTML=entries.length?entries.map(([k,v])=>{
+   const o=obs[k];
+   const caution=(o?.reported_number_group_details||[]).filter(g=>g.name_match_status==='contradicts_claimed_machine'||g.name_match_status==='edition_not_explicit_in_raw_inventory');
+   return '<div class="day"><b>'+esc(catNames[k]||k)+'</b>'+
    '<small>記事掲載の台番号：'+(v.reported_numbers?.length?esc(v.reported_numbers.slice(0,55).join('、'))+
        (v.reported_numbers.length>55?' 他'+(v.reported_numbers.length-55)+'台':''):'個別台番号未掲載')+'</small>'+
    '<small>掲載機種・区画：'+(v.reported_machine_tokens?.length?esc(v.reported_machine_tokens.slice(0,16).join('／')):'明示なし')+'</small>'+
-   '<small>掲載情報：'+v.numbered_mentions+'件の台番号あり、'+v.unnumbered_mentions+'件の名称のみ</small></div>'
- ).join(''):'<p class="note">この日付の答え合わせ詳細は月間まとめに記入されていない。該当機種が無かったという意味ではない。</p>';
+   '<small>掲載情報：'+v.numbered_mentions+'件の台番号あり、'+v.unnumbered_mentions+'件の名称のみ</small>'+
+   (o?.same_day_full_record_available?'<small>台別実データと照合：'+o.independently_located_seats+'/'+o.source_cited_unique_seats+'台 / 強A代理 '+o.strict_A_observed_seats+'台 / 差枚マイナス '+o.negative_diff_observed_seats+'台（設定の証明ではない）</small>':
+      '<small>当日の全台別データがなく、差枚・G数は照合保留</small>')+
+   caution.map(g=>'<small>⚠️機種名要確認：記事「'+esc(g.reported_machine_tokens.join('／'))+'」／台別「'+esc(g.actual_installed_machine_labels.join('／'))+'」'+
+     (g.name_match_status==='edition_not_explicit_in_raw_inventory'?'（世代番号未照合）':'（不一致）')+'</small>').join('')+'</div>';
+ }).join(''):'<p class="note">この日付の答え合わせ詳細は月間まとめに記入されていない。該当機種が無かったという意味ではない。</p>';
  if(dayData.reported_all_rainbow_by_suika_publisher?.length){
    $('nov-reports').innerHTML+='<div class="day"><b>🍉別投稿の全🌈機種</b><small>'+esc(dayData.reported_all_rainbow_by_suika_publisher.join('／'))+'</small>'+
        '<small>別の取材者の掲載内容。設定6が実証されたわけではない</small></div>';
@@ -137,6 +144,7 @@ function novInit(ledger){
   ['店長テーマの日付',c.manager_clue_sections+'/30日','月間転載。元の投稿日は未確定'],
   ['結果明細掲載',c.secondary_report_days+'/30日','未掲載日は対象なしと扱わない'],
   ['台別データ取得',c.complete_raw_slot_days+'/30日','独立した営業日別G数・差枚'],
+  ['台番号付きの報告',c.reported_category_group_checks+'組','同じ台の別報告を含む。設定確認ではない'],
   ['出典の食い違い',c.days_with_any_conflicts.length+'日','要原画像・機種名照合']
  ].map(x=>item(...x)).join('');
  $('nov-day').innerHTML=[...ds].reverse().map(x=>'<option value="'+esc(x.date)+'">'+esc(x.date)+'／'+esc(x.manager?.topic_from_monthly_recap_heading||'')+'</option>').join('');
