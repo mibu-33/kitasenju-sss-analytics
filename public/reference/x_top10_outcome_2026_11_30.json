@@ -109,5 +109,26 @@
     "Post-event source is never permissible in same-day forecast features.",
     "Observed largest diff is not proof of settings."
   ],
-  "verification": "Read from two source image previews visually. Machine naming normalized for readability, diff/cumulative_starts copied from screenshot."
+  "verification": "Read from two source image previews visually. Machine naming normalized for readability, diff/cumulative_starts copied from screenshot.",
+  "verification_status": "quarantined_provenance_mismatch",
+  "source_integrity": {
+    "archive_posted_at_jst": "2026-12-01T09:38:40+09:00",
+    "linked_x_status_snowflake_at_jst": "2026-11-29T20:36:01+09:00",
+    "original_x_status_reproduced": false,
+    "timestamp_conflict": "Linked X status ID encodes Nov 29 20:36 JST, earlier than claimed Nov 30 outcome. Archive header states Dec 1 09:38 JST. This does NOT verify the images were posted by that status.",
+    "independent_complete_2026_11_30_seat_data_available": false,
+    "evidence_class": "selected_positive_payout_photo_from_third_party_archive",
+    "allowed_uses": [
+      "display labeled as unverified third-party screenshot",
+      "manual leads for further verification"
+    ],
+    "prohibited_uses": [
+      "setting 6 or high-setting ground truth",
+      "X rotation daily winner ground truth",
+      "any pre-2026-12-01 features",
+      "verified numerical cross-check without independent seat-day data"
+    ]
+  },
+  "verified_by_original_author_post": false,
+  "checked_at": "2026-12-01"
 }
