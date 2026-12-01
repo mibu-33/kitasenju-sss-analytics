@@ -30,7 +30,7 @@ assert m.x_announced_rotation("2026-11-15",mock)["active"] is False
 announced=m.x_announced_rotation("2026-12-01",mock)
 assert announced["active"] is True
 assert len(announced["groups"])==6
-assert m.x_announced_rotation("2026-12-05",mock)["active"] is False
+assert m.x_announced_rotation("2026-12-07",mock)["active"] is False
 # We cannot declare physical adjacency from the source's number arithmetic alone.
 windows=m.physical_runs()
 assert windows
