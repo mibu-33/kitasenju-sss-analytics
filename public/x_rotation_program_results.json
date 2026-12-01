@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at_jst": "2026-12-01T15:47:59+09:00",
+  "generated_at_jst": "2026-12-01T15:49:45+09:00",
   "target_date": "2026-12-01",
   "last_daily_source_date": "2026-11-29",
   "source": "public/reference/x_rotation_announcements_2026.json and same-day historical G/diff per seat",
@@ -3637,39 +3637,39 @@
     "source_is_available_before_target": true,
     "groups": [
       {
-        "id": "vvv",
-        "score_index": 10.501,
-        "prior_day_strict_rate_pct": 10.5,
+        "id": "vvv2",
+        "score_index": 11.35,
+        "prior_day_strict_rate_pct": 11.35,
         "kind": "expected seat-level strict A rate, no event setting calibration"
       },
       {
-        "id": "vvv2",
-        "score_index": 10.126,
-        "prior_day_strict_rate_pct": 10.13,
+        "id": "vvv",
+        "score_index": 9.064,
+        "prior_day_strict_rate_pct": 9.06,
         "kind": "expected seat-level strict A rate, no event setting calibration"
       },
       {
         "id": "blue",
-        "score_index": 5.604,
-        "prior_day_strict_rate_pct": 5.6,
-        "kind": "expected seat-level strict A rate, no event setting calibration"
-      },
-      {
-        "id": "purple",
-        "score_index": 4.005,
-        "prior_day_strict_rate_pct": 4.0,
+        "score_index": 6.898,
+        "prior_day_strict_rate_pct": 6.9,
         "kind": "expected seat-level strict A rate, no event setting calibration"
       },
       {
         "id": "karakuri",
-        "score_index": 1.613,
-        "prior_day_strict_rate_pct": 1.61,
+        "score_index": 4.205,
+        "prior_day_strict_rate_pct": 4.2,
+        "kind": "expected seat-level strict A rate, no event setting calibration"
+      },
+      {
+        "id": "purple",
+        "score_index": 3.586,
+        "prior_day_strict_rate_pct": 3.59,
         "kind": "expected seat-level strict A rate, no event setting calibration"
       },
       {
         "id": "karakuri2",
-        "score_index": 0.986,
-        "prior_day_strict_rate_pct": 0.99,
+        "score_index": 0.486,
+        "prior_day_strict_rate_pct": 0.49,
         "kind": "expected seat-level strict A rate, no event setting calibration"
       }
     ],
