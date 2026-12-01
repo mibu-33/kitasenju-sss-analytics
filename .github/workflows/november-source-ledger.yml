@@ -1,0 +1,52 @@
+name: November all-source and manager clue verification
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/build_november_source_ledger.py'
+      - 'tests/test_november_source_ledger.py'
+      - 'public/reference/suika_rainbow_2026_11.json'
+      - 'data/records.json'
+      - '.github/workflows/november-source-ledger.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sss-november-source-ledger
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install read-only source parsing dependencies
+        run: pip install -r requirements.txt
+      - name: Rebuild 30-day historical report and manager clue ledger
+        run: python -m scripts.build_november_source_ledger
+      - name: Verify original timing and confirmed setting safeguards
+        run: python tests/test_november_source_ledger.py
+      - name: Publish completed 30-day source ledger
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python -m scripts.build_november_source_ledger
+            python tests/test_november_source_ledger.py
+            git add public/reference/november_2026_report_ledger.json
+            if git diff --cached --quiet; then
+              echo "November ledger already current"
+              exit 0
+            fi
+            git commit -m "research: publish 30-day source report and manager clue ledger"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+          done
+          echo "Could not publish ledger" >&2
+          exit 1
