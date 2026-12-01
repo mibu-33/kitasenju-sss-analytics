@@ -26,6 +26,11 @@ assert m.category("✅全🌈機種")=="full_rainbow"
 assert m.category("✅1/4角チャレンジ")=="corners"
 assert m.category("✅各列他")=="columns_other"
 assert m.category("✅ペア")=="two_run"
+suf=m.normalize_claims([("tail","末尾⑦ 7 17 47 77"),("area_tail","青エリア末尾 2 742 752 762")],{})
+assert suf["tail"]["reported_numbers"]==[17,47,77]
+assert suf["tail"]["excluded_terminal_digits"]==[7]
+assert suf["area_tail"]["reported_numbers"]==[742,752,762]
+assert suf["area_tail"]["excluded_terminal_digits"]==[2]
 fixture_mentions,_=m.report_lines(daily[1]["lines"])
 assert len(fixture_mentions)==3
 parsed=m.normalize_claims(fixture_mentions,{})
@@ -57,6 +62,9 @@ assert d["coverage"]["manager_clue_sections"]==30
 assert "2026-11-01" in d["coverage"]["days_with_any_conflicts"]
 assert set(d["coverage"]["days_with_duplicate_source_headings"])=={"2026-11-08","2026-11-09","2026-11-10"}
 nov1=d["days"][0]
+assert d["coverage"]["reported_category_group_checks"]>=420
+assert d["coverage"]["source_groups_with_machine_name_conflicts"]==[{"date":"2026-11-01","category":"full_rainbow"}]
+assert all(not z["actual_settings_verified"] for x in d["days"] for z in x.get("per_category_observed_output_checks",{}).values())
 assert nov1["reported_categories"]["full_rainbow"]["reported_numbers"]==[32,33,34,35,680,681,682,683,684,685,686]
 assert any(x.get("type")=="two_publishers_disagree_on_full_rainbow_machine" for x in nov1["raw_comparison"]["source_conflicts"])
 nov29=d["days"][28]
