@@ -393,8 +393,9 @@ def compare(day,claims,raw_days,external_suika):
             "rainbow_actual_seat_checks":machine_alias_checks,
             "source_conflicts":conflicts}
 
-def build(lines,raw,suika):
+def build(lines,raw,suika,manager_original=None):
     src=sections(lines)
+    verified_posts={x["target_date"]:x for x in (manager_original or {}).get("posts",[])}
     mapped={r["date"]:[canonical_machine(x) for x in r["machine_labels"]] for r in suika["reports"]}
     days=[]
     for day in range(1,31):
@@ -420,6 +421,25 @@ def build(lines,raw,suika):
             and category(line)=="unclassified"
         ]
         mgr=day_manager(section)
+        verified=verified_posts.get(iso)
+        if verified:
+            post_date=verified["posted_at_jst"][:10]
+            correct_prior_date=(datetime.fromisoformat(verified["posted_at_jst"]).date().isoformat()<iso)
+            original_text_mirrored=bool(verified.get("author_status_and_text_mirrored"))
+            # This is only an author-attributed mirror, not a direct X API fetch.
+            # Manager's post concerns two shops and does not certify a target.
+            mgr.update({
+                "original_x_url":verified["status_url"],
+                "original_posted_at_jst":verified["posted_at_jst"],
+                "exact_pre_event_post_verified":bool(correct_prior_date and original_text_mirrored),
+                "original_image_verified":False,
+                "original_status_source":verified["mirror_url"],
+                "original_source_class":"B_time_verified_author_mirror",
+                "original_topic_short":verified["topic"],
+                "original_post_is_store_specific":False,
+                "original_x_api_checked":False,
+                "manager_hint_usable_as_machine_score":False,
+            })
         cmp=compare(iso,groups,raw,mapped)
         validation=validate_group_outputs(iso,groups,raw)
         daily_rainbow=mapped.get(iso,[])
@@ -452,7 +472,8 @@ def build(lines,raw,suika):
       "secondary_report_empty_placeholders":[d["date"] for d in days if d.get("report_reproduced") and not d.get("answer_check_has_listed_items")],
       "complete_raw_slot_days":complete,
       "manager_clue_sections":sum(d["manager"].get("manager_post_claimed",False) for d in days),
-      "manager_primary_x_timestamp_verified":0,
+      "manager_primary_x_timestamp_verified":sum(d["manager"].get("exact_pre_event_post_verified",False) for d in days),
+      "manager_original_by_independent_mirror_not_x_api":sum(d["manager"].get("exact_pre_event_post_verified",False) for d in days),
       "reported_suika_rainbow_days":sum(d.get("suika_report_available",False) for d in days),
       "category_days":dict(Counter(g for d in days for g in d["reported_categories"])),
       "days_with_any_conflicts":[d["date"] for d in days if d["raw_comparison"].get("source_conflicts")],
@@ -473,6 +494,8 @@ def build(lines,raw,suika):
       "store":"ピーアーク北千住SSS",
       "source_recap":URL,
       "source_recap_type":"third_party_late_edited_monthly_compilation_not_original_x",
+      "original_manager_registry":"public/reference/manager_x_original_links_2026_11.json",
+      "manager_source_caveat":"Original X status IDs and publication timestamps traced through a third-party mirrored author post, original X API/media unavailable; not SSS-only.",
       "manager_account":"https://x.com/KITASENJYUAREA",
       "manager_account_scope":"AREA: shared two stores; manager posts not SSS exclusive",
       "suika_report_source":"public/reference/suika_rainbow_2026_11.json",
@@ -494,7 +517,8 @@ def main():
     text=fetch_recap()
     raw=complete_daily_records()
     suika=read("public/reference/suika_rainbow_2026_11.json")
-    doc=build(text,raw,suika)
+    original=read("public/reference/manager_x_original_links_2026_11.json")
+    doc=build(text,raw,suika,original)
     if doc["coverage"]["secondary_daily_sections"]<28:
         print("EXTRACTION_DIAGNOSTIC",json.dumps({
           "line_count":len(text),
