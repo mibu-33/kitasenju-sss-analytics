@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "venue": "ピーアーク北千住SSS",
+  "forecast_day": "2026-12-01",
+  "status": "exploratory_causal_backtest_and_prospective_snapshot_not_setting_six_prediction",
+  "source_through": "2026-11-29",
+  "missing_2026_11_30_daily": true,
+  "method": {
+    "reason": "SAO II machine counts AT spins in data-counter games; a shared 6000G threshold creates inter-machine measurement bias.",
+    "normalized_proxy": "Daily diff >= +1500 coins AND daily total games >= trailing-56-day 75th percentile for that same machine. Threshold uses earlier days only; if fewer than 30 rows, fallback to earlier complete machine history or 6000G.",
+    "prediction": "Fixed empirical-Bayes 50% seat last-14d + 30% seat last-56d + 20% machine last-56d, with prior shrinkage; calculated on previous days only. Seat history must match the same machine identity; old occupants of a seat are excluded.",
+    "candidates": "Machine installed on the latest complete date with >=3 seats; technical-play/A-type excluded.",
+    "model_selection": "Fixed, exploratory comparison; not reoptimized on October-November. Historical source X promo not scored due to missing original timestamp verification.",
+    "relative_scores_only": true,
+    "setting6_proof": false
+  },
+  "backtest": {
+    "validation": {
+      "dates": "2026-09-01..2026-09-30",
+      "days": 30,
+      "eligible_positive_rate_pct": 6.94,
+      "legacy_trained": {
+        "top1_pct": 6.67,
+        "top5_pct": 12.67,
+        "top10_pct": 13.67
+      },
+      "normalized_trained": {
+        "top1_pct": 23.33,
+        "top5_pct": 19.33,
+        "top10_pct": 18.67
+      }
+    },
+    "holdout": {
+      "dates": "2026-10-01..2026-11-25",
+      "days": 56,
+      "eligible_positive_rate_pct": 7.11,
+      "legacy_trained": {
+        "top1_hits": 6,
+        "top1_pct": 10.71,
+        "top5_hits": 30,
+        "top5_pct": 10.71,
+        "top10_hits": 52,
+        "top10_pct": 9.29
+      },
+      "normalized_trained": {
+        "top1_hits": 13,
+        "top1_pct": 23.21,
+        "top5_hits": 49,
+        "top5_pct": 17.5,
+        "top10_hits": 77,
+        "top10_pct": 13.75
+      }
+    },
+    "caveats": [
+      "Prediction target is the normalized output proxy, not confirmed high settings or setting 6.",
+      "Legacy and normalized columns use the same smoothing model and are evaluated on the same normalized output outcome.",
+      "Model factors chosen as a transparent research baseline. Confidence and deployment performance not calibrated."
+    ]
+  },
+  "ranking": [
+    {
+      "rank": 1,
+      "number": 670,
+      "machine": "リコリス・リコイル",
+      "relative_score": 28.11
+    },
+    {
+      "rank": 2,
+      "number": 53,
+      "machine": "北斗の拳",
+      "relative_score": 27.71
+    },
+    {
+      "rank": 3,
+      "number": 717,
+      "machine": "革命機ヴァルヴレイヴ",
+      "relative_score": 21.4
+    },
+    {
+      "rank": 4,
+      "number": 132,
+      "machine": "モンキーターンV",
+      "relative_score": 21.08
+    },
+    {
+      "rank": 5,
+      "number": 80,
+      "machine": "少女☆歌劇 レヴュースタァライト ‐The SLOT‐",
+      "relative_score": 19.44
+    },
+    {
+      "rank": 6,
+      "number": 81,
+      "machine": "少女☆歌劇 レヴュースタァライト ‐The SLOT‐",
+      "relative_score": 19.44
+    },
+    {
+      "rank": 7,
+      "number": 99,
+      "machine": "東京リベンジャーズ",
+      "relative_score": 18.13
+    },
+    {
+      "rank": 8,
+      "number": 124,
+      "machine": "ソードアート・オンラインⅡ",
+      "relative_score": 17.73
+    },
+    {
+      "rank": 9,
+      "number": 1008,
+      "machine": "革命機ヴァルヴレイヴ",
+      "relative_score": 17.69
+    },
+    {
+      "rank": 10,
+      "number": 76,
+      "machine": "ゾンビランドサガ",
+      "relative_score": 17.6
+    }
+  ],
+  "sao_anomaly": {
+    "historical_game_ge6000_pct": 91,
+    "historical_median_games": 8189,
+    "legacy_sao_in_top20": 7,
+    "normalized_sao_in_top20": 1
+  },
+  "notes": [
+    "Full day records unavailable on 2026-11-30, thus no valid genuine same-day final evaluation yet.",
+    "The 12/01 analysis was created after the day began; it is not a documented pre-opening published forecast.",
+    "Supplemental research file, not a replacement for official site forecast model."
+  ]
+}
