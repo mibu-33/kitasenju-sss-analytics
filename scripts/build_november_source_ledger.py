@@ -332,6 +332,14 @@ def main():
     suika=read("public/reference/suika_rainbow_2026_11.json")
     doc=build(text,raw,suika)
     if doc["coverage"]["secondary_daily_sections"]<28:
+        print("EXTRACTION_DIAGNOSTIC",json.dumps({
+          "line_count":len(text),
+          "first_lines":[repr(t[:65]) for t in text[:22]],
+          "candidate_heads":[{"i":i,"line":repr(t[:100])}
+              for i,t in enumerate(text) if "日" in t and ("1日" in t or "2日" in t)][:20],
+          "manager_markers":[{"i":i,"line":repr(t[:70])}
+              for i,t in enumerate(text) if "示唆ポスト" in t][:8],
+        },ensure_ascii=False))
         raise RuntimeError("recap extraction insufficient: "+str(doc["coverage"]))
     OUT.parent.mkdir(parents=True,exist_ok=True)
     OUT.write_text(json.dumps(doc,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
