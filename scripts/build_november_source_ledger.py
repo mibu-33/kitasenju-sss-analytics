@@ -229,6 +229,86 @@ def day_manager(section):
             "hypotheses_usable_as_historical_prediction_inputs":False,
             "two_store_ambiguity":"Manager oversees the Kita-Senju AREA, not only SSS"}
 
+SOURCE_NAME_ALIASES={
+    "ダイスター":"ワタスタ",
+    "ワールドダイスター":"ワタスタ",
+    "SAO2":"ソードアート・オンラインⅡ",
+    "SAOⅡ":"ソードアート・オンラインⅡ",
+    "かぐや様":"かぐや",
+    "レヴュースタァ":"レビュスタ",
+    "スタァライト":"レビュスタ",
+    "リオエース2":"リオ2",
+    "モンハンライズ":"ライズ",
+    "とある禁書目録2":"とある2",
+    "かのかり":"かのかり",
+    "からくりサーカス":"からくり",
+    "からくりサーカス2":"からくり2",
+    "Lからくり":"からくり",
+    "新鬼武者3":"新鬼3",
+    "戦国コレクション6":"戦コレ6",
+    "七つの魔剣":"七つま",
+    "彼女お借りします":"かのかり",
+    "モンハンライズ":"ライズ",
+}
+def check_reported_group_machine(category,group,today):
+    """Never use payouts or manager interpretations to resolve an ambiguous label."""
+    numbers=group["numbers"]
+    items=[today[n] for n in numbers if n in today]
+    installed=sorted(set(canonical_machine(r["machine"]) for r in items))
+    source=group["machine_tokens"]
+    normalized=[SOURCE_NAME_ALIASES.get(x,canonical_machine(x)) for x in source]
+    # A full-rainbow or full-machine number group should normally be a single
+    # installed machine. Mixed-machine consecutive or daily lists need not.
+    exact_label=(len(normalized)==1 and len(installed)==1)
+    machine_match=bool(exact_label and normalized[0]==installed[0])
+    return {
+      "reported_numbers":numbers,
+      "reported_machine_tokens":source,
+      "actual_installed_machine_labels":installed,
+      "checked_seats":len(items),
+      "missing_seats":sorted(set(numbers)-set(int(x["number"]) for x in items)),
+      "strict_A_seats":sum(r["games"]>=6000 and r["diff"]>=1500 for r in items),
+      "negative_payout_seats":sum(r["diff"]<0 for r in items),
+      "actual_mean_games":round(sum(r["games"] for r in items)/len(items)) if items else None,
+      "actual_mean_diff":round(sum(r["diff"] for r in items)/len(items)) if items else None,
+      "name_match_status":(
+        "matching_claimed_machine" if exact_label and machine_match else
+        "contradicts_claimed_machine" if exact_label and category in ("full_rainbow","full_machine") else
+        "multiple_actual_machines" if len(installed)>1 and category in ("full_rainbow","full_machine") else
+        "name_ambiguous_or_not_reported"
+      ) if items else "raw_data_missing",
+      "setting_proven":False,
+    }
+
+def validate_group_outputs(day,claims,raw_days):
+    """All categories: verify exact numbers exist, and summarize observed G/diff.
+
+    Does not equate output to high settings or turn absent citations into
+    missing settings.
+    """
+    today=raw_days.get(day)
+    results={}
+    for category,group in claims.items():
+        nums=group["reported_numbers"]
+        items=[today[n] for n in nums if today is not None and n in today]
+        details=[check_reported_group_machine(category,g,today)
+                 for g in group["factual_number_groups"]] if today is not None else []
+        results[category]={
+          "source_cited_unique_seats":len(nums),
+          "same_day_full_record_available":today is not None,
+          "independently_located_seats":len(items),
+          "unmatched_seats":sorted(set(nums)-set(r["number"] for r in items)),
+          "strict_A_observed_seats":sum(r["games"]>=6000 and r["diff"]>=1500 for r in items),
+          "positive_diff_observed_seats":sum(r["diff"]>0 for r in items),
+          "negative_diff_observed_seats":sum(r["diff"]<0 for r in items),
+          "reported_number_group_details":details,
+          "contains_machine_name_conflict":any(
+            g["name_match_status"]=="contradicts_claimed_machine" for g in details),
+          "actual_settings_verified":False,
+          "confidence":"verified_output_only" if len(items)==len(nums) and today is not None else "incomplete_or_no_raw_data",
+        }
+    return results
+
 def compare(day,claims,raw_days,external_suika):
     today=raw_days.get(day)
     if today is None:
@@ -311,6 +391,7 @@ def build(lines,raw,suika):
         ]
         mgr=day_manager(section)
         cmp=compare(iso,groups,raw,mapped)
+        validation=validate_group_outputs(iso,groups,raw)
         daily_rainbow=mapped.get(iso,[])
         days.append({
             "date":iso,
@@ -321,6 +402,7 @@ def build(lines,raw,suika):
             "answer_check_has_listed_items":answer_details_present,
             "unclassified_report_headings":unclassified_headings[:20],
             "reported_categories":groups,
+            "per_category_observed_output_checks":validation,
             "reported_all_rainbow_by_suika_publisher":daily_rainbow,
             "suika_report_available":iso in mapped,
             "raw_comparison":cmp,
@@ -347,6 +429,12 @@ def build(lines,raw,suika):
       "days_with_duplicate_source_headings":[d["date"] for d in days if d.get("source_heading_repeated")],
       "days_with_any_report_numbers":[d["date"] for d in days if any(
              x["reported_numbers"] for x in d["reported_categories"].values())],
+      "reported_category_group_checks":sum(len(v["reported_number_group_details"])
+                       for d in days for v in d.get("per_category_observed_output_checks",{}).values()),
+      "source_groups_with_machine_name_conflicts":[
+                       {"date":d["date"],"category":cat}
+                       for d in days for cat,v in d.get("per_category_observed_output_checks",{}).items()
+                       if v["contains_machine_name_conflict"]],
       "independently_confirmed_settings":0
     }
     return {
