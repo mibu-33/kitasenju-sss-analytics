@@ -92,6 +92,45 @@
       "setting_6_proven": false,
       "source_class": "third_party_floor_summary_not_all_seat_data",
       "note": "2F only; must not fill missing complete day or infer 1F outcome from 2F subtotal."
+    },
+    {
+      "id": "nov30-suika-detailed-category-report",
+      "date": "2026-11-30",
+      "kind": "reported_after_event_category_groups_no_complete_raw",
+      "publisher": "スイカのスロット屋 @suicaa_melonn31",
+      "source_page": "https://www.sotwe.com/suicaa_melonn31",
+      "supplemental_source_file": "public/reference/november_2026_missing_day_reports.json",
+      "specific_post_x_id_verified": false,
+      "source_class": "C_compiled_author_mirror_post_event",
+      "store_named_explicitly": true,
+      "reported_store_sum_diff": 50605,
+      "reported_store_avg_diff": 112,
+      "reported_full_machine_groups": [
+        "スーパーブラックジャック136-140（全🌈と記述）",
+        "沖ドキゴージャス234-236",
+        "沖ドキDUO237-239",
+        "かぐや様692-694"
+      ],
+      "reported_other_groups": [
+        "ヴヴヴ1/3対象候補",
+        "緑・金横列",
+        "銀縦列",
+        "青・紫エリア末尾",
+        "12連番（690-702の13台表記には矛盾）"
+      ],
+      "independent_full_raw_results_unavailable": true,
+      "independent_total_crosscheck": "https://pachireview.com/shops/tokyo/adachiku/2113/data/",
+      "independent_aggregate_claim_sum_diff": -284081,
+      "independent_aggregate_claim_avg_diff": -629.9,
+      "aggregates_conflict": true,
+      "setting_6_proven": false,
+      "eligible_for_verified_setting_training": false,
+      "notes": [
+        "Sotwe exposes publisher text but the exact individual X post ID/timestamp is not verified.",
+        "Independent alternate venue aggregate source shows -284081 vs publisher +50605, so cannot validate full-store sum.",
+        "Do not convert all-rainbow or 12-run categories into settings.",
+        "A sequence 690-702 contains thirteen machine numbers, despite being called 12 consecutive."
+      ]
     }
   ],
   "no_predictive_use_for_pre_posting_dates": true,
