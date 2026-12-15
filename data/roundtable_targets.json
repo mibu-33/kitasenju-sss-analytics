@@ -1,6 +1,6 @@
 {
-  "window_start": "2026-09-15",
-  "window_end": "2026-12-13",
+  "window_start": "2026-09-17",
+  "window_end": "2026-12-15",
   "label_definition": "third-party roundtable challenge answer checks; not confirmed settings",
   "collection_status": {
     "2026-08": "parsed 29 days",
@@ -15,30 +15,6 @@
     "https://note.com/akb_sss_shisa/n/n41e9c59526b7"
   ],
   "days": [
-    {
-      "date": "2026-09-15",
-      "targets": {
-        "カバネリ": 1004,
-        "ヴヴヴ": 1008,
-        "からくり2": 1009,
-        "紫バラ": 1014
-      },
-      "complete": true,
-      "classification": "third-party answer check, not verified settings",
-      "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda"
-    },
-    {
-      "date": "2026-09-16",
-      "targets": {
-        "カバネリ": 1001,
-        "ヴヴヴ": 1005,
-        "からくり2": 1010,
-        "紫バラ": 1015
-      },
-      "complete": true,
-      "classification": "third-party answer check, not verified settings",
-      "source_url": "https://note.com/akb_sss_shisa/n/na70db37e6fda"
-    },
     {
       "date": "2026-09-17",
       "targets": {
@@ -844,143 +820,143 @@
   ],
   "metrics": {
     "カバネリ": {
-      "n": 69,
+      "n": 67,
       "counts": {
-        "1001": 17,
+        "1001": 16,
         "1002": 10,
         "1003": 14,
-        "1004": 28
+        "1004": 27
       },
-      "adjacent_pairs": 64,
+      "adjacent_pairs": 62,
       "repeat_pairs": 11,
-      "repeat_rate_pct": 17.19,
+      "repeat_rate_pct": 17.74,
       "random_repeat_pct": 25.0,
-      "first": "2026-09-15",
+      "first": "2026-09-17",
       "last": "2026-11-30",
       "walkforward": {
         "baseline": {
-          "n": 55,
-          "hit": 13.75,
+          "n": 53,
+          "hit": 13.25,
           "accuracy_pct": 25.0,
           "log_loss": 1.3863
         },
         "avoid_last": {
-          "n": 55,
-          "hit": 13,
-          "accuracy_pct": 23.64,
-          "log_loss": 1.3787
+          "n": 53,
+          "hit": 12,
+          "accuracy_pct": 22.64,
+          "log_loss": 1.3821
         },
         "recent14": {
-          "n": 55,
+          "n": 53,
           "hit": 17,
-          "accuracy_pct": 30.91,
-          "log_loss": 1.3971
+          "accuracy_pct": 32.08,
+          "log_loss": 1.3877
         }
       }
     },
     "ヴヴヴ": {
-      "n": 68,
+      "n": 66,
       "counts": {
-        "1005": 20,
+        "1005": 19,
         "1006": 22,
         "1007": 10,
-        "1008": 16
+        "1008": 15
       },
-      "adjacent_pairs": 62,
+      "adjacent_pairs": 60,
       "repeat_pairs": 7,
-      "repeat_rate_pct": 11.29,
+      "repeat_rate_pct": 11.67,
       "random_repeat_pct": 25.0,
-      "first": "2026-09-15",
+      "first": "2026-09-17",
       "last": "2026-11-30",
       "walkforward": {
         "baseline": {
-          "n": 54,
-          "hit": 13.5,
+          "n": 52,
+          "hit": 13.0,
           "accuracy_pct": 25.0,
           "log_loss": 1.3863
         },
         "avoid_last": {
-          "n": 54,
-          "hit": 21,
-          "accuracy_pct": 38.89,
-          "log_loss": 1.3474
+          "n": 52,
+          "hit": 20,
+          "accuracy_pct": 38.46,
+          "log_loss": 1.3497
         },
         "recent14": {
-          "n": 54,
+          "n": 52,
           "hit": 13,
-          "accuracy_pct": 24.07,
-          "log_loss": 1.4159
+          "accuracy_pct": 25.0,
+          "log_loss": 1.4126
         }
       }
     },
     "からくり2": {
-      "n": 68,
+      "n": 66,
       "counts": {
-        "1009": 18,
-        "1010": 27,
+        "1009": 17,
+        "1010": 26,
         "1011": 11,
         "1012": 12
       },
-      "adjacent_pairs": 62,
+      "adjacent_pairs": 60,
       "repeat_pairs": 14,
-      "repeat_rate_pct": 22.58,
+      "repeat_rate_pct": 23.33,
       "random_repeat_pct": 25.0,
-      "first": "2026-09-15",
+      "first": "2026-09-17",
       "last": "2026-11-30",
       "walkforward": {
         "baseline": {
-          "n": 54,
-          "hit": 13.5,
+          "n": 52,
+          "hit": 13.0,
           "accuracy_pct": 25.0,
           "log_loss": 1.3863
         },
         "avoid_last": {
-          "n": 54,
+          "n": 52,
           "hit": 18,
-          "accuracy_pct": 33.33,
-          "log_loss": 1.3909
+          "accuracy_pct": 34.62,
+          "log_loss": 1.3858
         },
         "recent14": {
-          "n": 54,
+          "n": 52,
           "hit": 18,
-          "accuracy_pct": 33.33,
-          "log_loss": 1.436
+          "accuracy_pct": 34.62,
+          "log_loss": 1.4257
         }
       }
     },
     "紫バラ": {
-      "n": 69,
+      "n": 67,
       "counts": {
         "1013": 5,
-        "1014": 17,
-        "1015": 9,
+        "1014": 16,
+        "1015": 8,
         "1016": 23,
         "1017": 15
       },
-      "adjacent_pairs": 64,
+      "adjacent_pairs": 62,
       "repeat_pairs": 11,
-      "repeat_rate_pct": 17.19,
+      "repeat_rate_pct": 17.74,
       "random_repeat_pct": 20.0,
-      "first": "2026-09-15",
+      "first": "2026-09-17",
       "last": "2026-11-30",
       "walkforward": {
         "baseline": {
-          "n": 55,
-          "hit": 10.999999999999993,
+          "n": 53,
+          "hit": 10.599999999999994,
           "accuracy_pct": 20.0,
           "log_loss": 1.6094
         },
         "avoid_last": {
-          "n": 55,
+          "n": 53,
           "hit": 6,
-          "accuracy_pct": 10.91,
-          "log_loss": 1.6041
+          "accuracy_pct": 11.32,
+          "log_loss": 1.6068
         },
         "recent14": {
-          "n": 55,
-          "hit": 10,
-          "accuracy_pct": 18.18,
-          "log_loss": 1.6167
+          "n": 53,
+          "hit": 9,
+          "accuracy_pct": 16.98,
+          "log_loss": 1.6231
         }
       }
     }
